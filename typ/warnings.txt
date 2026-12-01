@@ -1,0 +1,27 @@
+[WARNING] Div at ./src/pir-sensor/burglar-alarm.md line 30 column 9 unclosed at ./src/pir-sensor/burglar-alarm.md line 156 column 1, closing implicitly.
+[WARNING] Div at ./src/pir-sensor/circuit.md line 26 column 9 unclosed at ./src/pir-sensor/circuit.md line 59 column 1, closing implicitly.
+[WARNING] Div at ./src/buzzer/circuit.md line 22 column 9 unclosed at ./src/buzzer/circuit.md line 50 column 1, closing implicitly.
+[WARNING] Div at ./src/tft-display/circuit.md line 52 column 9 unclosed at ./src/tft-display/circuit.md line 133 column 1, closing implicitly.
+[WARNING] Div at ./src/sdcard/circuit.md line 71 column 9 unclosed at ./src/sdcard/circuit.md line 134 column 1, closing implicitly.
+[WARNING] Div at ./src/rfid/circuit.md line 90 column 9 unclosed at ./src/rfid/circuit.md line 153 column 1, closing implicitly.
+[WARNING] Div at ./src/joystick/circuit.md line 20 column 9 unclosed at ./src/joystick/circuit.md line 73 column 1, closing implicitly.
+[WARNING] Div at ./src/e-ink/circuit.md line 35 column 9 unclosed at ./src/e-ink/circuit.md line 116 column 1, closing implicitly.
+[WARNING] Could not convert TeX math C = \left( \frac{ \gamma_3 - \gamma_2 }{ L_3 - L_2} \right) \left(L_1 + L_2 + L_3\right)^{-1} \\
+  , rendering as TeX:
+
+  ^
+  unexpected control sequence \\
+  expecting "%", "\\label", "\\tag", "\\nonumber", whitespace or "\\allowbreak"
+[WARNING] Could not convert TeX math B = \gamma_2 - C \left(L_1^2 + L_1 L_2 + L_2^2\right) \\
+  , rendering as TeX:
+
+  ^
+  unexpected control sequence \\
+  expecting "%", "\\label", "\\tag", "\\nonumber", whitespace or "\\allowbreak"
+[WARNING] Div at ./src/lcd/circuit.md line 218 column 9 unclosed at ./src/lcd/circuit.md line 275 column 1, closing implicitly.
+[WARNING] Div at ./src/lcd/circuit.md line 132 column 9 unclosed at ./src/lcd/circuit.md line 275 column 1, closing implicitly.
+[WARNING] Div at ./src/lcd/circuit.md line 48 column 9 unclosed at ./src/lcd/circuit.md line 275 column 1, closing implicitly.
+[WARNING] Div at ./src/servo/circuit.md line 22 column 9 unclosed at ./src/servo/circuit.md line 58 column 1, closing implicitly.
+[WARNING] Div at ./src/ultrasonic/circuit.md line 94 column 9 unclosed at ./src/ultrasonic/circuit.md line 136 column 1, closing implicitly.
+[WARNING] Div at ./src/ultrasonic/circuit.md line 32 column 9 unclosed at ./src/ultrasonic/circuit.md line 136 column 1, closing implicitly.
+[WARNING] Div at ./src/oled/circuit.md line 21 column 9 unclosed at ./src/oled/circuit.md line 68 column 1, closing implicitly.
