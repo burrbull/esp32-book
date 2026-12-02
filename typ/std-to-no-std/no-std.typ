@@ -38,9 +38,9 @@ the target may not support the standard library. That's true. We already
 know that. The problem is, we didn't tell Rust that we don't want to use
 std. That's where no\_std attribute comes into play.
 
-== \##box(image("#no_std", alt: "no_std"))
-<no_std-1>
-The \##box(image("#no_std", alt: "no_std")) attribute disables the use
+== `#![no_std]`
+
+The `#![no_std]` attribute disables the use
 of the standard library (std). This is necessary most of the times for
 embedded systems development, where the environment typically lacks many
 of the resources (like an operating system, file system, or heap

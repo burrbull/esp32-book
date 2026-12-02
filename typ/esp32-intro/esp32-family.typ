@@ -1,5 +1,3 @@
-{{\#title ESP32 Variants Guide for Beginners: SoC, Module, and DevKit
-Explained}}
 
 = ESP32 Family
 <esp32-family>

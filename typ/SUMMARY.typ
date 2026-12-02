@@ -1,169 +1,765 @@
-= Summary
-<summary>
-- #link("./index.md")[Introduction]
-  - #link("./esp32-intro/esp32-family.md")[ESP32 Family]
-  - #link("./esp32-intro/pinout.md")[Pinout Diagram]
-  - #link("./dev-env.md")[Dev Environment]
-  - #link("./quick-start.md")[Quick Start]
-  - #link("./abstraction-layers.md")[Abstraction Layers]
-  - #link("./faq.md")[FAQ]
-  - #link("./help.md")[Help & Troubleshooting]
-- #link("./std-to-no-std/index.md")[From std to no\_std]
-  - #link("./std-to-no-std/cross-compilation/index.md")[Cross Compilation]
-    - #link("./std-to-no-std/cross-compilation/embedded.md")[For Microcontroller]
-    - #link("./std-to-no-std/cross-compilation/toolchain.md")[Toolchain]
-  - #link("./std-to-no-std/no-std.md")[no\_std]
-  - #link("./std-to-no-std/panic-handler.md")[Panic Handler]
-  - #link("./std-to-no-std/no-main.md")[no\_main]
-  - #link("./std-to-no-std/peripherals.md")[Peripherals]
-  - #link("./std-to-no-std/init-esp-hal.md")[Init ESP HAL]
-  - #link("./std-to-no-std/led.md")[LED]
-  - #link("./std-to-no-std/linker-script.md")[Linker Script]
-  - #link("./std-to-no-std/esp-idf-app-descriptor.md")[App Descriptor]
-  - #link("./std-to-no-std/flash.md")[Flash]
-- #link("./core-concepts/pwm/index.md")[PWM]
-  - #link("./core-concepts/pwm/pwm-in-depth.md")[PWM in Depth]
-  - #link("./core-concepts/pwm/led-pwm-controller.md")[LED PWM Controller]
-  - #link("./core-concepts/pwm/mcpwm.md")[MCPWM in ESP32]
-- #link("./led/index.md")[Fading LED]
-  - #link("./led/code.md")[Code]
-  - #link("./led/external-led.md")[External LED]
-- #link("./embassy/index.md")[ESP RTOS (Embassy)]
-  - #link("./embassy/blinky-with-embassy.md")[Blinky with Embassy]
-- #link("./buzzer/index.md")[Buzzer]
-  - #link("./buzzer/circuit.md")[Circuit]
-  - #link("./buzzer/active-beep.md")[Active Beep]
-  - #link("./buzzer/play-songs/index.md")[Play Songs]
-    - #link("./buzzer/play-songs/music-theory.md")[Music notes]
-    - #link("./buzzer/play-songs/music-module.md")[Music module]
-    - #link("./buzzer/play-songs/song-module.md")[Song module]
-    - #link("./buzzer/play-songs/code.md")[Code]
-- #link("./core-concepts/voltage-divider.md")[Voltage Divider]
-- #link("./ultrasonic/index.md")[Ultrasonic]
-  - #link("./ultrasonic/how-it-works.md")[How it works?]
-  - #link("./ultrasonic/circuit.md")[Circuit]
-  - #link("./ultrasonic/code.md")[Code]
-  - #link("./ultrasonic/using-buzzer.md")[Using Buzzer]
-- #link("./pir-sensor/index.md")[PIR Sensor]
-  - #link("./pir-sensor/settings.md")[Adjustments]
-  - #link("./pir-sensor/circuit.md")[Circuit]
-  - #link("./pir-sensor/code.md")[Motion Detection]
-  - #link("./pir-sensor/burglar-alarm.md")[Burglar Alarm]
-- #link("./servo/index.md")[Servo Motor]
-  - #link("./servo/pwm.md")[PWM and Servo Position]
-  - #link("./servo/circuit.md")[Circuit]
-  - #link("./servo/ledc.md")[LEDC PWM]
-  - #link("./servo/code.md")[Code]
-  - #link("./servo/mcpwm.md")[Servo With MCPWM]
-- #link("./core-concepts/adc/index.md")[ADC]
-  - #link("./core-concepts/adc/adc-in-esp32.md")[ADC in ESP32]
-- #link("./ldr/index.md")[LDR]
-  - #link("./ldr/how-it-works.md")[How it works?]
-  - #link("./ldr/led/index.md")[LDR With LED]
-    - #link("./ldr/led/code.md")[Code]
-- #link("./wifi/index.md")[Wi-Fi]
-  - #link("./wifi/sta-mode-access-website.md")[Station Mode]
-  - #link("./wifi/embassy/async-access-website.md")[Access Website (Embassy)]
-    - #link("./wifi/embassy/connecting-wifi.md")[Connecting Wifi]
-    - #link("./wifi/embassy/http-request.md")[HTTP Request]
-  - #link("./wifi/web-server/index.md")[Webserver on ESP32]
-    - #link("./wifi/web-server/wifi.md")[Wi-Fi module]
-    - #link("./wifi/web-server/serve-website.md")[Serve Webpage]
-    - #link("./wifi/web-server/exposing-to-internet.md")[Exposing to Internet]
-  - #link("./wifi/static-ip.md")[Static IP]
-  - #link("./wifi/led/index.md")[Control LED]
-    - #link("./wifi/led/webpage-control-led.md")[API and Webpage]
-  - #link("./wifi/access-point/index.md")[Create Wi-Fi]
-    - #link("./wifi/access-point/running.md")[How to Run?]
-- #link("./i2c/index.md")[I2C]
-  - #link("./i2c/i2c-and-rust.md")[I2C in Embedded Rust]
-  - #link("./i2c/esp32-i2c.md")[ESP32 I2C]
-- #link("./oled/index.md")[OLED Display]
-  - #link("./oled/how-it-works.md")[How it works?]
-  - #link("./oled/circuit.md")[Circuit]
-  - #link("./oled/crates.md")[Crates]
-  - #link("./oled/hello-rust/index.md")[Hello, Rust!]
-  - #link("./oled/draw-image/index.md")[Draw Image]
-    - #link("./oled/draw-image/code.md")[Code]
-    - #link("./oled/draw-image/multi-byte.md")[MultiByte]
-    - #link("./oled/draw-image/multi-byte-code.md")[Code]
-    - #link("./oled/draw-image/bitmap.md")[BMP File]
-- #link("./thermistor/index.md")[Thermistor]
-  - #link("./thermistor/voltage-divider.md")[NTC and Voltage Divider]
-  - #link("./thermistor/adc.md")[ADC]
-    - #link("./thermistor/esp32-non-linear.md")[ESP32 ADC Accuracy]
-  - #link("./thermistor/non-linear.md")[Non-Linear]
-    - #link("./thermistor/b-equation.md")[B Equation]
-    - #link("./thermistor/steinhart.md")[Steinhart Equation]
-  - #link("./thermistor/circuit.md")[Circuit]
-  - #link("./thermistor/print-adc.md")[Print ADC]
-  - #link("./thermistor/oled/index.md")[Temperature on OLED]
-    - #link("./thermistor/oled/code.md")[Code] \# TODO: Temperature on
-      WebServer
-- #link("spi/index.md")[SPI]
-  - #link("./spi/spi-and-rust.md")[SPI in Rust Ecosystem]
-  - #link("./spi/esp32-spi.md")[ESP32 SPI]
-- #link("./sdcard/index.md")[SD Card (MMC/SDC)]
-  - #link("./sdcard/circuit.md")[Circuit]
-  - #link("./sdcard/read-sdcard.md")[Read From SD Card]
-  - #link("./sdcard/write-sdcard.md")[Write To SD Card]
-- #link("./rfid/index.md")[RFID (RC522)]
-  - #link("./rfid/rc522.md")[Hardware]
-  - #link("./rfid/mifare.md")[MIFARE]
-  - #link("./rfid/flow.md")[Flow]
-  - #link("./rfid/circuit.md")[Circuit]
-  - #link("./rfid/read-uid.md")[Read UID]
-  - #link("./rfid/read-data.md")[Read Data]
-    - #link("./rfid/dump-memory.md")[Dump Memory]
-  - #link("./rfid/access-bits.md")[Access control]
-    - #link("./rfid/access-bits-calculator.md")[AccessBits Calc]
-  - #link("./rfid/write-data.md")[Write Data]
-    - #link("./rfid/change-auth-key.md")[Change Auth Key]
-  - #link("./rfid/project-ideas.md")[Project Ideas]
-- #link("./joystick/index.md")[Joystick]
-  - #link("./joystick/movement-and-12-bit-adc-value.md")[Movement and ADC]
-  - #link("./joystick/pin-layout.md")[Pin layout]
-  - #link("./joystick/circuit.md")[Circuit]
-  - #link("./joystick/print-adc-values.md")[Print ADC Values]
-- #link("./bluetooth/index.md")[Bluetooth]
-  - #link("./bluetooth/ble/index.md")[BLE]
-  - #link("./bluetooth/ble/gap.md")[GAP]
-  - #link("./bluetooth/ble/gatt.md")[GATT]
-  - #link("./bluetooth/trouble/index.md")[Hello TrouBLE]
-    - #link("./bluetooth/trouble/ble-module.md")[BLE Module]
-    - #link("./bluetooth/trouble/running-ble-stack.md")[Run BLE Stack]
-    - #link("./bluetooth/trouble/advertise.md")[Advertise]
-    - #link("./bluetooth/trouble/gatt-events.md")[GATT Events]
-    - #link("./bluetooth/trouble/notifier.md")[Notifier]
-    - #link("./bluetooth/trouble/connect.md")[Mobile Client]
-- #link("./lcd/index.md")[LCD]
-  - #link("./lcd/how-it-works.md")[How it works?]
-  - #link("./lcd/pin-layout.md")[Pin Layout]
-  - #link("./lcd/circuit.md")[Circuit]
-  - #link("./lcd/hello-rust.md")[Hello, Rust!]
-  - #link("./lcd/supported-characters.md")[Supported Characters]
-  - #link("./lcd/custom-chars.md")[Custom Characters]
-    - #link("./lcd/lcd-custom-char-generator.md")[Generator]
-    - #link("./lcd/display-custom-chars.md")[Display on LCD]
-    - #link("./lcd/multi-custom-gen.md")[Multi Generator]
-    - #link("./lcd/multi-custom-character.md")[Multi Custom]
-    - #link("./lcd/custom-symbols-index.md")[Symbols Index]
-- #link("./e-ink/index.md")[e-Ink (e-Paper)]
-  - #link("./e-ink/how-it-works.md")[How it works?]
-  - #link("./e-ink/circuit.md")[Circuit]
-  - #link("./e-ink/draw-text.md")[Draw Text]
-  - #link("./e-ink/draw-image.md")[Draw Image]
-  - #link("./e-ink/weather-station/index.md")[Weather Station]
-    - #link("./e-ink/weather-station/icons.md")[icons]
-    - #link("./e-ink/weather-station/wifi.md")[Wi-Fi]
-    - #link("./e-ink/weather-station/weather-api.md")[API]
-    - #link("./e-ink/weather-station/dashboard.md")[Dashboard]
-    - #link("./e-ink/weather-station/main.md")[Fun]
-- #link("./tft-display/index.md")[TFT Display]
-  - #link("./tft-display/circuit.md")[Circuit]
-  - #link("./tft-display/draw-text.md")[Write Text]
-  - #link("./tft-display/draw-image.md")[Draw Image]
-- #link("./ratatui/index.md")[Ratatui]
-  - #link("./ratatui/hello-rust/mousefood.md")[Hello Rat]
-  - #link("./ratatui/hello-rust/using-mipidsi.md")[Using `mipidsi`]
-- #link("./projects.md")[Projects]
+#import "../config.typ": *
+
+#let tree = (
+  "index": (
+    content: include "index.typ",
+    title: [Introduction],
+    pagetitle: "Learn Embedded Rust with ESP32 IoT Projects | impl Rust for ESP32",
+    sub: (
+      "esp32-intro/esp32-family": (
+        content: include "esp32-intro/esp32-family.typ",
+        title: [ESP32 Family],
+        pagetitle: "ESP32 Variants Guide for Beginners: SoC, Module, and DevKit Explained",
+      ),
+      "esp32-intro/pinout": (
+        content: include "esp32-intro/pinout.typ",
+        title: [Pinout Diagram],
+        pagetitle: "ESP32 DevKit V1 Pinout Diagram Explained for Beginners",
+      ),
+      "dev-env": (
+        content: include "dev-env.typ",
+        title: [Dev Environment],
+        pagetitle: "How to Set Up Development Environment for Embedded Rust with ESP32",
+      ),
+      "quick-start": (
+        content: include "quick-start.typ",
+        title: [Quick Start],
+        pagetitle: "ESP32 Rust Quick Start: Blink LED with Embedded Rust",
+
+      ),
+      "abstraction-layers": (
+        content: include "abstraction-layers.typ",
+        title: [Abstraction Layers],
+      ),
+      "faq": (
+        content: include "faq.typ",
+        title: [FAQ],
+      ),
+      "help": (
+        content: include "help.typ",
+        title: [Help & Troubleshooting],
+      ),
+    ),
+  ),
+  "std-to-no-std/index": (
+    content: include "std-to-no-std/index.typ",
+    title: [From std to no\_std],
+    sub: (
+      "std-to-no-std/cross-compilation/index": (
+        content: include "std-to-no-std/cross-compilation/index.typ",
+        title: [Cross Compilation],
+        sub: (
+          "std-to-no-std/cross-compilation/embedded": (
+            content: include "std-to-no-std/cross-compilation/embedded.typ",
+            title: [For Microcontroller],
+          ),
+          "std-to-no-std/cross-compilation/toolchain": (
+            content: include "std-to-no-std/cross-compilation/toolchain.typ",
+            title: [Toolchain],
+          ),
+        ),
+      ),
+      "std-to-no-std/no-std": (
+        content: include "std-to-no-std/no-std.typ",
+        title: [no\_std],
+      ),
+      "std-to-no-std/panic-handler": (
+        content: include "std-to-no-std/panic-handler.typ",
+        title: [Panic Handler],
+      ),
+      "std-to-no-std/no-main": (
+        content: include "std-to-no-std/no-main.typ",
+        title: [no\_main],
+      ),
+      "std-to-no-std/peripherals": (
+        content: include "std-to-no-std/peripherals.typ",
+        title: [Peripherals],
+      ),
+      "std-to-no-std/init-esp-hal": (
+        content: include "std-to-no-std/init-esp-hal.typ",
+        title: [Init ESP HAL],
+      ),
+      "std-to-no-std/led": (
+        content: include "std-to-no-std/led.typ",
+        title: [LED],
+      ),
+      "std-to-no-std/linker-script": (
+        content: include "std-to-no-std/linker-script.typ",
+        title: [Linker Script],
+      ),
+      "std-to-no-std/esp-idf-app-descriptor": (
+        content: include "std-to-no-std/esp-idf-app-descriptor.typ",
+        title: [App Descriptor],
+      ),
+      "std-to-no-std/flash": (
+        content: include "std-to-no-std/flash.typ",
+        title: [Flash],
+      ),
+    ),
+  ),
+  "core-concepts/pwm/index": (
+    content: include "core-concepts/pwm/index.typ",
+    title: [PWM],
+    sub: (
+      "core-concepts/pwm/pwm-in-depth": (
+        content: include "core-concepts/pwm/pwm-in-depth.typ",
+        title: [PWM in Depth],
+      ),
+      "core-concepts/pwm/led-pwm-controller": (
+        content: include "core-concepts/pwm/led-pwm-controller.typ",
+        title: [LED PWM Controller],
+      ),
+      "core-concepts/pwm/mcpwm": (
+        content: include "core-concepts/pwm/mcpwm.typ",
+        title: [MCPWM in ESP32],
+      ),
+    ),
+  ),
+  /*"buttons/index": (
+    content: include "buttons/index.typ",
+    title: [Buttons],
+  ),*/
+  "led/index": (
+    content: include "led/index.typ",
+    title: [Fading LED],
+    sub: (
+      "led/code": (
+        content: include "led/code.typ",
+        title: [Code],
+      ),
+      "led/external-led": (
+        content: include "led/external-led.typ",
+        title: [External LED],
+      ),
+    ),
+  ),
+  "embassy/index": (
+    content: include "embassy/index.typ",
+    title: [ESP RTOS (Embassy)],
+    sub: (
+      "embassy/blinky-with-embassy": (
+        content: include "embassy/blinky-with-embassy.typ",
+        title: [Blinky with Embassy],
+      ),
+      /*"embassy/blocking-to-async/index": (
+        content: include "embassy/blocking-to-async/index.typ",
+        title: [Blocking to Async],
+      ),*/
+    ),
+  ),
+  "buzzer/index": (
+    content: include "buzzer/index.typ",
+    title: [Buzzer],
+    sub: (
+      "buzzer/circuit": (
+        content: include "buzzer/circuit.typ",
+        title: [Circuit],
+      ),
+      "buzzer/active-beep": (
+        content: include "buzzer/active-beep.typ",
+        title: [Active Beep],
+      ),
+      "buzzer/play-songs/index": (
+        content: include "buzzer/play-songs/index.typ",
+        title: [Play Songs],
+        sub: (
+          "buzzer/play-songs/music-theory": (
+            content: include "buzzer/play-songs/music-theory.typ",
+            title: [Music notes],
+          ),
+          "buzzer/play-songs/music-module": (
+            content: include "buzzer/play-songs/music-module.typ",
+            title: [Music module],
+          ),
+          "buzzer/play-songs/song-module": (
+            content: include "buzzer/play-songs/song-module.typ",
+            title: [Song module],
+          ),
+          "buzzer/play-songs/code": (
+            content: include "buzzer/play-songs/code.typ",
+            title: [Code],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "core-concepts/voltage-divider": (
+    content: include "core-concepts/voltage-divider.typ",
+    title: [Voltage Divider],
+  ),
+  "ultrasonic/index": (
+    content: include "ultrasonic/index.typ",
+    title: [Ultrasonic],
+    sub: (
+      "ultrasonic/how-it-works": (
+        content: include "ultrasonic/how-it-works.typ",
+        title: [How it works?],
+      ),
+      "ultrasonic/circuit": (
+        content: include "ultrasonic/circuit.typ",
+        title: [Circuit],
+      ),
+      "ultrasonic/code": (
+        content: include "ultrasonic/code.typ",
+        title: [Code],
+      ),
+      "ultrasonic/using-buzzer": (
+        content: include "ultrasonic/using-buzzer.typ",
+        title: [Using Buzzer],
+      ),
+    ),
+  ),
+  "pir-sensor/index": (
+    content: include "pir-sensor/index.typ",
+    title: [PIR Sensor],
+    sub: (
+      "pir-sensor/settings": (
+        content: include "pir-sensor/settings.typ",
+        title: [Adjustments],
+      ),
+      "pir-sensor/circuit": (
+        content: include "pir-sensor/circuit.typ",
+        title: [Circuit],
+      ),
+      "pir-sensor/code": (
+        content: include "pir-sensor/code.typ",
+        title: [Motion Detection],
+      ),
+      "pir-sensor/burglar-alarm": (
+        content: include "pir-sensor/burglar-alarm.typ",
+        title: [Burglar Alarm],
+      ),
+    ),
+  ),
+  "servo/index": (
+    content: include "servo/index.typ",
+    title: [Servo Motor],
+    sub: (
+      "servo/pwm": (
+        content: include "servo/pwm.typ",
+        title: [PWM and Servo Position],
+      ),
+      "servo/circuit": (
+        content: include "servo/circuit.typ",
+        title: [Circuit],
+      ),
+      "servo/ledc": (
+        content: include "servo/ledc.typ",
+        title: [LEDC PWM],
+      ),
+      "servo/code": (
+        content: include "servo/code.typ",
+        title: [Code],
+      ),
+      "servo/mcpwm": (
+        content: include "servo/mcpwm.typ",
+        title: [Servo With MCPWM],
+      ),
+    ),
+  ),
+  "core-concepts/adc/index": (
+    content: include "core-concepts/adc/index.typ",
+    title: [ADC],
+    sub: (
+      "core-concepts/adc/adc-in-esp32": (
+        content: include "core-concepts/adc/adc-in-esp32.typ",
+        title: [ADC in ESP32],
+      ),
+    ),
+  ),
+  "ldr/index": (
+    content: include "ldr/index.typ",
+    title: [LDR],
+    sub: (
+      "ldr/how-it-works": (
+        content: include "ldr/how-it-works.typ",
+        title: [How it works?],
+      ),
+      "ldr/led/index": (
+        content: include "ldr/led/index.typ",
+        title: [LDR With LED],
+        sub: (
+          "ldr/led/code": (
+            content: include "ldr/led/code.typ",
+            title: [Code],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "wifi/index": (
+    content: include "wifi/index.typ",
+    title: [Wi-Fi],
+    sub: (
+      "wifi/sta-mode-access-website": (
+        content: include "wifi/sta-mode-access-website.typ",
+        title: [Station Mode],
+      ),
+      "wifi/embassy/async-access-website": (
+        content: include "wifi/embassy/async-access-website.typ",
+        title: [Access Website (Embassy)],
+        sub: (
+          "wifi/embassy/connecting-wifi": (
+            content: include "wifi/embassy/connecting-wifi.typ",
+            title: [Connecting Wifi],
+          ),
+          "wifi/embassy/http-request": (
+            content: include "wifi/embassy/http-request.typ",
+            title: [HTTP Request],
+          ),
+        ),
+      ),
+      "wifi/web-server/index": (
+        content: include "wifi/web-server/index.typ",
+        title: [Webserver on ESP32],
+        sub: (
+          "wifi/web-server/wifi": (
+            content: include "wifi/web-server/wifi.typ",
+            title: [Wi-Fi module],
+          ),
+          "wifi/web-server/serve-website": (
+            content: include "wifi/web-server/serve-website.typ",
+            title: [Serve Webpage],
+          ),
+          "wifi/web-server/exposing-to-internet": (
+            content: include "wifi/web-server/exposing-to-internet.typ",
+            title: [Exposing to Internet],
+          ),
+        ),
+      ),
+      "wifi/static-ip": (
+        content: include "wifi/static-ip.typ",
+        title: [Static IP],
+      ),
+      "wifi/led/index": (
+        content: include "wifi/led/index.typ",
+        title: [Control LED],
+        sub: (
+          "wifi/led/webpage-control-led": (
+            content: include "wifi/led/webpage-control-led.typ",
+            title: [API and Webpage],
+          ),
+        ),
+      ),
+      "wifi/access-point/index": (
+        content: include "wifi/access-point/index.typ",
+        title: [Create Wi-Fi],
+        sub: (
+          "wifi/access-point/running": (
+            content: include "wifi/access-point/running.typ",
+            title: [How to Run?],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "i2c/index": (
+    content: include "i2c/index.typ",
+    title: [I2C],
+    sub: (
+      "i2c/i2c-and-rust": (
+        content: include "i2c/i2c-and-rust.typ",
+        title: [I2C in Embedded Rust],
+      ),
+      "i2c/esp32-i2c": (
+        content: include "i2c/esp32-i2c.typ",
+        title: [ESP32 I2C],
+      ),
+    ),
+  ),
+  "oled/index": (
+    content: include "oled/index.typ",
+    title: [OLED Display],
+    sub: (
+      "oled/how-it-works": (
+        content: include "oled/how-it-works.typ",
+        title: [How it works?],
+      ),
+      "oled/circuit": (
+        content: include "oled/circuit.typ",
+        title: [Circuit],
+      ),
+      "oled/crates": (
+        content: include "oled/crates.typ",
+        title: [Crates],
+      ),
+      "oled/hello-rust/index": (
+        content: include "oled/hello-rust/index.typ",
+        title: [Hello, Rust!],
+      ),
+      "oled/draw-image/index": (
+        content: include "oled/draw-image/index.typ",
+        title: [Draw Image],
+        sub: (
+          "oled/draw-image/code": (
+            content: include "oled/draw-image/code.typ",
+            title: [Code],
+          ),
+          "oled/draw-image/multi-byte": (
+            content: include "oled/draw-image/multi-byte.typ",
+            title: [MultiByte],
+          ),
+          "oled/draw-image/multi-byte-code": (
+            content: include "oled/draw-image/multi-byte-code.typ",
+            title: [Code],
+          ),
+          "oled/draw-image/bitmap": (
+            content: include "oled/draw-image/bitmap.typ",
+            title: [BMP File],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "thermistor/index": (
+    content: include "thermistor/index.typ",
+    title: [Thermistor],
+    sub: (
+      "thermistor/voltage-divider": (
+        content: include "thermistor/voltage-divider.typ",
+        title: [NTC and Voltage Divider],
+      ),
+      "thermistor/adc": (
+        content: include "thermistor/adc.typ",
+        title: [ADC],
+        sub: (
+          "thermistor/esp32-non-linear": (
+            content: include "thermistor/esp32-non-linear.typ",
+            title: [ESP32 ADC Accuracy],
+          ),
+        ),
+      ),
+      "thermistor/non-linear": (
+        content: include "thermistor/non-linear.typ",
+        title: [Non-Linear],
+        sub: (
+          "thermistor/b-equation": (
+            content: include "thermistor/b-equation.typ",
+            title: [B Equation],
+          ),
+          "thermistor/steinhart": (
+            content: include "thermistor/steinhart.typ",
+            title: [Steinhart Equation],
+          ),
+        ),
+      ),
+      "thermistor/circuit": (
+        content: include "thermistor/circuit.typ",
+        title: [Circuit],
+      ),
+      "thermistor/print-adc": (
+        content: include "thermistor/print-adc.typ",
+        title: [Print ADC],
+      ),
+      "thermistor/oled/index": (
+        content: include "thermistor/oled/index.typ",
+        title: [Temperature on OLED],
+        sub: (
+          "thermistor/oled/code": (
+            content: include "thermistor/oled/code.typ",
+            title: [Code],
+          ),
+        ),
+      ),
+       //# TODO: Temperature on WebServer
+    ),
+  ),
+  "spi/index": (
+    content: include "spi/index.typ",
+    title: [SPI],
+    sub: (
+      "spi/spi-and-rust": (
+        content: include "spi/spi-and-rust.typ",
+        title: [SPI in Rust Ecosystem],
+      ),
+      "spi/esp32-spi": (
+        content: include "spi/esp32-spi.typ",
+        title: [ESP32 SPI],
+      ),
+    ),
+  ),
+  "sdcard/index": (
+    content: include "sdcard/index.typ",
+    title: [SD Card (MMC/SDC)],
+    sub: (
+      "sdcard/circuit": (
+        content: include "sdcard/circuit.typ",
+        title: [Circuit],
+      ),
+      "sdcard/read-sdcard": (
+        content: include "sdcard/read-sdcard.typ",
+        title: [Read From SD Card],
+      ),
+      "sdcard/write-sdcard": (
+        content: include "sdcard/write-sdcard.typ",
+        title: [Write To SD Card],
+      ),
+    ),
+  ),
+  "rfid/index": (
+    content: include "rfid/index.typ",
+    title: [RFID (RC522)],
+    sub: (
+      "rfid/rc522": (
+        content: include "rfid/rc522.typ",
+        title: [Hardware],
+      ),
+      "rfid/mifare": (
+        content: include "rfid/mifare.typ",
+        title: [MIFARE],
+      ),
+      "rfid/flow": (
+        content: include "rfid/flow.typ",
+        title: [Flow],
+      ),
+      "rfid/circuit": (
+        content: include "rfid/circuit.typ",
+        title: [Circuit],
+      ),
+      "rfid/read-uid": (
+        content: include "rfid/read-uid.typ",
+        title: [Read UID],
+      ),
+      "rfid/read-data": (
+        content: include "rfid/read-data.typ",
+        title: [Read Data],
+        sub: (
+          "rfid/dump-memory": (
+            content: include "rfid/dump-memory.typ",
+            title: [Dump Memory],
+          ),
+        ),
+      ),
+      "rfid/access-bits": (
+        content: include "rfid/access-bits.typ",
+        title: [Access control],
+        sub: (
+          "rfid/access-bits-calculator": (
+            content: include "rfid/access-bits-calculator.typ",
+            title: [AccessBits Calc],
+          ),
+        ),
+      ),
+      "rfid/write-data": (
+        content: include "rfid/write-data.typ",
+        title: [Write Data],
+        sub: (
+          "rfid/change-auth-key": (
+            content: include "rfid/change-auth-key.typ",
+            title: [Change Auth Key],
+          ),
+        ),
+      ),
+      "rfid/project-ideas": (
+        content: include "rfid/project-ideas.typ",
+        title: [Project Ideas],
+      ),
+    ),
+  ),
+  "joystick/index": (
+    content: include "joystick/index.typ",
+    title: [Joystick],
+    sub: (
+      "joystick/movement-and-12-bit-adc-value": (
+        content: include "joystick/movement-and-12-bit-adc-value.typ",
+        title: [Movement and ADC],
+      ),
+      "joystick/pin-layout": (
+        content: include "joystick/pin-layout.typ",
+        title: [Pin layout],
+      ),
+      "joystick/circuit": (
+        content: include "joystick/circuit.typ",
+        title: [Circuit],
+      ),
+      "joystick/print-adc-values": (
+        content: include "joystick/print-adc-values.typ",
+        title: [Print ADC Values],
+      ),
+    ),
+  ),
+  "bluetooth/index": (
+    content: include "bluetooth/index.typ",
+    title: [Bluetooth],
+    sub: (
+      "bluetooth/ble/index": (
+        content: include "bluetooth/ble/index.typ",
+        title: [BLE],
+      ),
+      "bluetooth/ble/gap": (
+        content: include "bluetooth/ble/gap.typ",
+        title: [GAP],
+      ),
+      "bluetooth/ble/gatt": (
+        content: include "bluetooth/ble/gatt.typ",
+        title: [GATT],
+      ),
+      "bluetooth/trouble/index": (
+        content: include "bluetooth/trouble/index.typ",
+        title: [Hello TrouBLE],
+        sub: (
+          "bluetooth/trouble/ble-module": (
+            content: include "bluetooth/trouble/ble-module.typ",
+            title: [BLE Module],
+          ),
+          "bluetooth/trouble/running-ble-stack": (
+            content: include "bluetooth/trouble/running-ble-stack.typ",
+            title: [Run BLE Stack],
+          ),
+          "bluetooth/trouble/advertise": (
+            content: include "bluetooth/trouble/advertise.typ",
+            title: [Advertise],
+          ),
+          "bluetooth/trouble/gatt-events": (
+            content: include "bluetooth/trouble/gatt-events.typ",
+            title: [GATT Events],
+          ),
+          "bluetooth/trouble/notifier": (
+            content: include "bluetooth/trouble/notifier.typ",
+            title: [Notifier],
+          ),
+          "bluetooth/trouble/connect": (
+            content: include "bluetooth/trouble/connect.typ",
+            title: [Mobile Client],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "lcd/index": (
+    content: include "lcd/index.typ",
+    title: [LCD],
+    sub: (
+      "lcd/how-it-works": (
+        content: include "lcd/how-it-works.typ",
+        title: [How it works?],
+      ),
+      "lcd/pin-layout": (
+        content: include "lcd/pin-layout.typ",
+        title: [Pin Layout],
+      ),
+      "lcd/circuit": (
+        content: include "lcd/circuit.typ",
+        title: [Circuit],
+      ),
+      "lcd/hello-rust": (
+        content: include "lcd/hello-rust.typ",
+        title: [Hello, Rust!],
+      ),
+      "lcd/supported-characters": (
+        content: include "lcd/supported-characters.typ",
+        title: [Supported Characters],
+      ),
+      "lcd/custom-chars": (
+        content: include "lcd/custom-chars.typ",
+        title: [Custom Characters],
+        sub: (
+          "lcd/lcd-custom-char-generator": (
+            content: include "lcd/lcd-custom-char-generator.typ",
+            title: [Generator],
+          ),
+          "lcd/display-custom-chars": (
+            content: include "lcd/display-custom-chars.typ",
+            title: [Display on LCD],
+          ),
+          "lcd/multi-custom-gen": (
+            content: include "lcd/multi-custom-gen.typ",
+            title: [Multi Generator],
+          ),
+          "lcd/multi-custom-character": (
+            content: include "lcd/multi-custom-character.typ",
+            title: [Multi Custom],
+          ),
+          "lcd/custom-symbols-index": (
+            content: include "lcd/custom-symbols-index.typ",
+            title: [Symbols Index],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "e-ink/index": (
+    content: include "e-ink/index.typ",
+    title: [e-Ink (e-Paper)],
+    sub: (
+      "e-ink/how-it-works": (
+        content: include "e-ink/how-it-works.typ",
+        title: [How it works?],
+      ),
+      "e-ink/circuit": (
+        content: include "e-ink/circuit.typ",
+        title: [Circuit],
+      ),
+      "e-ink/draw-text": (
+        content: include "e-ink/draw-text.typ",
+        title: [Draw Text],
+      ),
+      "e-ink/draw-image": (
+        content: include "e-ink/draw-image.typ",
+        title: [Draw Image],
+      ),
+      "e-ink/weather-station/index": (
+        content: include "e-ink/weather-station/index.typ",
+        title: [Weather Station],
+        sub: (
+          "e-ink/weather-station/icons": (
+            content: include "e-ink/weather-station/icons.typ",
+            title: [icons],
+          ),
+          "e-ink/weather-station/wifi": (
+            content: include "e-ink/weather-station/wifi.typ",
+            title: [Wi-Fi],
+          ),
+          "e-ink/weather-station/weather-api": (
+            content: include "e-ink/weather-station/weather-api.typ",
+            title: [API],
+          ),
+          "e-ink/weather-station/dashboard": (
+            content: include "e-ink/weather-station/dashboard.typ",
+            title: [Dashboard],
+          ),
+          "e-ink/weather-station/main": (
+            content: include "e-ink/weather-station/main.typ",
+            title: [Fun],
+          ),
+        ),
+      ),
+    ),
+  ),
+  "tft-display/index": (
+    content: include "tft-display/index.typ",
+    title: [TFT Display],
+    sub: (
+      "tft-display/circuit": (
+        content: include "tft-display/circuit.typ",
+        title: [Circuit],
+      ),
+      "tft-display/draw-text": (
+        content: include "tft-display/draw-text.typ",
+        title: [Write Text],
+      ),
+      "tft-display/draw-image": (
+        content: include "tft-display/draw-image.typ",
+        title: [Draw Image],
+      ),
+    ),
+  ),
+  "ratatui/index": (
+    content: include "ratatui/index.typ",
+    title: [Ratatui],
+    sub: (
+      "ratatui/hello-rust/mousefood": (
+        content: include "ratatui/hello-rust/mousefood.typ",
+        title: [Hello Rat],
+      ),
+      "ratatui/hello-rust/using-mipidsi": (
+        content: include "ratatui/hello-rust/using-mipidsi.typ",
+        title: [Using `mipidsi`],
+      ),
+    ),
+  ),
+  "projects": (
+    content: include "projects.typ",
+    title: [Projects],
+  ),
+)

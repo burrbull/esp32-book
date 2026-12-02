@@ -1,5 +1,3 @@
-{{\#title Learn Embedded Rust with ESP32 IoT Projects | impl Rust for
-ESP32}}
 
 = Intro
 <intro>

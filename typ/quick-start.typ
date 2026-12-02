@@ -1,4 +1,3 @@
-{{\#title ESP32 Rust Quick Start: Blink LED with Embedded Rust}}
 
 = Quick Start - Hello Embedded World !
 <quick-start---hello-embedded-world>

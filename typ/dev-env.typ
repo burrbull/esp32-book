@@ -1,5 +1,3 @@
-{{\#title How to Set Up Development Environment for Embedded Rust with
-ESP32}}
 
 = Development Environment
 <development-environment>

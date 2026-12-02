@@ -1,4 +1,4 @@
-{{\#title ESP32 DevKit V1 Pinout Diagram Explained for Beginners}}
+#import "../../config.typ": *
 
 = ESP32 Pinout
 <esp32-pinout>
