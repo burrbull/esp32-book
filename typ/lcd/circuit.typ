@@ -1,4 +1,4 @@
-{{\#title Connecting LCD Display to ESP32 | Embedded Rust Book}}
+
 
 = Connecting LCD Display (LCD1602) to the ESP32
 <connecting-lcd-display-lcd1602-to-the-esp32>

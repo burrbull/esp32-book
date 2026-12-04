@@ -1,4 +1,4 @@
-{{\#title Connect a Waveshare e-Ink Display to ESP32 Using SPI}}
+
 
 = Circuit
 <circuit>

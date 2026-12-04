@@ -1,5 +1,4 @@
-{{\#title How HC-SR04 Ultrasonic Sensors Work | impl Rust for ESP32
-Book}}
+
 
 = How Does an Ultrasonic Sensor Work?
 <how-does-an-ultrasonic-sensor-work>

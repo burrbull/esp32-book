@@ -1,5 +1,4 @@
-{{\#title ESP32 e-Ink Display Working Principle and Partial Refresh
-Explained}}
+
 
 = How it works?
 <how-it-works>

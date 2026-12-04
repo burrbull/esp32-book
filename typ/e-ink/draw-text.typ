@@ -1,4 +1,4 @@
-{{\#title How to Write Text on an e-Ink Display with ESP32 and Rust}}
+
 
 = Write Text on e-Paper (e-ink) Display using ESP32
 <write-text-on-e-paper-e-ink-display-using-esp32>

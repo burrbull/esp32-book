@@ -1,4 +1,4 @@
-{{\#title Building a no\_std ESP32 Rust Project from Scratch}}
+
 
 = From std to no\_std
 <from-std-to-no_std>

@@ -1,4 +1,4 @@
-{{\#title Write Data to MIFARE Classic RFID Cards on ESP32 in Rust}}
+
 
 = Write Data
 <write-data>

@@ -1,5 +1,4 @@
-{{\#title Write Rust Code for Multibyte Image Rendering on ESP32 and
-OLED}}
+
 
 = Code
 <code>

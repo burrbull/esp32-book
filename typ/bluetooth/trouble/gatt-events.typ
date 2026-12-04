@@ -1,4 +1,4 @@
-{{\#title ESP32 Bluetooth BLE GATT Event Handling in Rust}}
+
 
 = GATT Events
 <gatt-events>

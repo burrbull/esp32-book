@@ -1,4 +1,4 @@
-{{\#title Writing Rust code to smoothly rotate Servo motor with ESP32}}
+
 
 = Writing Rust code to smoothly rotate Servo motor with ESP32
 <writing-rust-code-to-smoothly-rotate-servo-motor-with-esp32>

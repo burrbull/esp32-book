@@ -1,4 +1,4 @@
-{{\#title Active vs Passive Buzzer Explained for ESP32 Projects}}
+
 
 = Buzzer
 <buzzer>

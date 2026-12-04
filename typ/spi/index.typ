@@ -1,4 +1,4 @@
-{{\#title ESP32 SPI Tutorial: Serial Peripheral Interface Explained}}
+
 
 = Serial Peripheral Interface (SPI)
 <serial-peripheral-interface-spi>

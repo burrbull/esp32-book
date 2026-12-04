@@ -1,4 +1,4 @@
-{{\#title Rust ESP32 e-Ink Weather Icons Using tinybmp and build.rs}}
+
 
 = Icons
 <icons>

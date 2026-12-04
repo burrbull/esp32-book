@@ -1,5 +1,3 @@
-{{\#title Embedded Rust Abstraction Layers Explained: BSP, HAL, and
-PAC}}
 
 = Abstraction Layers
 <abstraction-layers>

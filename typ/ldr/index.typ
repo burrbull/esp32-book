@@ -1,4 +1,4 @@
-{{\#title LDR Light Sensor with ESP32 and Embedded Rust Project}}
+
 
 = LDR (Light Dependent Resistor)
 <ldr-light-dependent-resistor>

@@ -1,4 +1,4 @@
-{{\#title Draw Raw 1BPP Images on an OLED Display with ESP32}}
+
 
 = Draw Raw Image on OLED Display with ESP32
 <draw-raw-image-on-oled-display-with-esp32>

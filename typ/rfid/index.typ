@@ -1,4 +1,4 @@
-{{\#title Understanding RFID Technology and RC522 Module for ESP32}}
+
 
 = RFID
 <rfid>

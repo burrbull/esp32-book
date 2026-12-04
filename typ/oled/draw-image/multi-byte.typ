@@ -1,4 +1,4 @@
-{{\#title Working with Multi-Byte Bitmap Data on SSD1306 OLED Displays}}
+
 
 = Using Multiple Bytes to Represent Wider Pixel Widths
 <using-multiple-bytes-to-represent-wider-pixel-widths>

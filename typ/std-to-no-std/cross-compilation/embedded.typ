@@ -1,4 +1,4 @@
-{{\#title Bare Metal Rust on ESP32: no\_std and Target Configuration}}
+
 
 = Compiling for Microcontroller
 <compiling-for-microcontroller>

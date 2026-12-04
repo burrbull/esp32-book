@@ -1,5 +1,4 @@
-{{\#title How to Configure Rust Toolchains for ESP32 Embedded
-Development}}
+
 
 = Toolchain
 <toolchain>

@@ -1,5 +1,4 @@
-{{\#title Understanding SpiBus and SpiDevice in Embedded Rust for
-ESP32}}
+
 
 = Using SPI with Embedded Rust Ecosystem
 <using-spi-with-embedded-rust-ecosystem>

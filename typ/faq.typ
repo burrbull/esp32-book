@@ -1,4 +1,4 @@
-{{\#title Embedded Rust ESP32 FAQ: Toolchain, Boards, and Errors}}
+
 
 = FAQ
 <faq>

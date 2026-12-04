@@ -1,4 +1,4 @@
-{{\#title Create a Ratatui Dashboard on ESP32 Using Embedded Rust}}
+
 
 = Using `mipidsi` crate
 <using-mipidsi-crate>

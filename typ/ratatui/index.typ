@@ -1,4 +1,4 @@
-{{\#title Using Ratatui on ESP32 Displays with Embedded Rust}}
+
 
 = Ratatui
 <ratatui>

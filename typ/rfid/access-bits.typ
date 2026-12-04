@@ -1,5 +1,4 @@
-{{\#title Understanding MIFARE Access Conditions and Sector
-Permissions}}
+
 
 = Access Control
 <access-control>

@@ -1,4 +1,4 @@
-{{\#title Rust Async Wi-Fi Setup on ESP32 with Embassy and esp-radio}}
+
 
 = Wi-Fi module
 <wi-fi-module>

@@ -1,4 +1,4 @@
-{{\#title Generate Custom LCD Characters for HD44780 Displays}}
+
 
 = LCD Custom Character Generator (5x8 Grid)
 <lcd-custom-character-generator-5x8-grid>

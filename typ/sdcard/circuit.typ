@@ -1,4 +1,4 @@
-{{\#title Connect ESP32 to MicroSD Card Module Using SPI in Rust}}
+
 
 = Circuit
 <circuit>

@@ -1,5 +1,4 @@
-{{\#title ESP32 LEDC PWM Controller Explained | impl Rust for ESP32
-Book}}
+
 
 = LED PWM Controller(LEDC)
 <led-pwm-controllerledc>

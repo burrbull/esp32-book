@@ -1,5 +1,4 @@
-{{\#title Learn How to Make an ESP32 Web Server Publicly Accessible |
-impl Rust}}
+
 
 = Exposing the ESP32 web server to internet
 <exposing-the-esp32-web-server-to-internet>

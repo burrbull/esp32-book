@@ -1,4 +1,4 @@
-{{\#title ESP32 Thermistor B Equation Temperature Calculation in Rust}}
+
 
 = B Equation
 <b-equation>

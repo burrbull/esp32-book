@@ -1,5 +1,4 @@
-{{\#title ESP32 Steinhart-Hart Equation Temperature Calculation in
-Rust}}
+
 
 = Steinhart Hart equation
 <steinhart-hart-equation>

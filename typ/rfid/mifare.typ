@@ -1,4 +1,4 @@
-{{\#title MIFARE Classic 1K Card Memory Layout Explained for ESP32}}
+
 
 = MIFARE
 <mifare>

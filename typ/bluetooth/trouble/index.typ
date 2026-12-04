@@ -1,5 +1,4 @@
-{{\#title How to Write Rust Code for Using Bluetooth Low Energy (BLE) on
-ESP32}}
+
 
 = How to Write Rust Code for Using Bluetooth Low Energy (BLE) on ESP32
 <how-to-write-rust-code-for-using-bluetooth-low-energy-ble-on-esp32>

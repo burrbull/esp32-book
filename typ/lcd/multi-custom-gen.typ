@@ -1,4 +1,4 @@
-{{\#title Multi Custom Character Generator for LCD1602 Displays}}
+
 
 = Multi Custom Character Generator
 <multi-custom-character-generator>

@@ -1,4 +1,4 @@
-{{\#title ESP32 LDR Light Sensor Project with LED Control in Rust}}
+
 
 = Turn on an LED in the Dark with a Photoresistor and ESP32 Using Rust
 <turn-on-an-led-in-the-dark-with-a-photoresistor-and-esp32-using-rust>

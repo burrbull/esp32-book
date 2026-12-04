@@ -1,4 +1,4 @@
-{{\#title Rust Code to Draw Raw Images on OLED Display with ESP32}}
+
 
 = Code
 <code>

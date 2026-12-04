@@ -1,4 +1,4 @@
-{{\#title ESP32 PWM LED Dimming with External LED in Embedded Rust}}
+
 
 = Using external LED
 <using-external-led>

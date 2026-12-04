@@ -1,4 +1,4 @@
-{{\#title Learn How Linker Scripts Work in ESP32 Embedded Rust}}
+
 
 = Linker Script
 <linker-script>

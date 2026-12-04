@@ -1,5 +1,4 @@
-{{\#title Building a Simple Burglar Alarm with ESP32, PIR Sensor, and
-Rust}}
+
 
 = Building a Simple Burglar Alarm with ESP32, PIR Sensor, and Rust
 <building-a-simple-burglar-alarm-with-esp32-pir-sensor-and-rust>

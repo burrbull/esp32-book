@@ -1,5 +1,4 @@
-{{\#title Rust code to Read RFID Sectors and Blocks on ESP32 with
-MFRC522}}
+
 
 = Dump Entire Memory
 <dump-entire-memory>

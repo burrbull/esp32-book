@@ -1,4 +1,4 @@
-{{\#title ESP32 Buzzer Wiring Tutorial for Beginners}}
+
 
 = Connecting Buzzer with ESP32
 <connecting-buzzer-with-esp32>

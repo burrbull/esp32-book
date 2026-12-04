@@ -1,4 +1,4 @@
-{{\#title Understanding NTC Thermistors in a Voltage Divider Circuit}}
+
 
 = NTC and Voltage Divider
 <ntc-and-voltage-divider>

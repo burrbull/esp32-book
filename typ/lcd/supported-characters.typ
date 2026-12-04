@@ -1,4 +1,4 @@
-{{\#title HD44780 LCD Character Set and Supported Characters Explained}}
+
 
 = Supported Characters
 <supported-characters>

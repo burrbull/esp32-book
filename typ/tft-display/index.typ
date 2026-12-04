@@ -1,4 +1,4 @@
-{{\#title Getting Started with TFT Displays on ESP32 Using Rust}}
+
 
 = TFT Display
 <tft-display>

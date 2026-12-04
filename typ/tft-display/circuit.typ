@@ -1,4 +1,4 @@
-{{\#title Connect an ILI9341 TFT Display to ESP32 Using SPI}}
+
 
 = Connect ESP32 with TFT Display
 <connect-esp32-with-tft-display>

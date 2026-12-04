@@ -1,4 +1,4 @@
-{{\#title ESP32 Wi-Fi Programming with Embedded Rust}}
+
 
 = Wi-Fi
 <wi-fi>

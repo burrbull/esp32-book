@@ -1,4 +1,4 @@
-{{\#title Async Programming in Embedded Rust with Embassy}}
+
 
 = Async
 <async>

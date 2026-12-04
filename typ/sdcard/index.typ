@@ -1,4 +1,4 @@
-{{\#title SD Card and MicroSD Card Basics for ESP32 and Embedded Rust}}
+
 
 = SD Card (SDC/MMC)
 <sd-card-sdcmmc>

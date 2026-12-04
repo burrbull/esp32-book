@@ -1,4 +1,4 @@
-{{\#title Build a Bluetooth BLE Peripheral on ESP32 with Rust}}
+
 
 = Running BLE Stack
 <running-ble-stack>

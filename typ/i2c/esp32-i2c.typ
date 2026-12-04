@@ -1,4 +1,4 @@
-{{\#title Learn How to Use I2C on ESP32 with Embedded Rust}}
+
 
 = ESP32 I2C Bus Interfaces
 <esp32-i2c-bus-interfaces>

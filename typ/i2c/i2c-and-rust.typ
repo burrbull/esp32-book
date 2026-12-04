@@ -1,4 +1,4 @@
-{{\#title Using I2C in the Embedded Rust Ecosystem}}
+
 
 = Using I2C with the Embedded Rust Ecosystem
 <using-i2c-with-the-embedded-rust-ecosystem>

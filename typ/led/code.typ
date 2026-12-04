@@ -1,4 +1,4 @@
-{{\#title Writing Rust Code to Create an LED Fading Effect on ESP32}}
+
 
 = Writing Rust Code to Create an LED Fading Effect on ESP32
 <writing-rust-code-to-create-an-led-fading-effect-on-esp32>

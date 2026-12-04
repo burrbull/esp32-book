@@ -1,4 +1,4 @@
-{{\#title Connect to ESP32 Bluetooth BLE Server Using nRF Connect}}
+
 
 = Connecting to Our BLE Server Using nRF Connect Mobile App
 <connecting-to-our-ble-server-using-nrf-connect-mobile-app>

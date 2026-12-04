@@ -1,4 +1,4 @@
-{{\#title Writing Rust Code Use HC-SR04 Ultrasonic Sensor with ESP32}}
+
 
 = Writing Rust Code Use HC-SR04 Ultrasonic Sensor with ESP32
 <writing-rust-code-use-hc-sr04-ultrasonic-sensor-with-esp32>

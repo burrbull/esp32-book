@@ -1,4 +1,4 @@
-{{\#title Build Your First Ratatui App on ESP32 with Rust}}
+
 
 = Hello, Rat
 <hello-rat>

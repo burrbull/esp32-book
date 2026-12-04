@@ -1,4 +1,4 @@
-{{\#title Controlling an ESP32 LED with Rust and esp-hal}}
+
 
 = LED
 <led>

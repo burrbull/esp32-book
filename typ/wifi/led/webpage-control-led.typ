@@ -1,4 +1,4 @@
-{{\#title ESP32 Wi-Fi LED Control Through a Browser Using Rust}}
+
 
 = Control ESP32 LED with Webpage
 <control-esp32-led-with-webpage>

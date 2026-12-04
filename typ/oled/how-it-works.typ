@@ -1,4 +1,4 @@
-{{\#title How SSD1306 OLED Displays Work}}
+
 
 = How OLED module works?
 <how-oled-module-works>

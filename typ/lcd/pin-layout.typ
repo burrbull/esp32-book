@@ -1,4 +1,4 @@
-{{\#title LCD1602 I2C Pinout and Pin Functions for ESP32 | impl Rust}}
+
 
 = Pin Layout
 <pin-layout>

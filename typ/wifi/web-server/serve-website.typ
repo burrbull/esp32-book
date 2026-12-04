@@ -1,4 +1,4 @@
-{{\#title Serve HTML Pages from ESP32 Using Rust and picoserve}}
+
 
 = Web Module - Serve Webpage
 <web-module---serve-webpage>

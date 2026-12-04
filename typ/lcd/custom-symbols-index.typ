@@ -1,4 +1,4 @@
-{{\#title HD44780 LCD Custom Symbol Library for ESP32 and Rust}}
+
 
 = Symbols Index
 <symbols-index>

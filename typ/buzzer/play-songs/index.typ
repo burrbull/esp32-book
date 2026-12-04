@@ -1,4 +1,4 @@
-{{\#title Playing Musical Notes on ESP32 Using PWM and Rust}}
+
 
 = Playing Songs on a Passive Buzzer Using Rust and ESP32
 <playing-songs-on-a-passive-buzzer-using-rust-and-esp32>

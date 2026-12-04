@@ -1,4 +1,4 @@
-{{\#title How to Draw Custom Symbols on an I2C LCD Display with Rust}}
+
 
 = Ferris on LCD Display
 <ferris-on-lcd-display>

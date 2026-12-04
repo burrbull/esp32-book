@@ -1,4 +1,4 @@
-{{\#title ESP32 Access Point Mode and Web Server in Embedded Rust}}
+
 
 = Access Point - Create Wi-Fi network on ESP32
 <access-point---create-wi-fi-network-on-esp32>

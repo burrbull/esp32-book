@@ -1,4 +1,4 @@
-{{\#title Using an SSD1306 OLED Display with ESP32}}
+
 
 = OLED Display with ESP32
 <oled-display-with-esp32>

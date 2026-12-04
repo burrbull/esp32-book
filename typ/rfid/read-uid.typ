@@ -1,4 +1,4 @@
-{{\#title Read RFID Tag UID with RC522 and ESP32 in Embedded Rust}}
+
 
 = Read UID
 <read-uid>

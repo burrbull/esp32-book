@@ -1,5 +1,4 @@
-{{\#title Show Thermistor Temperature on SSD1306 OLED with ESP32 and
-Rust}}
+
 
 = Displaying Temperature on an OLED Display
 <displaying-temperature-on-an-oled-display>

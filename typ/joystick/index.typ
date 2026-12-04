@@ -1,4 +1,4 @@
-{{\#title Joystick Module Basics and Working with ESP32 in Rust}}
+
 
 = Joystick
 <joystick>

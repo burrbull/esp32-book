@@ -1,4 +1,4 @@
-{{\#title Learn Thermistor Temperature Measurement with ESP32}}
+
 
 = Thermistor
 <thermistor>

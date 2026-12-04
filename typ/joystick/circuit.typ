@@ -1,4 +1,4 @@
-{{\#title Connect Joystick Module to ESP32 Using ADC Pins | impl Rust}}
+
 
 = Connecting the Joystick to the ESP32
 <connecting-the-joystick-to-the-esp32>

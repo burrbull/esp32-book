@@ -1,4 +1,4 @@
-{{\#title Understanding Bluetooth Low Energy (BLE) on ESP32 in Rust}}
+
 
 = BLE
 <ble>

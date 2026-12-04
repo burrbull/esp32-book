@@ -1,4 +1,4 @@
-{{\#title Learn HC-SR04 Wiring and Voltage Divider with ESP32}}
+
 
 = Connecting HC-SR04 ultrasonic sensor with ESP32
 <connecting-hc-sr04-ultrasonic-sensor-with-esp32>

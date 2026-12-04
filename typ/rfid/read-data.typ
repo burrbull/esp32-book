@@ -1,4 +1,4 @@
-{{\#title Read RFID Tag Data Blocks with RC522 and ESP32 in Rust}}
+
 
 = Read the data
 <read-the-data>

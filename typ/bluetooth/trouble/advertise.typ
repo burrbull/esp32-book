@@ -1,4 +1,4 @@
-{{\#title ESP32 Bluetooth Advertising and Device Discovery in Rust}}
+
 
 = BLE Advertising
 <ble-advertising>

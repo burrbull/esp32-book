@@ -1,4 +1,4 @@
-{{\#title ESP32 LDR Light Sensor Project: Turn On LED in Darkness}}
+
 
 = Turn on LED(or Lamp) in low Light with ESP32
 <turn-on-ledor-lamp-in-low-light-with-esp32>

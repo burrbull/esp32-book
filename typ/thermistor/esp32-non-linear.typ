@@ -1,5 +1,4 @@
-{{\#title ESP32 ADC Non-Linearity Correction in Rust Using Lookup Table
-(LUT)}}
+
 
 = ADC non-linearity issue in ESP32
 <adc-non-linearity-issue-in-esp32>

@@ -1,4 +1,4 @@
-{{\#title ESP32 Active Buzzer Beep Tutorial with Embedded Rust}}
+
 
 = Creating a Beep Sound with an Active Buzzer Using ESP32 and Rust
 <creating-a-beep-sound-with-an-active-buzzer-using-esp32-and-rust>

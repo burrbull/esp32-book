@@ -1,5 +1,4 @@
-{{\#title Understanding Panic Handlers and panic\_halt in Embedded
-Rust}}
+
 
 = Panic Handler
 <panic-handler>

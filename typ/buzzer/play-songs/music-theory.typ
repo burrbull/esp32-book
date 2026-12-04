@@ -1,4 +1,4 @@
-{{\#title Learn Music Notes, BPM, and Sheet Music Basics}}
+
 
 = Introduction to Music Notes and Sheet Music
 <introduction-to-music-notes-and-sheet-music>

@@ -1,4 +1,4 @@
-{{\#title Bluetooth, BLE, and Bluetooth Classic on ESP32 Explained}}
+
 
 = Bluetooth
 <bluetooth>

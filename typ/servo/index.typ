@@ -1,4 +1,4 @@
-{{\#title How Servo Motors Work: PWM, Pulse Width, and ESP32 Control}}
+
 
 = Servo Motor
 <servo-motor>

@@ -1,4 +1,4 @@
-{{\#title Music Module for ESP32 Buzzer Songs in Embedded Rust}}
+
 
 = Music module (music.rs)
 <music-module-music.rs>

@@ -1,4 +1,4 @@
-{{\#title Learn ESP32 PWM LED Brightness Control with Embedded Rust}}
+
 
 = LED Fading effect
 <led-fading-effect>

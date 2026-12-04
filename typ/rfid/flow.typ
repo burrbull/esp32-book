@@ -1,4 +1,4 @@
-{{\#title RFID Communication Flow and MIFARE Card States Explained}}
+
 
 = Flow
 <flow>

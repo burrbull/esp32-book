@@ -1,4 +1,4 @@
-{{\#title Curated List of Embedded Projects Written in Rust for ESP32}}
+
 
 = Curated List of Projects Written in Rust for ESP32
 <curated-list-of-projects-written-in-rust-for-esp32>

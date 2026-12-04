@@ -1,5 +1,4 @@
-{{\#title Display Room Temperature on OLED Display Using ESP32 and
-Rust}}
+
 
 = Display Room Temperature on OLED Display Using ESP32 and Rust
 <display-room-temperature-on-oled-display-using-esp32-and-rust>

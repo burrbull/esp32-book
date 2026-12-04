@@ -1,5 +1,4 @@
-{{\#title Write Rust Code to Draw BMP Images on an OLED Display with
-ESP32}}
+
 
 = Using Bitmap Image file
 <using-bitmap-image-file>

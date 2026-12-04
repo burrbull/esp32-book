@@ -1,4 +1,4 @@
-{{\#title Analog to Digital Converter (ADC) in ESP32}}
+
 
 = Analog to Digital Converter (ADC) in ESP32
 <analog-to-digital-converter-adc-in-esp32>

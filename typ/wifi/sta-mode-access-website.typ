@@ -1,4 +1,4 @@
-{{\#title How to Connect ESP32 to Wi-Fi and Access Websites in Rust}}
+
 
 = How to Connect ESP32 to Wi-Fi and Access Websites
 <how-to-connect-esp32-to-wi-fi-and-access-websites>

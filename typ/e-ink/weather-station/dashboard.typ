@@ -1,5 +1,4 @@
-{{\#title Rust ESP32 Weather Dashboard: Drawing Weather Data on
-e-Paper}}
+
 
 = Dashboard
 <dashboard>

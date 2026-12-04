@@ -1,4 +1,4 @@
-{{\#title Create PIR Motion Sensor Project with ESP32 and Rust}}
+
 
 = PIR Sensor
 <pir-sensor>

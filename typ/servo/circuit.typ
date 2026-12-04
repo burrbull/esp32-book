@@ -1,4 +1,4 @@
-{{\#title Connecting an SG90 Servo Motor to ESP32 | Embedded Rust Book}}
+
 
 = Connection Overview
 <connection-overview>

@@ -1,4 +1,4 @@
-{{\#title Initializing esp-hal and Peripherals in Embedded Rust}}
+
 
 = Initialize ESP HAL
 <initialize-esp-hal>

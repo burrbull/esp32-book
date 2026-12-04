@@ -1,4 +1,4 @@
-{{\#title Connect RC522 RFID Reader to ESP32 Using SPI | impl Rust}}
+
 
 = Connecting RC522 with ESP32
 <connecting-rc522-with-esp32>

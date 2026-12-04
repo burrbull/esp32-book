@@ -1,4 +1,4 @@
-{{\#title PIR Motion Sensor Pinout and Connection Guide for ESP32}}
+
 
 = HC-SR501 Pinout
 <hc-sr501-pinout>

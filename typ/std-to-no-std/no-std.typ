@@ -1,6 +1,6 @@
-{{\#title Rust no\_std Tutorial for ESP32 and Embedded Systems}}
 
-= no\_std
+
+= no_std
 <no_std>
 Rust has two main foundational crates: std and core.
 

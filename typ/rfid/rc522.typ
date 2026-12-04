@@ -1,4 +1,4 @@
-{{\#title MFRC522 RFID Module Communication with ESP32 Using SPI}}
+
 
 = Meet the module
 <meet-the-module>

@@ -1,4 +1,4 @@
-{{\#title ESP32 MCPWM Explained for Motor Control and PWM}}
+
 
 = Motor Control Pulse Width Modulator (MCPWM)
 <motor-control-pulse-width-modulator-mcpwm>

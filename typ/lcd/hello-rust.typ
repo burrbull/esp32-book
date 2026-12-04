@@ -1,4 +1,4 @@
-{{\#title How to Display Text on an LCD1602 with ESP32 and Rust}}
+
 
 = "Hello, Rust!" in LCD Display
 <hello-rust-in-lcd-display>

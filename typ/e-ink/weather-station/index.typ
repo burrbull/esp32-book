@@ -1,5 +1,4 @@
-{{\#title Rust Weather Dashboard Project with ESP32 and e-Paper
-Display}}
+
 
 = Write Rust code to build a Weather Dashboard using E-Paper and ESP32
 <write-rust-code-to-build-a-weather-dashboard-using-e-paper-and-esp32>

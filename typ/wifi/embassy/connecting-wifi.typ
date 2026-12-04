@@ -1,4 +1,4 @@
-{{\#title Learn Async Wi-Fi Networking with ESP32 and Embassy}}
+
 
 = Connecting ESP32 to Wi-Fi with Embassy support
 <connecting-esp32-to-wi-fi-with-embassy-support>

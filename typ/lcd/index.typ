@@ -1,4 +1,4 @@
-{{\#title LCD1602 I2C Display with ESP32 in Embedded Rust}}
+
 
 = LCD Display
 <lcd-display>

@@ -1,5 +1,4 @@
-{{\#title Learn How PWM Controls Servo Motor Position | ESP32 Rust
-Book}}
+
 
 = Changing Servo motor's Position based on PWM Duty Cycle
 <changing-servo-motors-position-based-on-pwm-duty-cycle>

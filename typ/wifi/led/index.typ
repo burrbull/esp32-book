@@ -1,4 +1,4 @@
-{{\#title Build a Wi-Fi Controlled LED Project with ESP32 and Rust}}
+
 
 = Write Rust Code to Control ESP32 LED via Wi-Fi
 <write-rust-code-to-control-esp32-led-via-wi-fi>

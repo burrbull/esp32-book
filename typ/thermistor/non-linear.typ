@@ -1,4 +1,4 @@
-{{\#title How Thermistor Non-Linearity Affects Temperature Measurement}}
+
 
 = Thermistor Non-Linearity
 <thermistor-non-linearity>

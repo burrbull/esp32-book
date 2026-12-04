@@ -1,4 +1,4 @@
-{{\#title Understanding I2C for Embedded Systems and ESP32}}
+
 
 = Inter-Integrated Circuit (I2C)
 <inter-integrated-circuit-i2c>

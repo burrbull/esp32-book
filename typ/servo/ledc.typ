@@ -1,4 +1,4 @@
-{{\#title SG90 Servo Motor Control with LEDC PWM and Embedded Rust}}
+
 
 = ESP32's LEDC peripheral to control servo motor
 <esp32s-ledc-peripheral-to-control-servo-motor>

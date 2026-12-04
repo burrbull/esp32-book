@@ -1,4 +1,4 @@
-{{\#title Weather API Client for an ESP32 e-Ink Dashboard in Rust}}
+
 
 = Weather API
 <weather-api>

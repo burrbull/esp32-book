@@ -1,4 +1,4 @@
-{{\#title Read Thermistor Temperature with ESP32 ADC in Rust}}
+
 
 = Print ADC
 <print-adc>

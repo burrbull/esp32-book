@@ -1,4 +1,4 @@
-{{\#title How to Draw Large Custom LCD Characters on ESP32 with Rust}}
+
 
 = Multi Custom character
 <multi-custom-character>

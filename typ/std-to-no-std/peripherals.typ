@@ -1,5 +1,4 @@
-{{\#title What Are Microcontroller Peripherals? | impl Rust for ESP32
-Book}}
+
 
 = Peripherals
 <peripherals>

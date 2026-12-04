@@ -1,5 +1,4 @@
-{{\#title ESP32 e-Ink Graphics Tutorial with embedded-graphics and
-Rust}}
+
 
 = Draw image or shape on e-Paper (e-ink) Display using ESP32
 <draw-image-or-shape-on-e-paper-e-ink-display-using-esp32>

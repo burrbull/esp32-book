@@ -1,4 +1,4 @@
-{{\#title Read Files from an SD Card on ESP32 Using Embedded Rust}}
+
 
 = Write Rust code to read a file from an SD card using the ESP32.
 <write-rust-code-to-read-a-file-from-an-sd-card-using-the-esp32.>

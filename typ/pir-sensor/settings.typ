@@ -1,5 +1,4 @@
-{{\#title Configuring HC-SR501 PIR Motion Sensor Detection Range and
-Output Timing}}
+
 
 = Adjusting the PIR Sensor Settings
 <adjusting-the-pir-sensor-settings>

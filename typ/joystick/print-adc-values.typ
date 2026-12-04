@@ -1,4 +1,4 @@
-{{\#title Read Joystick ADC Values on ESP32 in Embedded Rust}}
+
 
 = Print Joystick Movement ADC Values
 <print-joystick-movement-adc-values>

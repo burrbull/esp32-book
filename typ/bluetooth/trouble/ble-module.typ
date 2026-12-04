@@ -1,4 +1,4 @@
-{{\#title Create a BLE GATT Server on ESP32 Using Rust and Trouble}}
+
 
 = BLE Module
 <ble-module>

@@ -1,5 +1,4 @@
-{{\#title Voltage Divider Explained for Embedded Rust and ESP32
-Projects}}
+
 
 = Voltage Divider
 <voltage-divider>

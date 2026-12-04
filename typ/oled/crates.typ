@@ -1,4 +1,4 @@
-{{\#title Rust Crates for SSD1306 OLED Displays on ESP32}}
+
 
 = Crates
 <crates>

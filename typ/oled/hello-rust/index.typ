@@ -1,4 +1,4 @@
-{{\#title Display Text on OLED Display with ESP32 and Embedded Rust}}
+
 
 = Display "Hello, Rust!" on OLED with ESP32
 <display-hello-rust-on-oled-with-esp32>

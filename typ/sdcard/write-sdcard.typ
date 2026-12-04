@@ -1,4 +1,4 @@
-{{\#title Rust Code to Write a File to an SD Card Using the ESP32}}
+
 
 = Rust Code to Write a File to an SD Card Using the ESP32
 <rust-code-to-write-a-file-to-an-sd-card-using-the-esp32>

@@ -1,4 +1,4 @@
-{{\#title Rust ESP32 Weather Station with Wi-Fi and e-Ink Display}}
+
 
 = Let the fun begin
 <let-the-fun-begin>

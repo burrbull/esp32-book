@@ -1,4 +1,4 @@
-{{\#title Run a Website on ESP32 Using Rust and Embassy}}
+
 
 = Writing Rust Code to Run a Website on ESP32
 <writing-rust-code-to-run-a-website-on-esp32>

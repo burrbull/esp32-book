@@ -1,4 +1,4 @@
-{{\#title ADC Explained for ESP32 | impl Rust for ESP32 Book}}
+
 
 = ADC (Analog to Digital Converter)
 <adc-analog-to-digital-converter>

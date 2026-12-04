@@ -1,5 +1,4 @@
-{{\#title HC-SR04 Ultrasonic Sensor Project with ESP32 and Embedded
-Rust}}
+
 
 = HC-SR04 Ultrasonic Sensor
 <hc-sr04-ultrasonic-sensor>

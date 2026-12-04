@@ -1,4 +1,4 @@
-{{\#title Draw image on TFT Display using ESP32 | Embedded Rust Book}}
+
 
 = Draw image on TFT Display using ESP32 and Rust
 <draw-image-on-tft-display-using-esp32-and-rust>

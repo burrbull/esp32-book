@@ -1,4 +1,4 @@
-{{\#title Getting Started with e-Ink Displays on ESP32 Using Rust}}
+
 
 = e-Ink (e-Paper) Display Module
 <e-ink-e-paper-display-module>

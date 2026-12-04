@@ -1,4 +1,4 @@
-{{\#title Connecting an SSD1306 OLED Display to ESP32}}
+
 
 = Circuit
 <circuit>

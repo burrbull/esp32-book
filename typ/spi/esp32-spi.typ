@@ -1,4 +1,4 @@
-{{\#title ESP32 SPI Peripherals and SPI Bus Configuration in Rust}}
+
 
 = ESP32 SPI Peripherals
 <esp32-spi-peripherals>

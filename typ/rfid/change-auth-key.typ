@@ -1,4 +1,4 @@
-{{\#title Modify MIFARE RFID Authentication Key on ESP32 with Rust}}
+
 
 = Changing the Authentication Key
 <changing-the-authentication-key>

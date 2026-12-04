@@ -1,4 +1,4 @@
-{{\#title Understanding ESP32 Bootloaders and App Descriptors in Rust}}
+
 
 = Application Startup Flow
 <application-startup-flow>

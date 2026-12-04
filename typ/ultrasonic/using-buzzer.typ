@@ -1,5 +1,4 @@
-{{\#title Ultrasonic Sensor Object Detection Alarm Project with ESP32
-and Rust}}
+
 
 = Buzzer Alert for Object Detection with ESP32 and Ultrasonic Sensor
 <buzzer-alert-for-object-detection-with-esp32-and-ultrasonic-sensor>

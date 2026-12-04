@@ -1,4 +1,4 @@
-{{\#title Async Wi-Fi HTTP Requests on ESP32 with Embassy and Rust}}
+
 
 = Connecting ESP32 to Wi-Fi and Accessing Websites Asynchronously with Embassy
 <connecting-esp32-to-wi-fi-and-accessing-websites-asynchronously-with-embassy>

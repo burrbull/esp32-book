@@ -1,4 +1,4 @@
-{{\#title How LCD1602 Displays Work with ESP32 and Rust}}
+
 
 = How it works?
 <how-it-works>

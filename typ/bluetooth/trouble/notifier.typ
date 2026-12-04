@@ -1,4 +1,4 @@
-{{\#title Send Bluetooth BLE Notifications on ESP32 with Rust}}
+
 
 = Notifier
 <notifier>

@@ -1,5 +1,4 @@
-{{\#title Write Rust Code for Motion Detection Using a PIR Sensor and
-ESP32}}
+
 
 = Write Rust Code for Motion Detection Using a PIR Sensor and ESP32
 <write-rust-code-for-motion-detection-using-a-pir-sensor-and-esp32>

@@ -1,4 +1,4 @@
-{{\#title Servo Motor Control with ESP32 MCPWM and Embedded Rust}}
+
 
 = Controlling servo motor with ESP32's Motor Control Pulse Width Modulator (MCPWM) peripheral
 <controlling-servo-motor-with-esp32s-motor-control-pulse-width-modulator-mcpwm-peripheral>

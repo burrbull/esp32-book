@@ -1,4 +1,4 @@
-{{\#title ESP32 Joystick Module Pinout and Pin Functions Explained}}
+
 
 = Pin layout
 <pin-layout>

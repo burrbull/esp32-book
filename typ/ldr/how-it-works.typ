@@ -1,4 +1,4 @@
-{{\#title How LDR Works in a Voltage Divider Circuit}}
+
 
 = How LDR works?
 <how-ldr-works>

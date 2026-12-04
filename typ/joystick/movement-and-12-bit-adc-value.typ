@@ -1,4 +1,4 @@
-{{\#title Understanding Joystick X and Y Axis ADC Values on ESP32}}
+
 
 = Joystick Movement and Corresponding ADC Values
 <joystick-movement-and-corresponding-adc-values>

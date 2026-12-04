@@ -1,4 +1,4 @@
-{{\#title Write Text on TFT Display using ESP32 | Embedded Rust Book}}
+
 
 = Write Text on TFT Display using ESP32
 <write-text-on-tft-display-using-esp32>

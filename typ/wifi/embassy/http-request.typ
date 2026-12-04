@@ -1,4 +1,4 @@
-{{\#title Access Websites Asynchronously on ESP32 Using Embassy}}
+
 
 = Final: Access the Website
 <final-access-the-website>

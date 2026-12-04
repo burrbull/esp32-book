@@ -1,4 +1,4 @@
-{{\#title ESP32 Bluetooth Low Energy GAP Communication Explained}}
+
 
 = Generic Access Profile (GAP)
 <generic-access-profile-gap>

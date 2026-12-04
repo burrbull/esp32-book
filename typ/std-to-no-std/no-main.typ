@@ -1,6 +1,6 @@
-{{\#title How no\_main Works in no\_std Rust for ESP32}}
 
-= no\_main
+
+= no_main
 <no_main>
 When you try to build at this stage, you'll get an error saying the main
 function requires the standard library. What?! (I controlled my
@@ -9,7 +9,7 @@ meme.) So what now? Where does the program even start?
 
 In embedded systems, we don't use the regular "fn main" that relies on
 the standard library. Instead, we have to tell Rust that we'll bring our
-own entry point. And for that, we use the no\_main attribute.
+own entry point. And for that, we use the no_main attribute.
 
 The `#![no_main]` attribute is to indicate that the program won't use
 the standard entry point (fn main).
@@ -24,10 +24,10 @@ In the top of your src/main.rs file, add this line:
 <declaring-the-entry-point>
 Now that we've opted out of the default entry point, we have to tell
 Rust what function to start with. The esp-hal crate provides a handy
-attribute for this: \#\[main\].
+attribute for this: #[main].
 
 This attribute marks your function as the custom entry point. The
-function you tag with \#\[main\] will be called by the reset handler
+function you tag with #[main] will be called by the reset handler
 after RAM is initialized.
 
 First, update your Cargo.toml to include the esp-hal crate. Since it

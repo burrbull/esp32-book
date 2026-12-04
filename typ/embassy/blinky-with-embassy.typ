@@ -1,5 +1,4 @@
-{{\#title Learn Async LED Blinking on ESP32 with Embassy | impl Rust for
-ESP32 Book}}
+
 
 = Blinking an LED with ESP RTOS (Embassy) on ESP32 in Rust
 <blinking-an-led-with-esp-rtos-embassy-on-esp32-in-rust>
