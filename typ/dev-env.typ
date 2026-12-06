@@ -46,14 +46,13 @@ espflash --version
 We will be using the templates provided by
 #link("https://docs.espressif.com/projects/rust/book/getting-started/tooling/esp-generate.html")[ESP-RS],
 which offer two sets:
-
-- #strong[esp-generate]: A `no_std` template. This is the one we will
-  focus on most of the time. \
-- #strong[esp-idf-template]: A `std` template.
+- *esp-generate*: A `no_std` template. This is the one we will
+  focus on most of the time.
+- *esp-idf-template*: A `std` template.
 
 == esp-generate
 <esp-generate>
-The #strong[esp-generate] tool is used for creating `no_std`
+The *esp-generate* tool is used for creating `no_std`
 applications. Currently, it supports the ESP32, ESP32-C2/C3/C6,
 ESP32-H2, and ESP32-S2/S3.
 
@@ -107,7 +106,7 @@ exact Rust toolchain version. You can use this command:
 espup install --toolchain-version 1.90.0
 ```
 
-#strong[NOTE:] Install this specific version #strong[only] if you plan
+*NOTE*: Install this specific version *only* if you plan
 to clone and run the project examples exactly as they are. Using a
 mismatched version may lead to weird errors (example error: asm! macro
 is not allowed in naked functions)

@@ -19,28 +19,24 @@ conditions. The table explains each permission operation and specifies
 the blocks to which it is applicable: normal data blocks (read/write),
 value blocks, or sector trailers.
 
-#figure(
-  align(center)[#table(
-    columns: (13.64%, 54.55%, 31.82%),
-    align: (auto,auto,auto,),
-    table.header([#strong[Operation]], [#strong[Description]], [#strong[Applicable
-      for Block Type]],),
-    table.hline(),
-    [#strong[Read]], [Reads one memory block], [Read/Write, Value,
-    Sector Trailer],
-    [#strong[Write]], [Writes one memory block], [Read/Write, Value,
-    Sector Trailer],
-    [#strong[Increment]], [Increments the contents of a block and stores
-    the result in the internal Transfer Buffer], [Value],
-    [#strong[Decrement]], [Decrements the contents of a block and stores
-    the result in the internal Transfer Buffer], [Value],
-    [#strong[Restore]], [Reads the contents of a block into the internal
-    Transfer Buffer], [Value],
-    [#strong[Transfer]], [Writes the contents of the internal Transfer
-    Buffer to a block], [Value, Read/Write],
-  )]
-  , kind: table
-  )
+#table(
+  columns: (13.64%, 54.55%, 31.82%),
+  align: (auto,auto,auto,),
+  table.header([#strong[Operation]], [#strong[Description]], [#strong[Applicable
+    for Block Type]],),
+  [#strong[Read]], [Reads one memory block], [Read/Write, Value,
+  Sector Trailer],
+  [#strong[Write]], [Writes one memory block], [Read/Write, Value,
+  Sector Trailer],
+  [#strong[Increment]], [Increments the contents of a block and stores
+  the result in the internal Transfer Buffer], [Value],
+  [#strong[Decrement]], [Decrements the contents of a block and stores
+  the result in the internal Transfer Buffer], [Value],
+  [#strong[Restore]], [Reads the contents of a block into the internal
+  Transfer Buffer], [Value],
+  [#strong[Transfer]], [Writes the contents of the internal Transfer
+  Buffer to a block], [Value, Read/Write],
+)
 
 == Access conditions
 <access-conditions>

@@ -8,8 +8,8 @@ with just a little code.
 
 === Hardware Requirements
 <hardware-requirements>
-- #strong[Active Buzzer]
-- #strong[Female-to-Male] or #strong[Male-to-Male] jumper wires
+- *Active Buzzer*
+- *Female-to-Male* or *Male-to-Male* jumper wires
   (depending on your setup)
 
 === Generate project using esp-generate

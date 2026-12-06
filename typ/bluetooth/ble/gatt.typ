@@ -14,7 +14,7 @@ device (like a sensor) acts as the server, and a central device (such as
 a smartphone) functions as the client.
 
 #quote(block: true)[
-\[!Note\] #strong[Central-Peripheral vs Server-Client]: The client and
+[!Note] *Central-Peripheral vs Server-Client*: The client and
 server roles in GATT are independent of the peripheral and central roles
 in the Generic Access Profile (GAP). This means a central device can be
 either a client or a server, and the same applies to a peripheral
@@ -73,7 +73,7 @@ Pre-defined UUID for Heart Rate Service:
 
 Pre-defined UUID for Heart Rate Monitor characteristic:
 
-#strong[Custom UUID]: In our examples, we will use custom UUIDs instead
+*Custom UUID*: In our examples, we will use custom UUIDs instead
 of predefined ones. However, if you're implementing a common service
 like a heart rate sensor, it's best to use the predefined UUIDs listed
 in the official documentation.

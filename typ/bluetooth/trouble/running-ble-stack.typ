@@ -73,18 +73,17 @@ Every BLE device has a unique Bluetooth Device Address, which is a
 
 There are two main types of BLE addresses:
 
-#strong[Public Address]: A public address is a permanent,
+*Public Address*: A public address is a permanent,
 worldwide-unique code given to a device by its manufacturer. It never
 changes and is registered with the IEEE. Only one device can have each
 address, and getting one requires paying a fee.
 
-#strong[Random Address]: A random address is used more often because you
+*Random Address*: A random address is used more often because you
 don't need to register it with the IEEE, and you can set it up yourself.
 
 The random addresses can be further classified into
-
-- #emph[Static]: Stays the same until you restart the device
-- #emph[Private (dynamic)]: Changes over time to protect your privacy.
+- _Static_: Stays the same until you restart the device
+- _Private (dynamic)_: Changes over time to protect your privacy.
   Can be either traceable (with an Identity Resolving Key) or completely
   anonymous. Random addresses help to protect privacy by hiding the
   device's real identity.
@@ -165,9 +164,9 @@ function returns a `Result` with either a GATT connection or a BLE host
 error. If we successfully obtain a connection, we spawn two
 connection-specific tasks:
 
-- gatt\_events\_task: Handles incoming GATT requests (reads, writes)
+- gatt_events_task: Handles incoming GATT requests (reads, writes)
   from the connected central device
-- custom\_task: Runs our application-specific logic during the
+- custom_task: Runs our application-specific logic during the
   connection
 
 The `select` function runs both tasks concurrently and completes when

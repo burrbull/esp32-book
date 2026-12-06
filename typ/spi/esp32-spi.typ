@@ -27,18 +27,14 @@ signals to many other GPIOs.
 
 Here are the default SPI pin assignments for the ESP32 Devkit:
 
-#figure(
-  align(center)[#table(
-    columns: 5,
-    align: (auto,auto,auto,auto,auto,),
-    table.header([SPI Channel], [MOSI (SDI)], [MISO
-      (SDO)], [SCLK], [CS],),
-    table.hline(),
-    [VSPI], [GPIO 23], [GPIO 19], [GPIO 18], [GPIO 5],
-    [HSPI], [GPIO 13], [GPIO 12], [GPIO 14], [GPIO 15],
-  )]
-  , kind: table
-  )
+#table(
+  columns: 5,
+  align: (auto,auto,auto,auto,auto,),
+  table.header([SPI Channel], [MOSI (SDI)], [MISO
+    (SDO)], [SCLK], [CS],),
+  [VSPI], [GPIO 23], [GPIO 19], [GPIO 18], [GPIO 5],
+  [HSPI], [GPIO 13], [GPIO 12], [GPIO 14], [GPIO 15],
+)
 
 == Using SPI in esp-hal
 <using-spi-in-esp-hal>

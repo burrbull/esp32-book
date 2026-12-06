@@ -3,7 +3,7 @@
 = Connecting Buzzer with ESP32
 <connecting-buzzer-with-esp32>
 The buzzer has two pins: Positive(Signal), Ground; The positive side of
-the buzzer is typically marked with a #strong[\+] symbol and is the
+the buzzer is typically marked with a *+* symbol and is the
 longer pin, while the negative side (ground) is the shorter pin, similar
 to an LED. However, some passive buzzers may allow for either pin to be
 connected to ground or signal, depending on the specific model.

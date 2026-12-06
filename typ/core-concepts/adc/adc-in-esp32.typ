@@ -11,8 +11,8 @@ pins.
 
 == ADC Pins in ESP32 DevKit V1
 <adc-pins-in-esp32-devkit-v1>
-The first ADC, called #strong[ADC1], provides 8 channels mapped to
-GPIO32 through GPIO39. The second ADC, called #strong[ADC2], provides 10
+The first ADC, called *ADC1*, provides 8 channels mapped to
+GPIO32 through GPIO39. The second ADC, called *ADC2*, provides 10
 channels mapped to GPIO0, GPIO2, GPIO4, GPIO12 through GPIO15, and
 GPIO25 through GPIO27.
 
@@ -42,19 +42,15 @@ higher input voltage range.
 
 The original ESP32 provides four attenuation settings:
 
-#figure(
-  align(center)[#table(
-    columns: 2,
-    align: (auto,right,),
-    table.header([Attenuation], [Measurable input voltage range],),
-    table.hline(),
-    [0 dB], [00 mV \~ 950 mV],
-    [2.5 dB], [100 mV \~ 1250 mV],
-    [6 dB], [150 mV \~ 1750 mV],
-    [11 dB], [150 mV \~ 2450 mV],
-  )]
-  , kind: table
-  )
+#table(
+  columns: 2,
+  align: (auto,right,),
+  table.header([Attenuation], [Measurable input voltage range],),
+  [0 dB], [00 mV \~ 950 mV],
+  [2.5 dB], [100 mV \~ 1250 mV],
+  [6 dB], [150 mV \~ 1750 mV],
+  [11 dB], [150 mV \~ 2450 mV],
+)
 
 The ESP32 ADC has some other limitations that are important when we need
 accurate voltage measurements, including reference voltage variation,

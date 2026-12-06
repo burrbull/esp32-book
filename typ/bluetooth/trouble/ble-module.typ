@@ -43,7 +43,7 @@ const L2CAP_CHANNELS_MAX: usize = 1;
 
 == GATT Service
 <gatt-service>
-We will use the gatt\_server and gatt\_service macros to define a GATT
+We will use the gatt_server and gatt_service macros to define a GATT
 server with a sensor service containing two characteristics.
 
 ```rust
@@ -67,14 +67,14 @@ struct SensorService {
 The Server struct represents our GATT server and contains a
 SensorService. The SensorService defines two characteristics:
 
-- sensor\_data: An "u8" value that mimics sensor data for this exercise.
+- sensor_data: An "u8" value that mimics sensor data for this exercise.
   It supports read and notify operations, allowing clients to read the
   current sensor value and receive notifications when it changes. We
   will later update this value in a loop to demonstrate real-time
   updates. Once you learn how to use BLE, you can also try using it with
   a real sensor and send data to your mobile device.
 
-- sensor\_settings: A boolean value that supports both write and read
+- sensor_settings: A boolean value that supports both write and read
   operations, enabling clients to configure sensor settings and read the
   current configuration. This is to show that we can modify the value
   from the client.

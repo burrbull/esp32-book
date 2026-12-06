@@ -130,20 +130,16 @@ is #strong[7 bits].
 This table is from the datasheet, summarizes the highest and lowest
 resolutions for common PWM frequencies with different clock sources:
 
-#figure(
-  align(center)[#table(
-    columns: (18.37%, 19.39%, 31.63%, 30.61%),
-    align: (auto,auto,auto,auto,),
-    table.header([#strong[Clock Source]], [#strong[PWM
-      Frequency]], [#strong[Highest Resolution (bits)]], [#strong[Lowest
-      Resolution (bits)]],),
-    table.hline(),
-    [#strong[APB\_CLK (80 MHz)]], [1 kHz], [16], [7],
-    [#strong[APB\_CLK (80 MHz)]], [5 kHz], [13], [4],
-    [#strong[APB\_CLK (80 MHz)]], [10 kHz], [12], [3],
-    [#strong[RC\_FAST\_CLK (8 MHz)]], [1 kHz], [12], [3],
-    [#strong[RC\_FAST\_CLK (8 MHz)]], [2 kHz], [11], [2],
-    [#strong[REF\_TICK (1 MHz)]], [1 kHz], [9], [1],
-  )]
-  , kind: table
-  )
+#table(
+  columns: (18.37%, 19.39%, 31.63%, 30.61%),
+  align: (auto,auto,auto,auto,),
+  table.header([#strong[Clock Source]], [#strong[PWM
+    Frequency]], [#strong[Highest Resolution (bits)]], [#strong[Lowest
+    Resolution (bits)]],),
+  [#strong[APB\_CLK (80 MHz)]], [1 kHz], [16], [7],
+  [#strong[APB\_CLK (80 MHz)]], [5 kHz], [13], [4],
+  [#strong[APB\_CLK (80 MHz)]], [10 kHz], [12], [3],
+  [#strong[RC\_FAST\_CLK (8 MHz)]], [1 kHz], [12], [3],
+  [#strong[RC\_FAST\_CLK (8 MHz)]], [2 kHz], [11], [2],
+  [#strong[REF\_TICK (1 MHz)]], [1 kHz], [9], [1],
+)

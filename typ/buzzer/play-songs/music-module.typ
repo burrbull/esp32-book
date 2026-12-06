@@ -149,17 +149,17 @@ duration of the note in milliseconds.
 
 ==== Logic:
 <logic>
-+ #strong[When `divider > 0`:]
++ *When `divider > 0`*:
   - If the `divider` is positive, the function calculates the note's
     duration by dividing the duration of a whole note by the `divider`.
   - For example, if `divider = 4`, the function calculates the duration
     of a quarter note, which is 1/4 of a whole note.
-+ #strong[When `divider <= 0`:]
++ *When `divider <= 0`*:
   - If the `divider` is negative, the function first converts the
     `divider` to a positive value using `unsigned_abs()`.
   - It divides the whole note's duration by this absolute value, then
-    multiplies the result by #strong[1.5] to account for #strong[dotted
-    notes] (e.g., dotted quarter note, dotted eighth note), which last
+    multiplies the result by *1.5* to account for *dotted notes*
+    (e.g., dotted quarter note, dotted eighth note), which last
     1.5 times the duration of a regular note.
 
 This positive and negative logic is a custom approach (based on an

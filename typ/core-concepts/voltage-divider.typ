@@ -2,7 +2,7 @@
 
 = Voltage Divider
 <voltage-divider>
-A #strong[voltage divider] is a simple circuit that reduces an input
+A *voltage divider* is a simple circuit that reduces an input
 voltage \\( V\_{in} \\) to a lower output voltage \\( V\_{out} \\) using
 two series resistors. The resistor connected to the input voltage \\(
 V\_{in} \\) is called \\( R\_{1} \\), and the other resistor is \\(

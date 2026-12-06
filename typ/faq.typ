@@ -20,7 +20,7 @@ You can still read the concepts and try applying them to your chip. For
 adjustments, refer to the official ESP-HAL examples: \
 #link("https://github.com/esp-rs/esp-hal/tree/main/examples")[ESP-HAL Examples]
 
-That said, I highly recommend getting an #strong[ESP32 Devkit V1] board
+That said, I highly recommend getting an *ESP32 Devkit V1* board
 for a smoother experience. It's cheap and works well with the examples
 in this book. Later, you can experiment with other ESP32 variants!
 
@@ -28,17 +28,17 @@ in this book. Later, you can experiment with other ESP32 variants!
 <i-cloned-the-project-but-its-giving-errors.-what-should-i-do>
 If you cloned the example projects from the book and encountered errors,
 it's likely due to a Rust toolchain version mismatch. Since these
-projects use a #strong[nightly] Rust version, breaking changes can occur
+projects use a *nightly* Rust version, breaking changes can occur
 over time.
 
 ==== What can you do?
 <what-can-you-do>
 You have two options:
 
-+ #strong[Generate a new project with `esp-generate`] as mentioned in
++ *Generate a new project with `esp-generate`* as mentioned in
   the exercies
   - You can then refer to the book's code and tweak it if needed.
-+ #strong[Downgrade your Rust toolchain to match the book]
++ *Downgrade your Rust toolchain to match the book*
   - You can check the nightly version used in this book's projects
     #link("./dev-env.md#toolchains-for-risc-v-and-xtensa-targets")[here].
     \

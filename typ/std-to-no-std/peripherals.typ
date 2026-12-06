@@ -39,41 +39,37 @@ efficient use of limited processing power.
 Here are some of the most common types of peripherals found in embedded
 systems:
 
-#figure(
-  align(center)[#table(
-    columns: (43.48%, 56.52%),
-    align: (auto,auto,),
-    table.header([Peripheral], [Description],),
-    table.hline(),
-    [#strong[GPIO] (General Purpose Input/Output)], [Digital pins that
-    can be configured as inputs or outputs to interact with external
-    hardware like buttons, LEDs, and sensors.],
-    [#strong[UART] (Universal Asynchronous
-    Receiver/Transmitter)], [Serial communication interface used for
-    sending and receiving data between devices, often used for debugging
-    and connecting modules like Bluetooth.],
-    [#strong[SPI] (Serial Peripheral Interface)], [High-speed
-    synchronous communication protocol used to connect microcontrollers
-    to peripherals like SD cards, displays, and sensors using a
-    master-slave architecture.],
-    [#strong[I2C] (Inter-Integrated Circuit)], [Two-wire serial
-    communication protocol used for connecting low-speed peripherals
-    such as sensors and memory chips to a microcontroller.],
-    [#strong[ADC] (Analog-to-Digital Converter)], [Converts analog
-    signals from sensors or other sources into digital values that the
-    microcontroller can process.],
-    [#strong[PWM] (Pulse Width Modulation)], [Generates signals that can
-    control power delivery, used commonly for LED dimming, motor speed
-    control, and servo actuation.],
-    [#strong[Timer]], [Used for generating delays, measuring time
-    intervals, counting events, or triggering actions at specific
-    times.],
-    [#strong[RTC] (Real-Time Clock)], [Keeps track of current time and
-    date even when the system is powered off, typically backed by a
-    battery.],
-  )]
-  , kind: table
-  )
+#table(
+  columns: (43.48%, 56.52%),
+  align: (auto,auto,),
+  table.header([Peripheral], [Description],),
+  [#strong[GPIO] (General Purpose Input/Output)], [Digital pins that
+  can be configured as inputs or outputs to interact with external
+  hardware like buttons, LEDs, and sensors.],
+  [#strong[UART] (Universal Asynchronous
+  Receiver/Transmitter)], [Serial communication interface used for
+  sending and receiving data between devices, often used for debugging
+  and connecting modules like Bluetooth.],
+  [#strong[SPI] (Serial Peripheral Interface)], [High-speed
+  synchronous communication protocol used to connect microcontrollers
+  to peripherals like SD cards, displays, and sensors using a
+  master-slave architecture.],
+  [#strong[I2C] (Inter-Integrated Circuit)], [Two-wire serial
+  communication protocol used for connecting low-speed peripherals
+  such as sensors and memory chips to a microcontroller.],
+  [#strong[ADC] (Analog-to-Digital Converter)], [Converts analog
+  signals from sensors or other sources into digital values that the
+  microcontroller can process.],
+  [#strong[PWM] (Pulse Width Modulation)], [Generates signals that can
+  control power delivery, used commonly for LED dimming, motor speed
+  control, and servo actuation.],
+  [#strong[Timer]], [Used for generating delays, measuring time
+  intervals, counting events, or triggering actions at specific
+  times.],
+  [#strong[RTC] (Real-Time Clock)], [Keeps track of current time and
+  date even when the system is powered off, typically backed by a
+  battery.],
+)
 
 == Peripherals in Rust
 <peripherals-in-rust>

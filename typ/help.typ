@@ -34,20 +34,20 @@ chat is an open network for secure, decentralized communication.
 Here are some useful Matrix channels related to topics covered in this
 book:
 
-- #strong[Embedded Devices Working Group] \
+- *Embedded Devices Working Group* \
   #link("https://matrix.to/#/#rust-embedded:matrix.org")[`#rust-embedded:matrix.org`]
   \ General discussions around using Rust for embedded development.
 
-- #strong[ESP32 Development] \
+- *ESP32 Development* \
   #link("https://matrix.to/#/#esp-rs:matrix.org")[`#esp-rs:matrix.org`]
   \ Focused on Rust development for the ESP32 family of chips.
 
-- #strong[Debugging with Probe-rs] \
+- *Debugging with Probe-rs* \
   #link("https://matrix.to/#/#probe-rs:matrix.org")[`#probe-rs:matrix.org`]
   \ For support and discussion around the
   #link("https://probe.rs")[probe-rs] debugging toolkit.
 
-- #strong[Embedded Graphics] \
+- *Embedded Graphics* \
   #link("https://matrix.to/#/#rust-embedded-graphics:matrix.org")[`#rust-embedded-graphics:matrix.org`]
   \ For working with
   #link("https://docs.rs/embedded-graphics")[`embedded-graphics`], a
