@@ -1,12 +1,12 @@
 
 
 = Rust Code to Write a File to an SD Card Using the ESP32
-<rust-code-to-write-a-file-to-an-sd-card-using-the-esp32>
+
 In this exercise, we will create (or overwrite) a file on an SD card and
 write "Hello, Ferris!" into it.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -22,7 +22,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Additional Crates required
-<additional-crates-required>
+
 Update your Cargo.toml to add these additional crate along with the
 existing dependencies.
 
@@ -38,7 +38,7 @@ jiff = { version = "0.2.16", default-features = false, features = ["static"] }
 ```
 
 == TimeSource with RTC
-<timesource-with-rtc>
+
 Before diving into the writing process, let's create a TimeSource for
 the sdmmc crate. In the previous exercise, we only read from a file and
 used a dummy time source. However, in this exercise, we want to create a
@@ -129,7 +129,7 @@ let root_dir = volume0.open_root_dir().unwrap();
 ```
 
 == Write to file
-<write-to-file>
+
 Let's open the file in ReadWriteCreateOrTruncate mode. If the file
 doesn't exist, this will create it. If it does exist, it will truncate
 the file, clearing any existing content.
@@ -160,7 +160,7 @@ To verify, you can either connect the SD card to your computer or re-run
 the SD card reading program we used earlier.
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `sdcard-write` folder.
 
@@ -170,7 +170,7 @@ cd esp32-projects/sdcard-write
 ```
 
 == How to run?
-<how-to-run>
+
 We will pass the current date and time as an environment variable. To do
 this, we will add a shell command before cargo run that gets the current
 date and time and passes it to cargo run. This might not work in shells
@@ -181,7 +181,7 @@ CURRENT_DATETIME="$(date '+%Y-%m-%d %H:%M:%S')" cargo run --release
 ```
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

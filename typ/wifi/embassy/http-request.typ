@@ -1,7 +1,7 @@
 
 
 = Final: Access the Website
-<final-access-the-website>
+
 We have covered how to set up the Wi-Fi connection with Embassy. Since
 the previous chapter became quite lengthy, we didn't dive into the
 details of the access\_website function. In this chapter, we will focus
@@ -9,10 +9,10 @@ on how to send an HTTP request and receive a response from a website
 using the reqwless crate, and then we finally will run the code.
 
 === Sending HTTP Request
-<sending-http-request>
+
 We begin by initializing the DNS socket and the TCP client.
 
-#strong[TLS Config:]
+*TLS Config*:
 
 Next, we set up the TLS configuration using the tls\_seed, which is the
 random number we generated earlier and passed into the function. We
@@ -63,7 +63,7 @@ async fn access_website(stack: Stack<'_>, tls_seed: u64) {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `wifi-async-http` folder.
 
@@ -73,7 +73,7 @@ cd esp32-projects/wifi-async-http
 ```
 
 === How to run?
-<how-to-run>
+
 Normally, we would simply run `cargo run --release`, but this time we
 also need to pass the environment variables for the Wi-Fi connection.
 
@@ -82,7 +82,7 @@ SSID=YOUR_WIFI_NAME PASSWORD=YOUR_WIFI_PASSWORD  cargo run --release
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

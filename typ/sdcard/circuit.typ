@@ -1,9 +1,9 @@
 
 
 = Circuit
-<circuit>
+
 === microSD Card Pin Mapping for SPI Mode
-<microsd-card-pin-mapping-for-spi-mode>
+
 We'll focus only on the microSD card since that's what we're using. The
 microSD has 8 pins, but we only need 6 for SPI mode. You may have
 noticed that the SD card reader module we have also has only 6 pins,
@@ -33,7 +33,7 @@ card to the microcontroller.
 \-
 ]
 === Connecting the ESP32 to the SD Card Reader
-<connecting-the-esp32-to-the-sd-card-reader>
+
 The microSD card operates at 3.3V, so using 5V to power it could damage
 the card. However, the reader module comes with an onboard voltage
 regulator and logic shifter, allowing it to safely be connected to the

@@ -1,7 +1,7 @@
 
 
 = Pin Layout
-<pin-layout>
+
 The I2C variant of LCD module has a total of 4 pins.
 
 Pin

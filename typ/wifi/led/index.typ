@@ -1,7 +1,7 @@
 
 
 = Write Rust Code to Control ESP32 LED via Wi-Fi
-<write-rust-code-to-control-esp32-led-via-wi-fi>
+
 You can configure a web server on the ESP32 to receive instructions via
 web requests, allowing you to control connected devices or execute
 specific actions. For instance, you can use a browser on your computer
@@ -12,7 +12,7 @@ In this section, we will create a simple web page that allows us to turn
 an LED on or off.
 
 == Project base
-<project-base>
+
 This time, we are not going to set up the project with esp-generate.
 Instead, we will copy the webserver-base project and work on top of
 that.
@@ -27,7 +27,7 @@ git clone https://github.com/ImplFerris/esp32-projects
 cp -r esp32-projects/webserver-base ~/YOUR_PROJECT_FOLDER/wifi-led
 ```
 
-#strong[Project Structure]:
+*Project Structure*:
 
 ```
 ├── build.rs
@@ -44,7 +44,7 @@ cp -r esp32-projects/webserver-base ~/YOUR_PROJECT_FOLDER/wifi-led
 ```
 
 == Serde
-<serde>
+
 Serde is a Rust crate used for serializing and deserializing data
 structures. We will use it to handle the JSON data exchanged between the
 backend and the frontend.
@@ -59,7 +59,7 @@ picoserve = { version = "0.17.1", features = ["embassy", "json"] }
 ```
 
 == LED Task
-<led-task>
+
 I placed these code in the "led.rs" module.
 
 First, we'll create an Embassy task to toggle the onboard LED state

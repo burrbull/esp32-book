@@ -1,7 +1,7 @@
 
 
 = Access Control
-<access-control>
+
 The tag includes access bits that enable access control for the data
 stored in the tag. This chapter will explore how these access bits
 function. This section might feel a bit overwhelming, so I'll try to
@@ -13,7 +13,7 @@ values can make the sector unusable.
 ]
 
 == Permissions
-<permissions>
+
 These are the fundamental permissions that will be used to define access
 conditions. The table explains each permission operation and specifies
 the blocks to which it is applicable: normal data blocks (read/write),
@@ -22,24 +22,23 @@ value blocks, or sector trailers.
 #table(
   columns: (13.64%, 54.55%, 31.82%),
   align: (auto,auto,auto,),
-  table.header([#strong[Operation]], [#strong[Description]], [#strong[Applicable
-    for Block Type]],),
-  [#strong[Read]], [Reads one memory block], [Read/Write, Value,
+  table.header([*Operation*], [*Description*], [*Applicable for Block Type*],),
+  [*Read*], [Reads one memory block], [Read/Write, Value,
   Sector Trailer],
-  [#strong[Write]], [Writes one memory block], [Read/Write, Value,
+  [*Write*], [Writes one memory block], [Read/Write, Value,
   Sector Trailer],
-  [#strong[Increment]], [Increments the contents of a block and stores
+  [*Increment*], [Increments the contents of a block and stores
   the result in the internal Transfer Buffer], [Value],
-  [#strong[Decrement]], [Decrements the contents of a block and stores
+  [*Decrement*], [Decrements the contents of a block and stores
   the result in the internal Transfer Buffer], [Value],
-  [#strong[Restore]], [Reads the contents of a block into the internal
+  [*Restore*], [Reads the contents of a block into the internal
   Transfer Buffer], [Value],
-  [#strong[Transfer]], [Writes the contents of the internal Transfer
+  [*Transfer*], [Writes the contents of the internal Transfer
   Buffer to a block], [Value, Read/Write],
 )
 
 == Access conditions
-<access-conditions>
+
 Let's address the elephant in the room: The access conditions. During my
 research, I found that many people struggled to make sense of the access
 condition section in the datasheet. Here is my attempt to explain it for
@@ -55,7 +54,7 @@ data block or a trailer block. The second number (Y) in the subscript
 denotes the relative block number, which ranges from 0 to 3.
 
 === Table 1: Access conditions for the sector trailer
-<table-1-access-conditions-for-the-sector-trailer>
+
 In the original datasheet, the subscript number is not specified in the
 table. I have added the subscript "3", as the sector trailer is located
 at Block 3.
@@ -157,7 +156,7 @@ key A|B
 never
 never
 never
-#strong[How to make sense out of this table?]
+*How to make sense out of this table?*
 
 It is a simple table showing the correlation between bit combinations
 and permissions.
@@ -172,7 +171,7 @@ Now, where should these bits be stored? We will place them in the 6th,
 shortly.
 
 === Table 2: Access conditions for data blocks
-<table-2-access-conditions-for-data-blocks>
+
 This applies to all data blocks. The original datasheet does not include
 the subscript "Y", I have added it for context. Here, "Y" represents the
 block number (ranging from 0 to 2).
@@ -261,7 +260,7 @@ authentication. As a result, if the reader uses KeyB to authenticate a
 block with access conditions that uses KeyB, the card will refuse any
 further memory access after authentication."
 
-#strong[How to make sense out of this table?]
+*How to make sense out of this table?*
 
 It's similar to the previous one; it shows the relationship between bit
 combinations and permissions.
@@ -279,7 +278,7 @@ These bits will also be placed in the 6th, 7th, and 8th bytes at a
 specific location, which will be explained shortly.
 
 === Table 3: Access conditions table
-<table-3-access-conditions-table>
+
 Let's colorize the original table to better visualize what each bit
 represents. The 7th and 3rd bits in each byte are related to the sector
 trailer. The 6th and 2nd bits correspond to Block 2. The 5th and 1st
@@ -396,7 +395,7 @@ and written using Key A.
 Since Key B is readable, you cannot use it for authentication.
 
 === Calculator on next page
-<calculator-on-next-page>
+
 Still confused? Use the calculator on the next page to experiment with
 different combinations. Adjust the permissions for each block and
 observe how the Access Bits values change accordingly.

@@ -1,7 +1,7 @@
 
 
 = Playing Songs on a Passive Buzzer Using Rust and ESP32
-<playing-songs-on-a-passive-buzzer-using-rust-and-esp32>
+
 We are going to play songs on the buzzer. If you're unsure about musical
 notes and sheet music, feel free to check out the quick theory I've
 provideded #link("./music-theory.md")[here].
@@ -14,7 +14,7 @@ A passive buzzer is recommended for this exercise, though you can use
 either a passive or active buzzer.
 
 == PWM
-<pwm>
+
 We will use PWM to adjust the frequency of the signal sent to the
 buzzer, with each frequency corresponding to a musical note. The
 frequency (musical note) will be held for a specific duration before
@@ -28,14 +28,14 @@ I recommend reading the
 yourself with how PWM works.
 
 == Song Repository
-<song-repository>
+
 We will playing the Pink Panther theme in this exercise. However, you
 can refer to the rust-embedded-songs
 #link("https://github.com/ImplFerris/rust-embedded-songs/")[repository]
 i created and use different songs also.
 
 == lib.rs submodules
-<lib.rs-submodules>
+
 Update lib.rs to define the submodule, then create the `music.rs` and
 `pink_panther.rs` files.
 

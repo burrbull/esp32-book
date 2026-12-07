@@ -1,7 +1,7 @@
 
 
 = Controlling servo motor with ESP32's Motor Control Pulse Width Modulator (MCPWM) peripheral
-<controlling-servo-motor-with-esp32s-motor-control-pulse-width-modulator-mcpwm-peripheral>
+
 In the previous exercise, we used the LEDC peripheral of the ESP32 to
 control the servo motor. In this exercise, we will use the MCPWM to
 achieve the same. An introduction to the MCPWM, its operation, and the
@@ -10,7 +10,7 @@ corresponding functions in esp-hal is provided
 before proceeding further.
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -26,7 +26,7 @@ esp-hal, mcpwm requires us to explicitly enable the unstable features.
 Then save it by pressing "s" in the keyboard.
 
 === Clock Config
-<clock-config>
+
 Let's create an instance of the peripheral clock. We have chosen 1 MHz
 as the base clock frequency for the PWM. The function will internally
 calculate the prescaler and divide the input clock, which is 160 MHz.
@@ -41,7 +41,7 @@ to 625 kHz with the maximum prescaler value of 255, but we keep it at 1
 MHz to make the calculations easier.
 
 === Configure MCPWM and Pin
-<configure-mcpwm-and-pin>
+
 We will use the MCPWM0 peripheral, will select timer0 and operator0.
 Next, we will configure it to use GPIO33, and set the PWM signal to stay
 high until it reaches the timestamp value we specify during the PWM
@@ -58,7 +58,7 @@ let mut pwm_pin = mcpwm
 ```
 
 === Configure the Timer
-<configure-the-timer>
+
 To achieve a 50 Hz PWM signal for the servo with a 1 MHz clock, the
 timer needs to count 20,000 ticks in total. Since the timer counts from
 0 to 19,999, the period is set to 19\_999, which gives a total of 20,000
@@ -72,7 +72,7 @@ mcpwm.timer0.start(timer_clock_cfg);
 ```
 
 === Rotation of Servo's horn
-<rotation-of-servos-horn>
+
 To rotate the servo horn, we adjust the PWM signal's timestamp. The
 timestamp values correspond to the desired angles:
 
@@ -100,7 +100,7 @@ loop {
 ```
 
 == The full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -172,7 +172,7 @@ fn main() -> ! {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `servo-mcpwm` folder.
 

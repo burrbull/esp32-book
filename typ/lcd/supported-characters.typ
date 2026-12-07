@@ -1,7 +1,7 @@
 
 
 = Supported Characters
-<supported-characters>
+
 When referring to the HD44780 datasheet, you'll find two character set
 tables corresponding to two different ROM versions(A00 and A02). To
 determine which ROM your display uses, try unique characters from both
@@ -23,19 +23,19 @@ gives the full binary value 00100011. In Rust, you can represent this
 value either in binary (0b00100011) or as a hexadecimal (0x23).
 
 === hd44780-driver crate
-<hd44780-driver-crate>
+
 In the `hd44780-driver` crate we are using, we can write characters
 directly as a single byte or a sequence of bytes.
 
 ==== Write single byte
-<write-single-byte>
+
 ```rust
 lcd.write_byte(0x23, &mut timer).unwrap();
 lcd.write_byte(0b00100011, &mut timer).unwrap();
 ```
 
 ==== Write multiple bytes
-<write-multiple-bytes>
+
 ```rust
 lcd.write_bytes(&[0x23, 0x24], &mut timer).unwrap();
 ```

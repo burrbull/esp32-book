@@ -1,7 +1,7 @@
 
 
 = MIFARE
-<mifare>
+
 MIFARE is a series of integrated circuit (IC) chips used in contactless
 smart cards and proximity cards, developed by NXP Semiconductors. MIFARE
 cards follow ISO/IEC 14443A standards and use encryption methods such as
@@ -10,7 +10,7 @@ subtype called
 #link("https://www.nxp.com/products/rfid-nfc/mifare-hf/mifare-classic/mifare-classic-ev1-1k-4k:MF1S50YYX_V1")[MIFARE Classic EV1].
 
 == Memory Layout
-<memory-layout>
+
 The MIFARE Classic 1K card is divided into 16 sectors, with each sector
 containing 4 blocks. Each block can hold up to 16 bytes, resulting in a
 total memory capacity of 1KB.
@@ -18,7 +18,7 @@ total memory capacity of 1KB.
 16 sectors × 4 blocks/sector × 16 bytes/block = 1024 bytes = 1KB
 
 === Sector Trailer
-<sector-trailer>
+
 The last block of each sector, known as the "trailer" holds two secret
 keys and programmable access conditions for the blocks within that
 sector. Each sector has its own pair of keys (KeyA and KeyB), enabling
@@ -76,12 +76,12 @@ FF
 FF
 FF
 === Manufacturer Block
-<manufacturer-block>
+
 The first block (block 0) of the first sector(sector 0) contains IC
 manufacturer's data including the UID. This block is write-protected.
 
 === Data Block
-<data-block>
+
 Each sector has a trailer block, so only 3 blocks can be used for data
 storage in each sector. However, the first sector only has 2 usable
 blocks because the first block stores manufacturer data.
@@ -99,6 +99,6 @@ incrementing (e.g., adding \$10 to a balance) or decrementing (e.g.,
 deducting \$5 for a transaction).
 
 == Reference
-<reference>
+
 - Datasheet:
   #link("https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf")[MIFARE Classic EV1 1K - Mainstream contactless smart card IC for fast and easy solution development]

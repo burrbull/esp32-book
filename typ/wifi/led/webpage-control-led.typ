@@ -1,7 +1,7 @@
 
 
 = Control ESP32 LED with Webpage
-<control-esp32-led-with-webpage>
+
 We will create a simple API endpoint that accepts a boolean input to
 control the LED's state. Along with this, an "index.html" page will be
 served, displaying two buttons: one to turn the LED on and another to
@@ -18,7 +18,7 @@ the led module will be updated. The "led\_task" will then turn the LED
 on or off accordingly.
 
 == Routing
-<routing>
+
 In the "build\_app" function, we configure the web routes for the
 application. The root path ("/") will serve the "index.html" content, we
 have to place this file inside "src/" folder. The "/led" path will
@@ -42,7 +42,7 @@ impl AppBuilder for Application {
 ```
 
 == LED Handler
-<led-handler>
+
 We will define two structs, one for handling the incoming input and one
 for sending the response. The LedRequest struct will derive Deserialize
 to parse the incoming JSON and provide it as a struct instance. The
@@ -75,13 +75,13 @@ async fn led_handler(input: picoserve::extract::Json<LedRequest>) -> impl IntoRe
 ```
 
 == WebPage content
-<webpage-content>
+
 You can download the index.html file from
 #link("https://github.com/ImplFerris/esp32-projects/blob/main/wifi-led/src/index.html")[here]
 and place it in the "src/" folder, or create your own custom content to
 send JSON requests.
 
-#strong[NOTE:]
+*NOTE*:
 
 You need to update the URL "http:/\/192.168.0.50/led" with your ESP32's
 IP address. I've hardcoded it here for simplicity; otherwise, we would
@@ -124,7 +124,7 @@ template-based approach.
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `wifi-led` folder.
 
@@ -134,7 +134,7 @@ cd esp32-projects/wifi-led
 ```
 
 === How to run?
-<how-to-run>
+
 Pass the Wi-Fi name, password, static IP, and gateway IP address as
 environment variables, then flash the ESP32
 

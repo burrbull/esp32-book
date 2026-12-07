@@ -1,7 +1,7 @@
 
 
 = Changing the Authentication Key
-<changing-the-authentication-key>
+
 Let's change the authentication key (KeyA) for sector 1. By default, it
 is set to `FF FF FF FF FF FF`. We'll update it to `52 75 73 74 65 64`
 which is hex for "Rusted." To do this, we need to modify the trailer
@@ -40,7 +40,7 @@ out! The new key was successfully written, so the hardcoded
 to use the new key (`Rusted`) and try again.
 
 === Key and Data
-<key-and-data>
+
 The DATA array contains the new KeyA ("Rusted" in hex), access bits, and
 KeyB ("Ferris" in hex). The current\_key is set to the default FF FF FF
 FF FF FF, and new\_key is the first 6 bytes of DATA, which is "Rusted".
@@ -58,7 +58,7 @@ let new_key: &[u8; 6] = &DATA[..6].try_into().unwrap(); // First 6 bytes of the 
 ```
 
 === Write Block function
-<write-block-function>
+
 We have slighly modified the write\_block function to accept key as
 argument.
 
@@ -85,7 +85,7 @@ fn write_block<E, COMM: mfrc522::comm::Interface<Error = E>>(
 ```
 
 === Read Sector function
-<read-sector-function>
+
 We have done similar modification for the read\_sector function also.
 
 ```rust
@@ -108,7 +108,7 @@ fn read_sector<E, COMM: mfrc522::comm::Interface<Error = E>>(
 ```
 
 === The main loop
-<the-main-loop>
+
 There's nothing new in the main loop. All the read and write functions
 are ones you've already seen. We're just printing the sector content
 before and after changing the key.
@@ -134,7 +134,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `rfid-change-key` folder.
 
@@ -144,7 +144,7 @@ cd esp32-projects/rfid-change-key
 ```
 
 == Output
-<output>
+
 As you can see in the output, when you run the program, it will display
 the contents of the target block before and after writing. After we
 change the key, bringing the tag back to the reader will result in an
@@ -154,13 +154,13 @@ key is 52 75 73 74 65 64 (Rusted).
 You can also modify the read data program we used earlier with the new
 key to verify it.
 
-#strong[Note:] If you're wondering why Key A is not being shown, as we
+*Note*: If you're wondering why Key A is not being shown, as we
 explained earlier, you cannot read the Key A value if you use it for
 authentication. Refer to the #link("./access-bits.md")[Access Bits]
 chapter for more details.
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

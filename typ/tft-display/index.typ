@@ -1,7 +1,7 @@
 
 
 = TFT Display
-<tft-display>
+
 In this chapter, we will learn how to work with a TFT Display. TFT
 stands for Thin-Film Transistor, which is a type of LCD (Liquid Crystal
 Display) that gives us vibrant colors, clear images, and fast refresh
@@ -16,7 +16,7 @@ shapes, images, and even touch-based user interfaces.
 )
 
 == What Is a TFT Display?
-<what-is-a-tft-display>
+
 A TFT display is made up of thousands of tiny pixels arranged in a grid.
 Each pixel can show different colors, allowing us to draw anything we
 want on the screen. The display includes a controller chip to understand
@@ -28,7 +28,7 @@ handheld gadgets. In embedded systems, they are used to build
 dashboards, games, control panels, and more.
 
 == Varieties of TFT Displays
-<varieties-of-tft-displays>
+
 TFT modules come in different sizes, resolutions, and communication
 types. Here are a few common differences:
 
@@ -43,7 +43,7 @@ types. Here are a few common differences:
   but needs a special controller to work.
 
 == Our Display: 2.8-Inch SPI Touchscreen
-<our-display-2.8-inch-spi-touchscreen>
+
 In this project, we will use a 2.8-inch TFT display module with a
 resolution of 240×320 pixels. It uses the SPI interface, which allows us
 to connect it to a microcontroller using just a few pins.
@@ -53,7 +53,7 @@ touches by measuring pressure on the screen. We will focus first on
 drawing to the display.
 
 == Display Driver (Controller Chip)
-<display-driver-controller-chip>
+
 Every TFT display has a controller chip that takes care of drawing
 pixels on the screen. In our case, the display uses the ILI9341 chip. We
 send commands to this chip, and it handles tasks like updating the
@@ -71,7 +71,7 @@ your display before buying, to make sure it's compatible with the
 tutorial.
 
 == Touch Controller
-<touch-controller>
+
 Some TFT displays (like the one we're using here) also come with a
 resistive touchscreen on top of the screen. In these displays, touch
 functionality is handled by a separate chip called XPT2046.
@@ -81,6 +81,6 @@ that data over SPI. It works independently from the display driver
 (ILI9341).
 
 == Datasheet
-<datasheet>
+
 - #link("https://cdn-shop.adafruit.com/datasheets/ILI9341.pdf")[Datasheet for the ILI9341].
 - #link("https://grobotronics.com/images/datasheets/xpt2046-datasheet.pdf")[Datasheet for the XPT2046]

@@ -1,12 +1,12 @@
 = Melody Example: Pink Panther Theme (pink\_panther.rs)
-<melody-example-pink-panther-theme-pink_panther.rs>
+
 These section contains code snippets for the rust module `pink_panther`.
 If you want other songs/bgms notes, you can refer the
 #link("https://github.com/ImplFerris/rust-embedded-songs/")[Rust Embedded Songs]
 repository
 
 === Tempo
-<tempo>
+
 we declare the tempo for the song(you can also change and observe the
 result).
 
@@ -15,7 +15,7 @@ pub const TEMPO: u16 = 120;
 ```
 
 == Melody Array
-<melody-array>
+
 We define the melody of the Pink Panther theme using the notes and
 durations in an array. The melody consists of tuple of note frequencies
 and their corresponding durations. The duration of each note is

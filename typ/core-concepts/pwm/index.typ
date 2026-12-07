@@ -1,11 +1,11 @@
 
 
 = Pulse Width Modulation (PWM)
-<pulse-width-modulation-pwm>
+
 In this section, we will explore what is PWM and why we need it.
 
 == Digital vs Analog
-<digital-vs-analog>
+
 In a digital circuit, signals are either high (such as 5V or 3.3V) or
 low (0V), with no in-between values. These two distinct states make
 digital signals ideal for computers and digital devices, as they're easy
@@ -23,15 +23,15 @@ through their continuous range.
 Microcontrollers use PWM to bridge this gap.
 
 == What is PWM?
-<what-is-pwm>
-PWM stands for #strong[Pulse Width Modulation], creates an analog-like
+
+PWM stands for *Pulse Width Modulation*, creates an analog-like
 signal by rapidly pulsing a digital signal on and off. The average
 output voltage, controlled by adjusting the pulse's high duration or
 "duty cycle," can simulate a continuous analog level.
 
 == Duty Cycle
-<duty-cycle>
-The #strong[duty cycle] is the percentage of time a signal is "on"
+
+The *duty cycle* is the percentage of time a signal is "on"
 during one complete cycle.
 
 For example: - 100% duty cycle means the signal is always on. - 50% duty
@@ -63,7 +63,7 @@ If you change the duty cycle from "low to high" and "high to low" in the
 simulation, you should notice the LED kind of giving a dimming effect.
 
 == Period and Frequency
-<period-and-frequency>
+
 Period is the total time for one on-off cycle to complete.
 
 The frequency of a PWM signal is the number of cycles it completes in
@@ -81,7 +81,7 @@ For example, if the period is 20ms(0.02s), the frequency will be 50Hz.
 
 \\\[ = \\frac{1}{20 } = \\frac{1}{0.02 } = 50 \\\]
 
-#strong[Calculating Cycle count from Frequency per second]
+*Calculating Cycle count from Frequency per second*
 
 The Formula to calculate cycle count: \ \\\[ = \\times \\\]
 

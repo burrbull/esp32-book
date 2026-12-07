@@ -1,12 +1,12 @@
 
 
 = Serial Peripheral Interface (SPI)
-<serial-peripheral-interface-spi>
+
 In this section, we will learn what SPI is and how to use the SPI
 communication buses of the ESP32.
 
 == What is SPI?
-<what-is-spi>
+
 SPI stands for Serial Peripheral Interface. It is one of the most common
 ways for microcontrollers to communicate with devices like displays,
 sensors, and SD Cards. Technically, it is called as a serial, full
@@ -30,7 +30,7 @@ duplex, and synchronous interface. But what do those terms mean?
   both sides know exactly when to send and receive data.
 
 == Controller and Peripheral
-<controller-and-peripheral>
+
 SPI uses a controller-peripheral model (previously called master-slave).
 The controller is the device that starts the communication and provides
 the clock signal. The peripheral is the device that responds to the
@@ -63,7 +63,7 @@ The connection typically uses four lines:
 
 Figure: Single SPI bus with a controller and multiple peripherals
 === SPI Modes
-<spi-modes>
+
 SPI supports four modes, numbered from 0 to 3. These decide when data is
 read and written depending on the clock's idle level and edge.
 
@@ -71,7 +71,7 @@ Don't worry too much about the details right now. Mode 0 is the most
 common and works with most devices.
 
 == Why SPI?
-<why-spi>
+
 SPI is a great choice when you want fast and reliable communication
 between your microcontroller and a peripheral. It's much faster than I²C
 or UART, simple to use, and allows data to be sent and received at the
@@ -82,7 +82,7 @@ As long as you have enough GPIO pins and don't need to connect a large
 number of devices, SPI is usually the best tool for the job.
 
 == Resources
-<resources>
+
 For more in-depth technical details, refer these -
 #link("https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi/all")[Serial Peripheral Interface (SPI) by Sparkfun]
 \-

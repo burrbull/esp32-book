@@ -1,12 +1,12 @@
 
 
 = Write Text on TFT Display using ESP32
-<write-text-on-tft-display-using-esp32>
+
 Let's create a simple program to draw text on the display module using
 the #link("https://docs.rs/ili9341/0.6.0/ili9341/")[ili9341] crate.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -21,7 +21,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update cargo.toml
-<update-cargo.toml>
+
 ```toml
 embedded-hal-bus = { version = "0.3" }
 display-interface-spi = "0.5"
@@ -50,7 +50,7 @@ We will use embedded-graphics crate to render text, shapes, and images
 on the display.
 
 == Required imports
-<required-imports>
+
 ```rust
 
 // Usual imports
@@ -84,7 +84,7 @@ use esp_hal::gpio::{Level, Output, OutputConfig};
 ```
 
 == SPI Setup
-<spi-setup>
+
 Let's initialize the SPI device for communication between the ESP32 and
 the display. This follows the usual setup: first, we initialize the SPI
 bus and then convert it into an SPI device using embedded-hal-bus.
@@ -117,7 +117,7 @@ communication by handling how commands and data are sent over SPI. We
 will pass this interface to the TFT display driver.
 
 == Initialize the display
-<initialize-the-display>
+
 To initialize the display, we pass the SPI Interface, reset pin, delay,
 orientation, and screen size to the Ili9341 driver. This sets up
 everything the driver needs to start working with the display.
@@ -140,7 +140,7 @@ help the driver draw content correctly based on the shape and size of
 the display.
 
 == Clear Display
-<clear-display>
+
 Let's clear the display by filling its background with white. Since the
 TFT is a color display, we use the Rgb565 color format, which represents
 16-bit color values (5 bits red, 6 bits green, 5 bits blue). This is the
@@ -152,7 +152,7 @@ display.clear(Rgb565::WHITE).unwrap();
 ```
 
 == Write Text
-<write-text>
+
 Now, let's finally display the text "impl Rust for ESP32" on the screen.
 We will write the two parts separately using different font sizes and
 colors.
@@ -179,7 +179,7 @@ text, feel free to adjust the coordinates to achieve the alignment and
 spacing that looks best.
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `tft-display-hello` folder.
 
@@ -189,7 +189,7 @@ cd esp32-projects/tft-display-hello/
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

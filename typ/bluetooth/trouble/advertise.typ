@@ -1,7 +1,7 @@
 
 
 = BLE Advertising
-<ble-advertising>
+
 BLE advertising is how a device announces its presence to nearby devices
 (like phones or computers) and shares information so they can connect.
 It broadcasts the device name, available services, and capabilities.
@@ -44,7 +44,7 @@ async fn advertise<'values, 'server, C: Controller>(
 Let's break down this function and understand each step.
 
 == Preparing Advertisement Data
-<preparing-advertisement-data>
+
 ```rust
 let mut advertiser_data = [0; 31];
  
@@ -70,7 +70,7 @@ The `encode_slice` function packs this data into the proper BLE
 advertising format and returns the actual length used.
 
 == Starting Advertisement
-<starting-advertisement>
+
 ```rust
 let advertiser = peripheral
     .advertise(
@@ -92,7 +92,7 @@ not targeting a specific device
 The device is now visible to nearby BLE scanners.
 
 == Accepting Connections
-<accepting-connections>
+
 ```rust
 let conn = advertiser.accept().await?.with_attribute_server(server)?;
 Ok(conn)

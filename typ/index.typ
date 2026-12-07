@@ -1,6 +1,6 @@
 
 = Intro
-<intro>
+
 In this book, we use the ESP32 DevKit v1 with Rust to build simple and
 fun projects. The ESP32 is a popular microcontroller for IoT
 applications, and we take a hands-on approach to help you learn by
@@ -16,7 +16,7 @@ no\_std, as it enables you to apply the same logic when working with
 other microcontrollers.
 
 == Prerequisites
-<prerequisites>
+
 If you haven't already read the
 #link("https://docs.espressif.com/projects/rust/book/")["The Rust on ESP Book"],
 I highly recommend doing so first. While this book will cover some
@@ -30,13 +30,13 @@ I also recommend you to read
 systems.
 
 == Meet the Hardware
-<meet-the-hardware>
+
 We will be using one of the development board "ESP32 DevKit V1", which
 comes with built-in Wi-Fi and Bluetooth capabilities, along with an
 integrated RF module
 
 == Datasheets
-<datasheets>
+
 For detailed technical information, specifications, and guidelines,
 refer to the official datasheets: -
 #link("https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf")[ESP32 Datasheet]
@@ -46,7 +46,7 @@ refer to the official datasheets: -
 #link("https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf")[ESP32-WROOM-32 Datasheet]
 
 == Breadboard
-<breadboard>
+
 The ESP32 devkit is slightly wider than usual. If you use a standard
 breadboard, you might struggle to fit the board, as I did. To solve
 this, I bought two mini breadboards, placed the ESP32 between them, and
@@ -57,7 +57,7 @@ the two breadboards. The top section just displays the breadboards
 before any connections were made.
 
 == License
-<license>
+
 The "impl Rust for ESP32" book(this project) is distributed under the
 following licenses:
 
@@ -71,13 +71,13 @@ following licenses:
   license.
 
 == Support this project
-<support-this-project>
+
 You can support this book by starring this project on
 #link("https://github.com/ImplFerris/esp32-book")[GitHub] or sharing
 this book with others 😊
 
 === Disclaimer:
-<disclaimer>
+
 The experiments and projects shared in this book have worked for me, but
 results may vary. I'm not responsible for any issues or damage that may
 occur while you're experimenting. Please proceed with caution and take

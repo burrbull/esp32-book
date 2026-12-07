@@ -1,7 +1,7 @@
 
 
 = BLE Module
-<ble-module>
+
 In this module, we will define what kind of data our ESP32 sends and
 receives, set up and run the server, and handle connections. We've taken
 this example from the official Trouble repository and made some small
@@ -42,7 +42,7 @@ const L2CAP_CHANNELS_MAX: usize = 1;
 ```
 
 == GATT Service
-<gatt-service>
+
 We will use the gatt_server and gatt_service macros to define a GATT
 server with a sensor service containing two characteristics.
 

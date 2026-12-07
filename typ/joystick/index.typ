@@ -1,7 +1,7 @@
 
 
 = Joystick
-<joystick>
+
 In this section, we'll explore how to use the Joystick Module. It is
 similar to the joysticks found on PS2 (PlayStation 2) controllers. They
 are commonly used in gaming, as well as for controlling drones,
@@ -9,7 +9,7 @@ remote-controlled cars, robots, and other devices to adjust position or
 direction.
 
 == Meet the hardware - Joystick module
-<meet-the-hardware---joystick-module>
+
 
 You can move the joystick knob vertically and horizontally, it will send
 its position (X and Y axes) to the MCU (e.g., ESP32). Additionally, the
@@ -17,7 +17,7 @@ knob can be pressed down like a button. The joystick typically operates
 at 5V, but it can also be connected to 3.3V.
 
 == How it works?
-<how-it-works>
+
 The joystick module has two 10K potentiometers: one for the X-axis and
 another for the Y-axis. It also includes a push button, which is
 visible.

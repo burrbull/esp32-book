@@ -1,7 +1,7 @@
 
 
 = LCD Display
-<lcd-display>
+
 In this section, we will be using Hitachi HD44780 compatible LCD (Liquid
 Crystal Display) displays. You might have seen them in devices like
 printers, digital clocks, microwaves, washing machines, air
@@ -11,7 +11,7 @@ like copiers, fax machines, and routers.
 You can display ASCII character and up to 8 custom characters.
 
 == Variants
-<variants>
+
 It comes in various variants, such as 16x2 (16 columns, 2 rows) and 20x4
 (20 columns, 4 rows), and also based on backlight color (blue, yellow,
 or green). The one I have displays white characters with a blue
@@ -19,7 +19,7 @@ backlight. However, you can choose any variant as it won't significantly
 affect the code. Most of these variants will have 16 pins.
 
 === I2C variants
-<i2c-variants>
+
 Some variants come with an I2C interface adapter, so you can use I2C for
 communication. The main advantage of I2C variant is that it reduces the
 number of pin connections. We will be using an LCD display with an I2C
@@ -34,13 +34,13 @@ So, when you are purchasing an LCD module, make sure it has only four
 pins and includes an I2C interface adapter, as shown in the image.
 
 == Hardware Requirements
-<hardware-requirements>
+
 We will need an LCD1602 display. A 16x2 module with an I2C adapter is
 recommended so you can follow along without adjustments, although other
 sizes behave the same way.
 
 === Level Shifter
-<level-shifter>
+
 
 ESP32 GPIO pins are 3.6 V tolerant, which means they are not safe to use
 with 5 V signals. Applying a higher voltage, such as 5 V, to these pins
@@ -59,7 +59,7 @@ Alternatively, you can power the LCD with 3.3 V. This avoids the voltage
 issue, but the display backlight and contrast will be noticeably dimmer.
 
 == Datasheet
-<datasheet>
+
 - You can access the datasheet for the HD44780 from
   #link("https://www.sparkfun.com/datasheets/LCD/HD44780.pdf")[Sparkfun]
   or

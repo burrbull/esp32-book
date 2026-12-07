@@ -1,13 +1,13 @@
 
 
 = Crates
-<crates>
+
 We will primarily use two crates to control the OLED display:
 #link("https://docs.rs/ssd1306/latest/ssd1306/")[ssd1306] and
 #link("https://docs.rs/embedded-graphics/latest/embedded_graphics/")[embedded\_graphics].
 
 == SSD1306 OLED display driver
-<ssd1306-oled-display-driver>
+
 This crate offers a driver interface for the SSD1306 monochrome OLED
 display, supporting both I2C and SPI through the
 #link("https://docs.rs/display-interface/latest/display_interface/")[display\_interface]
@@ -15,19 +15,19 @@ crate. It also has async support that you have to enable through the
 feature flag.
 
 === Add ssd1306 with Async support
-<add-ssd1306-with-async-support>
+
 ```toml
 ssd1306 = { version = "0.10.0", features = ["async"] }
 ```
 
 === Add ssd1306 without Async support
-<add-ssd1306-without-async-support>
+
 ```toml
 ssd1306 = { version = "0.10.0", features = [] }
 ```
 
 == Embedded Graphics
-<embedded-graphics>
+
 To display text or draw images on the OLED display, we will use the
 embedded\_graphics crate in combination with the ssd1306 crate.
 

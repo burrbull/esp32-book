@@ -1,7 +1,7 @@
 
 
 = Connecting to Our BLE Server Using nRF Connect Mobile App
-<connecting-to-our-ble-server-using-nrf-connect-mobile-app>
+
 Once you flash the code to the ESP32, open the nRF Connect mobile app.
 
 Scan for the Bluetooth name we set (mine is "implRust") and connect to
@@ -16,7 +16,7 @@ Tap the icon with three down arrow under a characteristic to subscribe
 for the notification and observe the value change.
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `bluetooth-low-energy` folder.
 
@@ -26,7 +26,7 @@ cd esp32-projects/bluetooth-low-energy/
 ```
 
 == The Full code of the ble module
-<the-full-code-of-the-ble-module>
+
 ````rust
 use defmt::{info, warn};
 

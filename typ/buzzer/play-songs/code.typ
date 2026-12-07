@@ -1,9 +1,9 @@
 
 
 = Code
-<code>
+
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 You have done this step already in the quick start section.
 
 To create the project, use the `esp-generate` command. Run the
@@ -21,7 +21,7 @@ esp-hal, ledc requires us to explicitly enable the unstable features.
 Then save it by pressing "s" in the keyboard.
 
 === Buzzer Pin
-<buzzer-pin>
+
 We will set GPIO 33 as our output pin. This is the pin where we
 connected the positive pin of the buzzer.
 
@@ -31,7 +31,7 @@ let ledc = Ledc::new(peripherals.LEDC);
 ```
 
 === Song instance
-<song-instance>
+
 Create instance of the Song struct with the tempo of the song we are
 going to play.
 
@@ -40,7 +40,7 @@ let song = Song::new(pink_panther::TEMPO);
 ```
 
 === Playing Music Notes with PWM
-<playing-music-notes-with-pwm>
+
 We will loop through the song's notes, using each note's frequency and
 duration. We also add a 10% pause to each note's duration. The frequency
 constants are defined as f64, which we convert to u64 and use with the
@@ -86,7 +86,7 @@ note. We set the duty cycle to 50%.
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `buzzer-song` folder.
 
@@ -96,7 +96,7 @@ cd esp32-projects/buzzer-song
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

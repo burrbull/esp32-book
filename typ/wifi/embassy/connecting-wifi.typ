@@ -1,13 +1,13 @@
 
 
 = Connecting ESP32 to Wi-Fi with Embassy support
-<connecting-esp32-to-wi-fi-with-embassy-support>
+
 So, we have discussed the dependencies we needed for this exercise and
 the features that needed to be enabled. Next, we'll focus on the coding.
 First, we will look at the code to connect Wi-Fi using Embassy.
 
 == Helper Macro for StaticCell
-<helper-macro-for-staticcell>
+
 In an embedded environment, the StaticCell crate is useful when you need
 to initialize a variable at runtime but require it to have a static
 lifetime. We will define a macro to create globally accessible static
@@ -29,7 +29,7 @@ macro_rules! mk_static {
 ```
 
 == Initializing the Wi-Fi Controller
-<initializing-the-wi-fi-controller>
+
 Let's initialize Embassy with the usual setup:
 
 ```rust
@@ -70,7 +70,7 @@ let wifi_interface = interfaces.sta;
 ```
 
 === Initialize the network stack
-<initialize-the-network-stack>
+
 We need a random number for both the TLS configuration and network stack
 initialization, and both require a u64. However, since rng generates
 only u32 values, we generate two random numbers and place one in the
@@ -114,7 +114,7 @@ We'll shortly discuss what happens in these two tasks and check these
 function definitions. But first, let's complete the flow.
 
 == Wait for Wi-Fi connection
-<wait-for-wi-fi-connection>
+
 We will wait for the Wi-Fi link to be up, then obtain the IP address.
 
 ```rust
@@ -139,7 +139,7 @@ async fn wait_for_connection(stack: Stack<'_>) {
 ```
 
 == Wi-Fi connection tasks
-<wi-fi-connection-tasks>
+
 The connection\_task function manages the Wi-Fi connection by
 continuously checking the status, configuring the Wi-Fi controller, and
 attempting to reconnect if the connection is lost or not started.
@@ -201,7 +201,7 @@ async fn connection(mut controller: WifiController<'static>) {
 ```
 
 === Run the network stack
-<run-the-network-stack>
+
 ```rust
 #[embassy_executor::task]
 async fn net_task(mut runner: Runner<'static, WifiDevice<'static>>) {

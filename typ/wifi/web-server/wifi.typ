@@ -1,9 +1,9 @@
 
 
 = Wi-Fi Module
-<wi-fi-module>
+
 == Wi-Fi connection setup
-<wi-fi-connection-setup>
+
 The Wi-Fi setup code is the same as explained in the
 #link("../embassy/connecting-wifi.md")["Connecting Wi-Fi with Embassy"]
 chapter on the Access Website. To avoid repetition, I won't explain it
@@ -15,7 +15,7 @@ const PASSWORD: &str = env!("PASSWORD");
 ```
 
 == Start Wi-Fi
-<start-wi-fi>
+
 The `start_wifi` function is responsible for setting up and starting the
 Wi-Fi connection for the ESP32. Here's a step-by-step explanation:
 
@@ -31,9 +31,9 @@ Wi-Fi connection for the ESP32. Here's a step-by-step explanation:
 
 + We will spawn two tasks:
 
-  - The #strong[connection task] to monitor the Wi-Fi connection and
+  - The *connection task* to monitor the Wi-Fi connection and
     reconnect, if it is disconnected.
-  - The #strong[network task] to manage all network communications.
+  - The *network task* to manage all network communications.
 
 + We will wait until the Wi-Fi link is up. Once the connection is ready,
   we will print the IP address assigned to our ESP32.
@@ -95,7 +95,7 @@ async fn wait_for_connection(stack: Stack<'_>) {
 ```
 
 === Wi-Fi and Network Tasks
-<wi-fi-and-network-tasks>
+
 There is no major change in the logic of these two tasks. The only
 difference is that we are now passing the runner instance to the
 net\_task, unlike before.

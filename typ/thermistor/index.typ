@@ -1,7 +1,7 @@
 
 
 = Thermistor
-<thermistor>
+
 In this section, we'll be using a thermistor with the ESP32. A
 thermistor is a variable resistor that changes its resistance based on
 the temperature. The amount of change in resistance depends on its
@@ -28,12 +28,12 @@ exercise.
     equipment.
 
 == Hardware Requirements
-<hardware-requirements>
+
 - NTC 103 Thermistor: 10K OHM, 5mm epoxy coated disc
 - 10kΩ Resistor: Used with the thermistor to form a voltage divider
 
 == How does it work?
-<how-does-it-work>
+
 We will create a voltage divider using the NTC thermistor and a known
 resistor (10kΩ). As the temperature increases, the thermistor's
 resistance decreases. We will then calculate the temperature from this
@@ -49,6 +49,6 @@ We will then use formulas to calculate the resistance from the ADC
 value.
 
 == Reference
-<reference>
+
 - #link("https://www.teamwavelength.com/thermistor-basics/")[Thermistor Basics]
 - #link("https://www.electronics-tutorials.ws/io/thermistors.html")[Thermistors]

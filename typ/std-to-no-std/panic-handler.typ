@@ -1,7 +1,7 @@
 
 
 = Panic Handler
-<panic-handler>
+
 At this point, when you try to build the project, you'll get this error:
 
 ```sh
@@ -32,7 +32,7 @@ fn panic(_: &core::panic::PanicInfo) -> ! {
 ```
 
 == Panic crates
-<panic-crates>
+
 There are some ready-made crates that provide a panic handler function
 for no\_std projects. One simple and commonly used crate is
 "panic\_halt", which just halts the execution when a panic occurs.
@@ -66,7 +66,7 @@ handler function manually. It's up to you. The esp-template tool
 actually writes the panic handler directly into the main.rs file instead
 of pulling in a separate crate.
 
-#strong[Resources:] -
+*Resources*: -
 #link("https://doc.rust-lang.org/nomicon/panic-handler.html")[Rust official doc]
 \-
 #link("https://docs.rust-embedded.org/book/start/panicking.html")[The Embedded Rust Book]

@@ -1,7 +1,7 @@
 
 
 = Wi-Fi module
-<wi-fi-module>
+
 The `wifi.rs` code is the same as in the
 #link("../../wifi/embassy/async-access-website.md")['Access Website' chapter]
 of the Wi-Fi section. I recommend referring to it for more details.

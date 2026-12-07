@@ -1,7 +1,7 @@
 
 
 = no_std
-<no_std>
+
 Rust has two main foundational crates: std and core.
 
 - The std crate is the standard library. It gives you things like heap
@@ -56,7 +56,7 @@ That's it. Now Rust knows that this project will only use the core
 library, not std.
 
 == Println
-<println>
+
 The println! macro comes from the
 #link("https://doc.rust-lang.org/std/macro.println.html")[std crate].
 Since we're not using std in our project, we can't use println!. Let's
@@ -75,7 +75,7 @@ With this fix, we've taken care of two errors and cut down the list.
 There's still one more issue showing up, and we'll fix that in the next
 section.
 
-#strong[Resources:] -
+*Resources*: -
 #link("https://doc.rust-lang.org/reference/names/preludes.html#the-no_std-attribute")[Rust official doc]
 \-
 #link("https://docs.rust-embedded.org/book/intro/no-std.html")[The Embedded Rust Book]

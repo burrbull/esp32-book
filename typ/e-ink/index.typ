@@ -1,7 +1,7 @@
 
 
 = e-Ink (e-Paper) Display Module
-<e-ink-e-paper-display-module>
+
 e-Ink, also known as e-Paper (or electronic paper) display, is one of
 the most fascinating display modules I've come across. You write text or
 images to the display using a microcontroller, then unplug it-and the
@@ -10,7 +10,7 @@ source. Seriously, no wires, no batteries, nothing! Yes, you heard that
 right. It feels like a magic.
 
 == Where is the e-Ink displays Used?
-<where-is-the-e-ink-displays-used>
+
 You may have seen an e-ink display before without even realizing it.
 Start looking-you might spot them everywhere around you!
 
@@ -23,7 +23,7 @@ devices, indoor digital signs, menu boards, and patient door and care
 signs.
 
 == Meet the hardware
-<meet-the-hardware>
+
 There are many variants available that differ in display size and
 supported colors. Some displays are black and white, while others offer
 tri-color or multi-color options.
@@ -42,6 +42,6 @@ That said, you're welcome to choose any size or color display; the core
 concepts will remain similar.
 
 == Resources
-<resources>
+
 - #link("https://files.waveshare.com/upload/e/e5/1.54inch_e-paper_V2_Datasheet.pdf")[1.5inch e-Paper V2 Datasheet]
 - #link("https://www.waveshare.com/wiki/1.54inch_e-Paper_Module_Manual")[1.54inch e-Paper Module Manual]

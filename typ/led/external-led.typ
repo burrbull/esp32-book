@@ -1,11 +1,11 @@
 
 
 = Using external LED
-<using-external-led>
+
 You can do the same fading effect with external LED.
 
 == Hardware Requirements
-<hardware-requirements>
+
 - External LED
 - Resistor (330 Ohms)
 - Jumper wires (optional)
@@ -14,14 +14,14 @@ You can do the same fading effect with external LED.
   breadboards and placed one side of the ESP32 on each.
 
 == Circuit
-<circuit>
+
 - Connect the anode (longer leg) of the external LED to ESP32's GPIO 5
   through the 330-ohm resistor
 - Connect the cathode (shorter leg) of the LED to the ground (GND) pin
   of the ESP32
 
 == Code changes
-<code-changes>
+
 In the code, all you have to do is change the GPIO number from 2 to 5.
 
 ```rust
@@ -29,7 +29,7 @@ let led = peripherals.GPIO5;
 ```
 
 == High speed channel
-<high-speed-channel>
+
 There's no fun in just changing one line. Let's use high-speed channel
 this time. To do that, we have to pass `HighSpeed` struct and update the
 clock source to use the `HSClockSource` enum.
@@ -48,7 +48,7 @@ hstimer0
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `led-highfader` folder.
 
@@ -58,7 +58,7 @@ cd esp32-projects/led-highfader
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

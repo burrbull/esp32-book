@@ -1,9 +1,9 @@
 
 
 = Connecting RC522 with ESP32
-<connecting-rc522-with-esp32>
+
 == Pinout diagram of RC522
-<pinout-diagram-of-rc522>
+
 There are 8 pins in the RC522 RFID module.
 
 Pin
@@ -58,7 +58,7 @@ In SPI mode, it acts as the Chip select (CS, also referred as Slave
 Select). In I²C mode, it serves as the data line (SDA). In UART mode, it
 acts as the receive pin (RX).
 == Connecting the RFID Reader to the ESP32
-<connecting-the-rfid-reader-to-the-esp32>
+
 To establish communication between the ESP32 and the RFID Reader, we
 will use the SPI (Serial Peripheral Interface) protocol. The SPI
 interface can handle data speed up to 10 Mbit/s. We wont be utilizing

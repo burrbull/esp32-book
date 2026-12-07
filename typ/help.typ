@@ -1,12 +1,12 @@
 
 
 = Help & Troubleshooting
-<help-troubleshooting>
+
 If you face any bugs, errors, or other issues while working on the
 exercises, here are a few ways to troubleshoot and resolve them.
 
 == 1. Compare with Working Code
-<compare-with-working-code>
+
 Check the complete code examples or clone the reference project for
 comparison. Carefully review your code and `Cargo.toml` dependency
 versions. Look out for any syntax or logic errors. If a required feature
@@ -19,7 +19,7 @@ better) to work with the newer version or update the dependencies to
 match the versions used in the tutorial.
 
 == 2. Search or Report GitHub Issues
-<search-or-report-github-issues>
+
 Visit the GitHub issues page to see if someone else has encountered the
 same problem:
 #link("https://github.com/ImplFerris/esp32-book/issues?q=is%3Aissue")
@@ -27,7 +27,7 @@ same problem:
 If not, you can raise a new issue and describe your problem clearly.
 
 == 3. Ask the Community
-<ask-the-community>
+
 The Rust Embedded community is active in the Matrix Chat. The Matrix
 chat is an open network for secure, decentralized communication.
 
@@ -60,7 +60,7 @@ You can find more community chat rooms in the
 #link("https://github.com/rust-embedded/awesome-embedded-rust?tab=readme-ov-file#community-chat-rooms")[Awesome Embedded Rust - Community Chat Rooms section].
 
 == 4. Discord
-<discord>
+
 There is an unofficial Discord community for Embedded Rust where you can
 ask questions, discuss topics, share your experiences, and showcase your
 projects. It is especially useful for learners and general discussion.

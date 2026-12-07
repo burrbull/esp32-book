@@ -1,7 +1,7 @@
 
 
 = Write Rust Code for Motion Detection Using a PIR Sensor and ESP32
-<write-rust-code-for-motion-detection-using-a-pir-sensor-and-esp32>
+
 Let's write a simple program that prints a message whenever motion is
 detected. This will help us fine-tune the PIR sensor settings and grasp
 some basic concepts. Once that's done, we'll build a complete burglar
@@ -9,7 +9,7 @@ alarm simulation with a buzzer and an onboard LED (or an external LED,
 which you can adjust as needed) to make it more exciting.
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -30,7 +30,7 @@ Select "Use defmt to print messages".
 Just save it by pressing "s" on the keyboard.
 
 == Sensor Output Pin to ESP32's Input
-<sensor-output-pin-to-esp32s-input>
+
 We'll configure GPIO 33 as an input pin with an initial pull-down state.
 This pin is connected to the PIR sensor's output, which goes HIGH
 whenever motion is detected.
@@ -43,7 +43,7 @@ let sensor_pin = Input::new(
 ```
 
 == The logic
-<the-logic>
+
 The idea is simple: we continuously check the sensor's output in a loop.
 When the sensor's output goes HIGH, we print the message "Motion
 detected" and add a short delay.
@@ -59,7 +59,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `pir-sensor` folder.
 
@@ -69,7 +69,7 @@ cd esp32-projects/pir-sensor
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

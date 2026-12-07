@@ -1,5 +1,5 @@
 = Circuit - Connecting ESP32 with Thermistor
-<circuit---connecting-esp32-with-thermistor>
+
 + One side of the Thermistor is connected to `GND`.
 + The other side of the Thermistor is connected to `GPIO13` which is
   ADC2 pin of ESP32

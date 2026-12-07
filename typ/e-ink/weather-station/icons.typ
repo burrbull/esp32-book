@@ -1,7 +1,7 @@
 
 
 = Icons
-<icons>
+
 We'll need a set of icons to indicate weather, humidity, air quality,
 and other information. I've converted these icons from Google Fonts into
 BMP files, which we can use with the tinybmp crate.
@@ -14,7 +14,7 @@ This way, we don't need to manually update the array each time a new
 icon is added.
 
 == Modify build.rs file
-<modify-build.rs-file>
+
 In build.rs, we'll add a function that scans the `src/icons/` directory.
 You can grab the icons from this repo:
 https:/\/github.com/ImplFerris/esp32-epaper-weather/tree/main/src/icons
@@ -63,7 +63,7 @@ fn main() {
 ```
 
 == icons.rs - Don't modify this manually!
-<icons.rs---dont-modify-this-manually>
+
 If everything went smoothly, you should see the icons.rs file in the src
 folder with the content below. If the file wasn't created, try
 triggering the build script manually by running `cargo build`

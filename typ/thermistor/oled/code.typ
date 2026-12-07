@@ -1,7 +1,7 @@
 
 
 = Display Room Temperature on OLED Display Using ESP32 and Rust
-<display-room-temperature-on-oled-display-using-esp32-and-rust>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -17,7 +17,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update Cargo.toml
-<update-cargo.toml>
+
 We'll be using the ssd1306 crate, the "libm" math library, and heapless
 for string formatting.
 
@@ -30,13 +30,13 @@ heapless = "0.9.1"
 ```
 
 == Setup
-<setup>
+
 You need to initialize and set up both the OLED display and the
 thermistor. I'm skipping the initialization code here to avoid
 repetition and will focus only on the additional steps.
 
 === Required Additional imports
-<required-additional-imports>
+
 ```rust
 // ADC
 use esp_hal::analog::adc::{Adc, AdcConfig, Attenuation};
@@ -74,7 +74,7 @@ let mut buffer: String<64> = String::new();
 Here, we've defined a Heapless string with a capacity of 64.
 
 == The main loop
-<the-main-loop>
+
 We will write the temperature value into the buffer. The reason we use a
 Heapless buffer here is to use string formatting. Without this, you
 could simply print the raw temperature value, but using the heapless
@@ -108,7 +108,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `oled-temperature` folder.
 
@@ -118,7 +118,7 @@ cd esp32-projects/oled-temperature
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

@@ -1,7 +1,7 @@
 
 
 = Initialize ESP HAL
-<initialize-esp-hal>
+
 We were able to successfully prepare a binary for the ESP32. However,
 the program does absolutely nothing at this stage. Let's bring it to
 life by replicating the same blinky program we saw in the Quick Start
@@ -25,7 +25,7 @@ some instructions on how fast it should run. We are telling it to run at
 its maximum speed.
 
 == Initialize Peripherals
-<initialize-peripherals>
+
 Next, we initialize the peripherals using the HAL:
 
 ```rust

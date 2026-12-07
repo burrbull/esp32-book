@@ -1,7 +1,7 @@
 
 
 = Connect ESP32 with TFT Display
-<connect-esp32-with-tft-display>
+
 In this section, we will look at the pinout of the TFT display module
 and see how to connect it to the ESP32. If you notice carefully, it is
 very similar to the e-ink display module. That's because both displays
@@ -11,50 +11,50 @@ once you understand how to wire and drive one SPI-based display,
 switching to another becomes much easier.
 
 == TFT Display Pinout
-<tft-display-pinout>
 
-- #strong[VCC]: Power supply (3.3V or 5V). This is the main power supply
+
+- *VCC*: Power supply (3.3V or 5V). This is the main power supply
   for the entire display module. It powers the display controller (e.g.,
   ILI9341) and other parts.
-- #strong[GND]: Ground \
-- #strong[CS]: Chip Select. This tells the display when it should listen
+- *GND*: Ground \
+- *CS*: Chip Select. This tells the display when it should listen
   to SPI commands. Keep it low (active) when sending data.
-- #strong[RESET]: Resets the display. Useful during startup to make sure
+- *RESET*: Resets the display. Useful during startup to make sure
   the display starts in a known state.
-- #strong[DC]: Data/Command control pin. Set high to send data, low to
+- *DC*: Data/Command control pin. Set high to send data, low to
   send commands. Used to switch between writing commands and pixel data.
-- #strong[SDI (MOSI)]: Master Out Slave In. This is the SPI data line
+- *SDI (MOSI)*: Master Out Slave In. This is the SPI data line
   from the microcontroller to the display. Used to send pixel data and
   commands.
-- #strong[SCK]: Serial Clock. SPI clock signal from the microcontroller.
+- *SCK*: Serial Clock. SPI clock signal from the microcontroller.
   It synchronizes the data being sent.
-- #strong[LED]: This pin is specifically for the backlight (LED panel)
+- *LED*: This pin is specifically for the backlight (LED panel)
   of the display. It controls how bright the screen appears. If you want
   the backlight always on, just connect this to 3.3V. If you want to
   control brightness (e.g., dim or turn off), you can connect it to a
   PWM-capable GPIO pin from your microcontroller.
-- #strong[SDO (MISO)]: Master In Slave Out. SPI read line from the
+- *SDO (MISO)*: Master In Slave Out. SPI read line from the
   display to the microcontroller. Not always used, but some displays
   support reading display memory or status.
 
 === Touch Controller Pinout
-<touch-controller-pinout>
+
 If your TFT display includes a resistive touchscreen, it likely uses a
-touch controller chip like the #strong[XPT2046]. These touch pins are
+touch controller chip like the *XPT2046*. These touch pins are
 separate from the display pins and are also connected over SPI. You only
 need to connect these pins if you want to use the touch functionality.
 
-- #strong[T\_CLK]: Touch screen SPI bus clock pin
-- #strong[T\_CS]: Touch screen chip select control pin
-- #strong[T\_DIN]: Touch screen SPI write data pin (MOSI)
-- #strong[T\_DO]: Touch screen SPI read data pin (MISO)
-- #strong[T\_IRQ]: Touch screen interrupt detection pin
+- *T\_CLK*: Touch screen SPI bus clock pin
+- *T\_CS*: Touch screen chip select control pin
+- *T\_DIN*: Touch screen SPI write data pin (MOSI)
+- *T\_DO*: Touch screen SPI read data pin (MISO)
+- *T\_IRQ*: Touch screen interrupt detection pin
 
 If you do not need touch input or your module does not have a touch
 panel, you can leave these pins unconnected.
 
 == Connecting TFT display with ESP32
-<connecting-tft-display-with-esp32>
+
 
 TFT Display Pin
 Wire

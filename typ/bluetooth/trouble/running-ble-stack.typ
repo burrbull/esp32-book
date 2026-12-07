@@ -1,12 +1,12 @@
 
 
 = Running BLE Stack
-<running-ble-stack>
+
 Here, we define the `run` function, which sets up and starts the BLE
 stack on our ESP32.
 
 == Overall flow
-<overall-flow>
+
 
 ```rust
 /// Run the BLE stack.
@@ -62,12 +62,12 @@ takes one argument called "controller", which must implement the
 `Controller` trait provided by Trouble crate.
 
 == Setting Up the BLE Host
-<setting-up-the-ble-host>
+
 Let's create the BLE Host instance. For that, we first need to define
 the BLE address.
 
 === BLE Address
-<ble-address>
+
 Every BLE device has a unique Bluetooth Device Address, which is a
 48-bit number that works like a MAC address.
 
@@ -96,7 +96,7 @@ info!("Our address = {:?}", address);
 ```
 
 === Initialize BLE Host
-<initialize-ble-host>
+
 Let's initialize the BLE Host by providing the controller and resource
 configuration. Then, we set the random address that the host will use.
 Finally, we call the build method on the stack, which gives us the BLE
@@ -115,7 +115,7 @@ let Host {
 ```
 
 === Initialize GATT Server
-<initialize-gatt-server>
+
 The `gatt_server` macro initializes various components for the `Server`
 struct, including support for the builder method new\_with\_config.
 
@@ -132,7 +132,7 @@ let server = Server::new_with_config(GapConfig::Peripheral(PeripheralConfig {
 ```
 
 == Tasks
-<tasks>
+
 Once the server is configured, we need to run two concurrent tasks: the
 BLE stack task and our application logic. The join method allows both
 tasks to run simultaneously.
@@ -175,7 +175,7 @@ happens, the loop returns to the advertising state, making the device
 discoverable again for new connections.
 
 == BLE Stack Task
-<ble-stack-task>
+
 This task runs continuously in the background alongside other BLE tasks
 to keep the Bluetooth stack active
 

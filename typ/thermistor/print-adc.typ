@@ -1,7 +1,7 @@
 
 
 = Print ADC
-<print-adc>
+
 In this exercise, we read the ADC value and use it to find the
 resistance of the thermistor. Then, we calculate the temperature in
 Celsius. We'll then print the ADC value, the resistance, and the
@@ -24,7 +24,7 @@ included in a stable release.
 ]
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -40,22 +40,22 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update Cargo.toml
-<update-cargo.toml>
-#strong[libm]: libm is a mathematical library designed for no\_std
+
+*libm*: libm is a mathematical library designed for no\_std
 environments. We need the log function from this library.
 
 ```toml
 libm = "0.2.11"
 ```
 
-#strong[nb crate]:
+*nb crate*:
 
 ```toml
 nb = "1.1.0"
 ```
 
 == Helper Function for Converting Between Celsius and Kelvin
-<helper-function-for-converting-between-celsius-and-kelvin>
+
 We will create simple constant functions to convert from Celsius to
 Kelvin and vice versa.
 
@@ -70,7 +70,7 @@ const fn celsius_to_kelvin(celsius: f64) -> f64 {
 ```
 
 == Constants
-<constants>
+
 Since the ESP32 has a 12-bit ADC, the maximum value is 4095.
 
 ```rust
@@ -112,7 +112,7 @@ const R1_RES: f64 = REF_RES; // 10_000.0 ohms
 ```
 
 == Calcualte Resistance from ADC value
-<calcualte-resistance-from-adc-value>
+
 We explained this formula and its derivation in the
 #link("./adc.md")[previous chapter]. Now, we will use the function that
 applies the formula to convert the ADC value to the thermistor
@@ -126,7 +126,7 @@ fn adc_to_resistance(adc_value: f64) -> f64 {
 ```
 
 == Calculating Temperature from Resistance
-<calculating-temperature-from-resistance>
+
 Once we have the thermistor's resistance, we can apply the B equation
 using the B value to calculate the temperature. This will give the
 temperature in Kelvin.
@@ -141,7 +141,7 @@ fn calculate_temperature(current_res: f64, b_val: f64) -> f64 {
 ```
 
 == ADC Config
-<adc-config>
+
 In the main function, we will initialize the ADC and configure GPIO13 as
 an ADC pin.
 
@@ -153,7 +153,7 @@ let mut adc2 = Adc::new(peripherals.ADC2, adc2_config);
 ```
 
 == The main loop
-<the-main-loop>
+
 In the main loop, we'll first read the ADC value and print it. Then,
 we'll use the ADC lookup table to fix the
 #link("./esp32-non-linear.md")[non-linearity issue] we discussed in the
@@ -185,7 +185,7 @@ Don't forget to include the ADC\_LUT constant from the
 #link("./esp32-non-linear.md")[ADC Non-Linearity] section.
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `room-temperature` folder.
 
@@ -195,7 +195,7 @@ cd esp32-projects/room-temperature
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

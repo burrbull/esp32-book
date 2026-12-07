@@ -1,12 +1,12 @@
 
 
 = Draw Raw Image on OLED Display with ESP32
-<draw-raw-image-on-oled-display-with-esp32>
+
 In this exercise, we will draw a raw image using only byte arrays. We
 will create the Ohm (Ω) symbol in a 1BPP (1 Bit Per Pixel) format.
 
 == 1BPP Image
-<bpp-image>
+
 The 1BPP (1 bit per pixel) format uses a single bit for each pixel. It
 can represent only two colors, typically black and white. If the bit
 value is 0, it will typically be full black. If the bit value is 1, it
@@ -23,7 +23,7 @@ be spread across multiple elements in the byte array. I will explain
 this in later chapters. For now, let's keep it simple.
 
 == Ohm symbol on the OLED Display (128x64)
-<ohm-symbol-on-the-oled-display-128x64>
+
 Let me show you how it looks when the Ohm symbol is positioned on the
 OLED display (128x64 resolution) at position zero(x is 0 and y is also
 0).
@@ -32,7 +32,7 @@ This is an enlarged illustration. When you see the symbol on the actual
 display module, it will be small.
 
 == Reference
-<reference>
+
 - #link("https://docs.rs/embedded-graphics/latest/embedded_graphics/image/struct.ImageRaw.html")[Embedded Graphics' ImageRaw Documentation]
 - #link("https://implferris.github.io/image2bytes/")[Image2Bytes]:
   Convert image to Hex byte array

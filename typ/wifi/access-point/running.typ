@@ -1,7 +1,7 @@
 
 
 = How to run?
-<how-to-run>
+
 We need to pass the environment variables for the Wi-Fi connection.
 
 Note: This time, you need to provide the Wi-Fi name and password for the
@@ -17,7 +17,7 @@ Once you flash the program onto the ESP32, wait for it to print the IP
 address and say web server is started.
 
 == Connect your system to ESP32's Wi-Fi
-<connect-your-system-to-esp32s-wi-fi>
+
 We are not running any DHCP server on our ESP32, so devices that connect
 to our Wi-Fi network won't get an IP automatically. Therefore, we need
 to configure a static IP address when connecting in that device. You can
@@ -30,7 +30,7 @@ Then, you can access the webpage by navigating to
 your browser.
 
 == Connect your mobile to ESP32's Wi-Fi
-<connect-your-mobile-to-esp32s-wi-fi>
+
 When connecting your Android phone to the ESP32 Wi-Fi, select the Wi-Fi
 network, you can tap on "More details" (this may vary depending on your
 phone model), set a static IP, and then reconnect.

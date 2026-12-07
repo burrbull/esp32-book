@@ -1,19 +1,19 @@
 
 
 = Creating a Beep Sound with an Active Buzzer Using ESP32 and Rust
-<creating-a-beep-sound-with-an-active-buzzer-using-esp32-and-rust>
+
 Since you already know that an active buzzer is simple to use, you can
 make it beep just by powering it. In this exercise, we'll make it beep
 with just a little code.
 
 === Hardware Requirements
-<hardware-requirements>
+
 - *Active Buzzer*
 - *Female-to-Male* or *Male-to-Male* jumper wires
   (depending on your setup)
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 You have done this step already in the quick start section.
 
 To create the project, use the `esp-generate` command. Run the
@@ -28,7 +28,7 @@ need to select any options. Just save it by pressing "s" in the
 keyboard.
 
 == Code
-<code>
+
 We will set GPIO 33 as our output pin with an initial Low state. This is
 the pin where we connected the positive pin of the buzzer.
 
@@ -50,7 +50,7 @@ causes the buzzer to produce a beeping sound.
 ```
 
 == Helper function for delay
-<helper-function-for-delay>
+
 It waits until the specified duration has passed.
 
 ```rust
@@ -61,7 +61,7 @@ fn blocking_delay(duration: Duration) {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `active-buzzer` folder.
 
@@ -71,7 +71,7 @@ cd esp32-projects/active-buzzer
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

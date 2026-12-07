@@ -1,5 +1,5 @@
 = Delay
-<delay>
+
 Just toggling the LED state between High and Low is not enough. If you
 do that without any delay, the LED will blink so fast that you won't
 even notice it. To create a visible blinking effect, we need to add a

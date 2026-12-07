@@ -1,7 +1,7 @@
 
 
 = OLED Display with ESP32
-<oled-display-with-esp32>
+
 So far, we've been printing output to the system console. While that's
 fine for debugging, it's not ideal for real-world use cases. If you're
 reading sensor data, like temperature, or need to show messages to a
@@ -14,7 +14,7 @@ superior image quality compared to LCDs. In this section, we'll learn
 how to use an OLED display module with the ESP32.
 
 == Meet the Hardware
-<meet-the-hardware>
+
 OLED, short for Organic Light-Emitting Diode, is a popular display
 module. These displays come in various sizes and can support different
 colors. They communicate using either the I²C or SPI protocol.
@@ -32,11 +32,11 @@ consider looking for a pre-soldered version of the display, though it
 may cost slightly more.
 
 === SSD1306
-<ssd1306>
+
 The SSD1306 is the integrated controller chip that powers many small
 OLED displays including the module we are going to use(0.96-inch 128x64
 module). This controller handles the communication between the ESP32 and
 the OLED panel, enabling the display to show text, graphics, and more.
 
-#strong[DataSheet:] You can find the datasheet for SSD1306
+*DataSheet*: You can find the datasheet for SSD1306
 #link("https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf")[here].

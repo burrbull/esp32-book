@@ -1,7 +1,7 @@
 
 
 = no_main
-<no_main>
+
 When you try to build at this stage, you'll get an error saying the main
 function requires the standard library. What?! (I controlled my
 temptation to insert a Mr.~Bean meme here since not everyone will like
@@ -21,7 +21,7 @@ In the top of your src/main.rs file, add this line:
 ```
 
 == Declaring the Entry Point
-<declaring-the-entry-point>
+
 Now that we've opted out of the default entry point, we have to tell
 Rust what function to start with. The esp-hal crate provides a handy
 attribute for this: #[main].
@@ -65,7 +65,7 @@ fn main() -> ! {
 ```
 
 == Are we there yet?
-<are-we-there-yet>
+
 Hoorah! Now try building the project - it should compile successfully.
 
 You can inspect the generated binary using the file command:
@@ -87,7 +87,7 @@ But are we there yet? Not quite. We've crossed half the stage - we now
 have a valid binary ready for ESP32, but there's more to do before we
 can run it on real hardware.
 
-#strong[Resources:] -
+*Resources*: -
 #link("https://doc.rust-lang.org/reference/crates-and-source-files.html?highlight=no_main#the-no_main-attribute")[Rust official doc]
 \-
 #link("https://os.phil-opp.com/freestanding-rust-binary/#overwriting-the-entry-point")[Writing an OS in Rust Book]

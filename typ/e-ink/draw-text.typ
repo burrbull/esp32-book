@@ -1,7 +1,7 @@
 
 
 = Write Text on e-Paper (e-ink) Display using ESP32
-<write-text-on-e-paper-e-ink-display-using-esp32>
+
 Let's create a simple program to draw text on the display module using
 the
 #link("https://docs.rs/epd-waveshare/latest/epd_waveshare/")[epd-waveshare]
@@ -14,7 +14,7 @@ version will be sufficient for our exercises. Once the issues are
 resolved, this chapter will be updated to use the latest fixed version.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -30,7 +30,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update cargo.toml
-<update-cargo.toml>
+
 ```toml
 epd-waveshare = { features = [
   "graphics",
@@ -50,7 +50,7 @@ We will use embedded-graphics crate to render text, shapes, and images
 on the display.
 
 == SPI Setup
-<spi-setup>
+
 Let's initialize the SPI device for communication between the ESP32 and
 the e-paper display. This follows the usual setup: first, we initialize
 the SPI bus and then convert it into an SPI device using
@@ -74,7 +74,7 @@ let mut spi_dev = ExclusiveDevice::new(spi, cs, Delay).unwrap();
 ```
 
 == Initialize the e-paper display
-<initialize-the-e-paper-display>
+
 Now, let's initialize the e-paper display by passing the SPI device
 along with the corresponding GPIO pins for control.
 
@@ -91,7 +91,7 @@ let mut epd = Epd1in54::new(&mut spi_dev, busy_in, dc, reset, &mut Delay, None).
 ```
 
 == Clear Display
-<clear-display>
+
 First, we clear the e-paper display's internal buffer, then fill the
 display with white. After that, we update the screen so the changes show
 up. Finally, we add a short delay to let the display settle.
@@ -105,7 +105,7 @@ Timer::after(Duration::from_secs(5)).await;
 ```
 
 == Write Text
-<write-text>
+
 Now, let's finally write the text "impl Rust for ESP32" on the screen at
 position (x=3, y=100). After that, we update and refresh the display to
 show the text. We also add a short delay to ensure the changes take
@@ -136,7 +136,7 @@ fn draw_text(display: &mut Display1in54, text: &str, x: i32, y: i32) {
 ```
 
 == Sleep time
-<sleep-time>
+
 One of the important precautions to follow when using an e-ink display
 module is to either put it into sleep mode or completely power it off
 after use. Otherwise, you'll end up damaging the display.
@@ -146,7 +146,7 @@ epd.sleep(&mut spi_dev, &mut Delay).unwrap();
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `e-ink-hello` folder.
 
@@ -156,7 +156,7 @@ cd esp32-projects/e-ink-hello/
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

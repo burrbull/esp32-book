@@ -1,7 +1,7 @@
 
 
 = Circuit
-<circuit>
+
 We will use I2C for communication between the ESP32 and the OLED
 display. For I2C, two GPIO pins need to be configured as SDA (Serial
 Data) and SCL (Serial Clock). On the ESP32, we can use any GPIO pins for

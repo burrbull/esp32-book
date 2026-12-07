@@ -1,12 +1,12 @@
 
 
 = LED
-<led>
+
 Next step is to configure the onboard LED of the DevKit v1. How are we
 going to do that? For that, we need to control a GPIO pin.
 
 == GPIO
-<gpio>
+
 GPIO stands for General Purpose Input/Output. These are pins on the
 microcontroller that can either read digital signals (input) or send
 digital signals (output).
@@ -22,7 +22,7 @@ GPIOs are the most basic and most essential way your program talks to
 the outside world.
 
 == What pin is the onboard LED connected to?
-<what-pin-is-the-onboard-led-connected-to>
+
 If you are using a bare ESP32 chip, there's no onboard LED.
 
 But, we are using the ESP32 DevKit v1 development board. On this board,
@@ -30,7 +30,7 @@ there is onboard LED which is connected to GPIO2. So that's the pin
 we'll use next.
 
 == Initialize LED
-<initialize-led>
+
 To control the onboard LED, we configure GPIO2 as an output pin.
 
 Adding this necessary import:
@@ -54,7 +54,7 @@ its state later. We can use the toggle() function to switch the LED
 state between high and low, allowing us to blink the LED.
 
 == The Main Loop
-<the-main-loop>
+
 The main loop continuously toggles the LED state using a simple
 approach. We call the toggle() method on our LED output pin, which
 switches it between high and low states. Between each toggle, we
@@ -79,7 +79,7 @@ fn blocking_delay(duration: Duration) {
 ```
 
 == Final code
-<final-code>
+
 Here's the full code:
 
 ```rust

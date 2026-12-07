@@ -1,7 +1,7 @@
 
 
 = MIFARE Classic 1K Access Bits Calculator
-<mifare-classic-1k-access-bits-calculator>
+
 Decode: You can modify the "Access bits" and the Data Block and Sector
 Trailer tables will automatically update.
 
@@ -13,12 +13,12 @@ preferred access conditions. This will update the Access Bits.
 make the sector inaccessible.
 ]
 
-#strong[Access Bits]
+*Access Bits*
 #block[
 #block[
 ] <error-box>
 ]
-#strong[Data Block Access Conditions:]
+*Data Block Access Conditions*:
 
 Block
 C1Y
@@ -134,7 +134,7 @@ never
 never
 read/write block
 ] <nested-table>
-#strong[Sector Trailer (Block 3) Access Conditions:]
+*Sector Trailer (Block 3) Access Conditions*:
 
 C13
 C23
@@ -246,7 +246,7 @@ never
 never
 ] <nested-st>
 == References
-<references>
+
 - This UI is inspired from this calculator:
   #link("https://gitlab.com/limentas/mifare-calc")[Mifarecalc]
 - #link("https://github.com/akafugu/MIFARE-Classic-1K-Access-Bits-Calculator")[MIFARE-Classic-1K-Access-Bits-Calculator]

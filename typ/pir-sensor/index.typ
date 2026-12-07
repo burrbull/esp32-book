@@ -1,7 +1,7 @@
 
 
 = PIR Sensor
-<pir-sensor>
+
 Ever walked into a room and had the lights turn on automatically? That's
 probably a PIR sensor at work.
 
@@ -20,8 +20,8 @@ makes it useful for automatic lighting, burglar alarms, and other
 motion-detection systems.
 
 == Meet the Hardware
-<meet-the-hardware>
-We will use the #strong[HC-SR501] PIR sensor module. It has an onboard
+
+We will use the *HC-SR501* PIR sensor module. It has an onboard
 pyroelectric sensor that helps to detect movement, and a dome-shaped
 Fresnel lens that helps to increase the range of detection. It can work
 with a power supply of 5V to 12V.
@@ -33,7 +33,7 @@ motion is detected. But the moment someone moves within its range, the
 output jumps to HIGH, signaling motion detection.
 
 == Resources
-<resources>
+
 The PIR sensor module is built around the BISS0001 controller. Here are
 some datasheets related to the BISS0001 controller.
 

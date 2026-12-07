@@ -1,7 +1,7 @@
 
 
 = ADC (Analog to Digital Converter)
-<adc-analog-to-digital-converter>
+
 When working with embedded systems, you often need to interact with the
 physical world through sensors. Sensors and their associated circuits
 can convert physical quantities such as temperature, pressure, light,
@@ -11,7 +11,7 @@ digital data. So, how do we bridge the gap between the analog world and
 the digital world?
 
 #quote(block: true)[
-\[!TIP\] #strong[Analog vs Digital:] If you are not sure what analog and
+[!TIP] *Analog vs Digital*: If you are not sure what analog and
 digital mean, SparkFun has a nice article explaining the difference. You
 can check it out
 #link("https://learn.sparkfun.com/tutorials/analog-vs-digital/all")[here].
@@ -33,9 +33,9 @@ read. Later, we will use the ADC with sensors such as an LDR to measure
 ambient light and a thermistor to measure temperature.
 
 == How Does an ADC Measure Voltage?
-<how-does-an-adc-measure-voltage>
+
 To convert an analog voltage into a digital number, an ADC needs a known
-voltage as a reference. This is called the #strong[reference voltage],
+voltage as a reference. This is called the *reference voltage*,
 or `Vref`.
 
 The ADC compares the input voltage with this reference and determines
@@ -61,10 +61,10 @@ the ESP32. We will cover it later in this chapter. For now, this gives
 us a simplified idea of how an ADC works.
 
 == How Are Values Represented?
-<how-are-values-represented>
+
 The ADC does not give us a percentage of the input voltage. Instead, it
 gives us a digital number within a fixed range. The size of this range
-depends on something called #strong[ADC resolution]. It is expressed in
+depends on something called *ADC resolution*. It is expressed in
 bits.
 
 For example, an 8-bit ADC has 256 (i.e., `2^8`) possible digital values.
@@ -79,13 +79,13 @@ The original ESP32 has 12-bit ADCs. You can also configure the ADC to
 use fewer bits.
 
 == How Does an ADC Represent Different Voltages?
-<how-does-an-adc-represent-different-voltages>
+
 The input voltage can change continuously, but the ADC can only produce
 a fixed number of digital values. This means that nearby input voltages
 may be represented by the same digital value.
 
 This process of mapping a continuous voltage to one of the available
-digital values is called #strong[quantization].
+digital values is called *quantization*.
 
 For example, suppose a 12-bit ADC has an input range of `0 V` to
 `3.3 V`. It can produce 4096 different values, from 0 to 4095.
@@ -97,7 +97,7 @@ represent the entire voltage range.
 
 This means that the digital value is an approximation of the actual
 input voltage. The difference between the actual voltage and the voltage
-represented by the digital value is called #strong[quantization error].
+represented by the digital value is called *quantization error*.
 
 A higher-resolution ADC has more available values, so it can represent
 the input voltage more closely and reduce the quantization error.

@@ -1,7 +1,7 @@
 
 
 = Write Data
-<write-data>
+
 We will write data into block 2 of sector 4. First, we will print the
 data in the block before writing to it, and then again after writing. To
 perform the write operation, we will use the `mf_write` function from
@@ -14,13 +14,13 @@ could make the sector unusable.
 ]
 
 == Create Project
-<create-project>
+
 Follow the same steps as before, add the dependencies and complete the
 base setup for the RFID component. This time, we will modify the code to
 write data.
 
 == Write function
-<write-function>
+
 As usual, we hardcode the authentication key, calculate the block offset
 based on the sector, and then derive the absolute block number where we
 want to write the data. We authenticate the block and proceed to write
@@ -50,7 +50,7 @@ fn write_block<E, COMM: mfrc522::comm::Interface<Error = E>>(
 ```
 
 == The main loop
-<the-main-loop>
+
 We will write to the 3rd block of the 4th sector (which corresponds to
 absolute block 18, calculated as 4x4 = 16 + 2 = 18). The data "implRust"
 will be written into this block. Since the block is 16 bytes, we need to
@@ -87,7 +87,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `rfid-write` folder.
 
@@ -97,12 +97,12 @@ cd esp32-projects/rfid-write
 ```
 
 == Output
-<output>
+
 When you run the program, the output will display the hex representation
 of "implRust" visible in the third row.
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

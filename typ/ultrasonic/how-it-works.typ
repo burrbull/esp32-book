@@ -1,17 +1,17 @@
 
 
 = How Does an Ultrasonic Sensor Work?
-<how-does-an-ultrasonic-sensor-work>
+
 Ultrasonic sensors work by emitting sound waves at a frequency too
 high(40kHz) for humans to hear. These sound waves travel through the air
 and bounce back when they hit an object. The sensor calculates the
 distance by measuring how long it takes for the sound waves to return.
 
-- #strong[Transmitter:] Sends out ultrasonic sound waves.
-- #strong[Receiver:] Detects the sound waves that bounce back from an
+- *Transmitter*: Sends out ultrasonic sound waves.
+- *Receiver*: Detects the sound waves that bounce back from an
   object.
 
-#strong[Formula to calculate distance]:
+*Formula to calculate distance*:
 
 ```
 Distance = (Time x Speed of Sound) / 2
@@ -21,7 +21,7 @@ The speed of sound is approximately 0.0343 cm/µs (or 343 m/s) at normal
 air pressure and a temperature of 20°C.
 
 == Example Calculation:
-<example-calculation>
+
 Let's say the ultrasonic sensor detects that the sound wave took 2000 µs
 to return after hitting an object.
 
@@ -42,7 +42,7 @@ Distance to object = 68.6 cm / 2 = 34.3 cm
 Thus, the object is 34.3 cm away from the sensor.
 
 == HC-SR04 Pinout
-<hc-sr04-pinout>
+
 The module has four pins: VCC, Trig, Echo, and GND.
 
 Pin
@@ -56,7 +56,7 @@ Echo Signal
 GND
 Ground
 == Measuring Distance with the HC-SR04 module
-<measuring-distance-with-the-hc-sr04-module>
+
 The HC-SR04 module has a transmitter and receiver, responsible for
 sending ultrasonic waves and detecting the reflected waves. We will use
 the Trig pin to send sound waves. And read from the Echo pin to measure
@@ -77,7 +77,7 @@ the microcontroller, with the length of time the signal stays HIGH
 measure how long the Echo pin stays HIGH; Then, we can use this time
 duration to calculate the distance to the object.
 
-#strong[Pulse width and the distance:]
+*Pulse width and the distance*:
 
 The pulse width (amount of time it stays high) produced by the Echo pin
 will range from about 150µs to 25,000µs(25ms); this is only if it hits

@@ -1,6 +1,6 @@
 
 = Development Environment
-<development-environment>
+
 The
 #link("https://docs.espressif.com/projects/rust/book/getting-started/index.html")[official docs]
 provides more comprehensive setup instructions. However, I will quickly
@@ -9,7 +9,7 @@ encounter any issues, refer to the official documentation for
 troubleshooting.
 
 == cargo-binstall
-<cargo-binstall>
+
 This is to install Rust binaries without building from source using
 cargo install or manually downloading packages, you can use
 cargo-binstall. We'll use this tool to install the espflash tool next.
@@ -19,7 +19,7 @@ cargo install cargo-binstall
 ```
 
 == espflash
-<espflash>
+
 "espflash is a serial flasher utility, based on esptool.py, for
 Espressif SoCs and modules." This will be the tool used (when we are not
 using probe-rs) to put our code into the device and run it.
@@ -42,7 +42,7 @@ espflash --version
 ```
 
 == Template by ESP-RS
-<template-by-esp-rs>
+
 We will be using the templates provided by
 #link("https://docs.espressif.com/projects/rust/book/getting-started/tooling/esp-generate.html")[ESP-RS],
 which offer two sets:
@@ -51,7 +51,7 @@ which offer two sets:
 - *esp-idf-template*: A `std` template.
 
 == esp-generate
-<esp-generate>
+
 The *esp-generate* tool is used for creating `no_std`
 applications. Currently, it supports the ESP32, ESP32-C2/C3/C6,
 ESP32-H2, and ESP32-S2/S3.
@@ -68,7 +68,7 @@ cargo install esp-generate@1.0.0 --locked
 ```
 
 === Creating project with `esp-generate`
-<creating-project-with-esp-generate>
+
 For this book, we will be using the ESP32. I highly recommend using the
 same hardware to make it easier to follow along.
 
@@ -78,7 +78,7 @@ esp-generate --chip esp32 PROJECT_NAME
 ```
 
 == Toolchains for RISC-V and Xtensa Targets
-<toolchains-for-risc-v-and-xtensa-targets>
+
 You will also need `espup` to install the necessary toolchains. You can
 find details
 #link("https://docs.espressif.com/projects/rust/book/getting-started/toolchain.html?highlight=espup#xtensa-devices")[here].
@@ -112,7 +112,7 @@ mismatched version may lead to weird errors (example error: asm! macro
 is not allowed in naked functions)
 
 == Using the Project example Without Modifications
-<using-the-project-example-without-modifications>
+
 When you create a project with the esp-generate, it automatically sets
 "esp" as the toolchain channel. If you want to "clone" and use existing
 projects instead of creating one from scratch, you need to specify the
@@ -126,7 +126,7 @@ espup install --name book-1.0.0 --toolchain-version 1.90.0
 ```
 
 == ESP Toolchain in Shell Environment
-<esp-toolchain-in-shell-environment>
+
 If you use the Fish shell, add the following line to your Fish config:
 
 ```sh
@@ -146,7 +146,7 @@ which xtensa-esp32-elf-gcc
 ```
 
 == USB Access
-<usb-access>
+
 To flash your ESP32, your computer needs permission to access the USB
 serial port. Run this command to grant access:
 

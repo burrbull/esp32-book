@@ -1,14 +1,14 @@
 
 
 = SD Card (SDC/MMC)
-<sd-card-sdcmmc>
+
 Sooner or later, you might need to save data you collect from sensors,
 game files, or other information. One of the perfect choices is to store
 it on an SD card. In this section, we will learn how to use an SD card
 module with the ESP32.
 
 == MMC
-<mmc>
+
 The MultiMediaCard (MMC) was introduced as an early type of flash memory
 storage, preceding the SD Card. It was commonly used in devices such as
 camcorders, digital cameras, and portable music players. MMCs store data
@@ -16,7 +16,7 @@ as electrical charges in flash memory cells, unlike optical disks, which
 rely on laser-encoded data on reflective surfaces.
 
 == SD (Secure Digital) Card
-<sd-secure-digital-card>
+
 The Secure Digital Card (SDC), commonly referred to as an SD Card, is an
 evolution of the MMC. SD Cards are widely used as external storage in
 electronic devices such as cameras, smartphones. A smaller variant, the
@@ -30,7 +30,7 @@ allowing them to function as block devices; this makes SD cards behave
 much like hard drives.
 
 == Hardware Requirements
-<hardware-requirements>
+
 We'll be using the Micro SD Card adapter module. You can search for
 either "Micro SD Card Reader Module" or "Micro SD Card Adapter" to find
 them.
@@ -41,7 +41,7 @@ need a separate SD card adapter (not the one mentioned above) to format
 the microSD card. Some laptops comes with direct microSD card support.
 
 == Protocol
-<protocol>
+
 To work with an SD card, we can use the SD Bus protocol, SPI protocol,
 or UHS-II Bus protocol. The Raspberry Pi (but not the Raspberry Pi Pico)
 uses the SD Bus protocol, which is more complicated than SPI. The full
@@ -51,7 +51,7 @@ SPI protocol because the Rust driver we are using is made to work with
 it.
 
 === References:
-<references>
+
 - I highly recommend watching Jonathan Pallant's
   #link("https://www.youtube.com/watch?v=-ewuFNKIAVI")[talk] at Euro
   Rust 2024 on writing an SD card driver in Rust. He wrote the driver we

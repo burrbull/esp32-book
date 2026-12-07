@@ -1,7 +1,7 @@
 
 
 = ADC non-linearity issue in ESP32
-<adc-non-linearity-issue-in-esp32>
+
 In the older versions of the ESP32 chip, like the one in the Devkit V1
 (which you probably have too), there is non-linearity issue in the ADC.
 When I used the raw ADC value to calculate the temperature, I kept
@@ -31,7 +31,7 @@ better results than using the raw ADC value without any correction, but
 it does not make the temperature measurement perfectly accurate.
 
 == Lookup Table
-<lookup-table>
+
 We will be using this in our code to get the corrected one.
 
 Example usage:
@@ -550,12 +550,12 @@ const ADC_LUT: &[f64; 4096] = &[
 ```
 
 == Optional: Calibrate the ADC for your ESP32
-<optional-calibrate-the-adc-for-your-esp32>
+
 If you want to generate a LUT for your own ESP32, you can try this
 approach:
 
 === 1. Download the calibration program
-<download-the-calibration-program>
+
 Clone the calibration repository:
 
 ```bash
@@ -567,7 +567,7 @@ The repository contains a PlatformIO project that can be uploaded to the
 original ESP32.
 
 === 2. Connect the DAC to the ADC
-<connect-the-dac-to-the-adc>
+
 For the original ESP32 used by the DevKit V1, connect:
 
 ```text
@@ -577,7 +577,7 @@ GPIO25 (DAC) ---- GPIO35 (ADC)
 Use a jumper wire for this connection.
 
 === 3. Build and upload the program
-<build-and-upload-the-program>
+
 First, install `uv` using the
 #link("https://docs.astral.sh/uv/getting-started/installation/")[official uv installation instructions]:
 
@@ -607,7 +607,7 @@ uvx runs PlatformIO in an isolated environment, so there is no need to
 install PlatformIO system-wide.
 
 === 4. Open the serial monitor
-<open-the-serial-monitor>
+
 The calibration program uses 500000 baud:
 
 ```bash
@@ -617,6 +617,6 @@ uvx platformio device monitor -b 500000
 The program will print the generated LUT to the serial monitor.
 
 === 5. Copy the generated LUT
-<copy-the-generated-lut>
+
 Copy the complete LUT printed by the calibration program and replace the
 LUT in your Rust program with the one generated for your ESP32.

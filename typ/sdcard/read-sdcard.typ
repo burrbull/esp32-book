@@ -1,14 +1,14 @@
 
 
 = Write Rust code to read a file from an SD card using the ESP32.
-<write-rust-code-to-read-a-file-from-an-sd-card-using-the-esp32.>
+
 Let's create a simple program that reads a file from the SD card and
 outputs its content to the system console. Make sure the SD card is
 formatted with FAT32 and contains a file to read (for example,
 "FERRIS.TXT" with the content "Hello, World!").
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -24,7 +24,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Additional Crates required
-<additional-crates-required>
+
 Update your Cargo.toml to add these additional crate along with the
 existing dependencies.
 
@@ -36,13 +36,13 @@ embedded-hal-bus = "0.3.0"
 ```
 
 === embedded-sdmmc
-<embedded-sdmmc>
+
 We will use this crate to read and write files on an SD card for
 embedded devices. It does not use alloc or collections to keep the
 memory footprint low.
 
 === embedded-hal-bus
-<embedded-hal-bus>
+
 To understand why we need the "embedded-hal-bus" crate, we first need to
 understand the Embedded HAL (Hardware Abstraction Layer). Embedded HAL
 provides several traits that offer a standard way to control common
@@ -65,7 +65,7 @@ simplest way to get an SpiDevice from an SpiBus, and it's suitable when
 no other devices are sharing the SPI bus.
 
 == Dummy Timesource
-<dummy-timesource>
+
 When you work with files on your computer, you might notice that files
 and directories have creation and modification times, which track when
 changes were made. SD cards work the same way; when you create or modify
@@ -102,7 +102,7 @@ impl TimeSource for DummyTimesource {
 ```
 
 == Setting Up the SPI for the SD Card Reader
-<setting-up-the-spi-for-the-sd-card-reader>
+
 To communicate with the SD card reader, we will initialize the SPI
 instance using the SPI2 peripheral. SD cards require the SPI clock to
 operate between 100 kHz and 400 kHz. In this setup, we will configure
@@ -140,7 +140,7 @@ let sdcard = SdCard::new(spi_dev, Delay);
 ```
 
 == Print the size of the SD Card
-<print-the-size-of-the-sd-card>
+
 Next, we will use the volume manager to retrieve the size of the SD card
 in bytes and print it.
 
@@ -151,7 +151,7 @@ println!("card size is {} bytes\r\n", sd_size);
 ```
 
 == Volume manager
-<volume-manager>
+
 The next step is to initialize the volume manager to handle partitions
 and file systems on the SD card.
 
@@ -162,7 +162,7 @@ let volume_mgr = VolumeManager::new(sdcard, DummyTimesource::default());
 ```
 
 == Open the directory
-<open-the-directory>
+
 We use the volume manager to open the first primary partition
 (VolumeIdx(0)) on the SD card. After that, we access the root directory
 of this partition.
@@ -176,7 +176,7 @@ let root_dir = volume0.open_root_dir().unwrap();
 ```
 
 === Open file
-<open-file>
+
 Let's open the "FERRIS.TXT" file in read only mode and read it. Make
 sure you have added this file to your SD card with some content from
 your system earlier.
@@ -188,7 +188,7 @@ let mut my_file = root_dir
 ```
 
 === Print file content
-<print-file-content>
+
 We will read the file until it reaches the end. We will convert each
 byte to a character and print it.
 
@@ -205,7 +205,7 @@ while !my_file.is_eof() {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `sdcard-read` folder.
 
@@ -215,7 +215,7 @@ cd esp32-projects/sdcard-read
 ```
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

@@ -1,19 +1,19 @@
 
 
 = Read the data
-<read-the-data>
+
 In this section, we'll read all the blocks from the first sector (sector
 0). As we mentioned earlier, to read or write to a specific block on the
 RFID tag, we first need to authenticate with the corresponding sector.
 
 == Create Project
-<create-project>
+
 Follow the same steps as before, add the dependencies and complete the
 base setup for the RFID component. This time, we will modify the code to
 read the data.
 
 == Authentication
-<authentication>
+
 Most tags come with a default key, typically 0xFF repeated six times.
 You may need to check the documentation to find the default key or try
 other common keys. For the RFID reader we are using, the default key is
@@ -24,7 +24,7 @@ and Select commands). - The block number within the sector. - The key
 (hardcoded in this case).
 
 == Read the block
-<read-the-block>
+
 Before reading data from a block, we must first authenticate to the
 block. If the read operation is successful, the function returns 16
 bytes of data from the block. The first sector (sector 0) consists of 4
@@ -63,7 +63,7 @@ the sector starting from the block offset. For each block, we read the
 data and print its content as a hex string.
 
 == The main loop
-<the-main-loop>
+
 In the main loop, after detecting an RFID tag (i.e., receiving the ATQA)
 and selecting the tag for further communication, we call the
 read\_sector function. Here, we specify sector 0 for reading. Once the
@@ -87,7 +87,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `rfid-read` folder.
 
@@ -97,7 +97,7 @@ cd esp32-projects/rfid-read
 ```
 
 == Print first sector
-<print-first-sector>
+
 Bring the RFID tag close to the reader, and the system console will
 display the data bytes read from the blocks of the first sector (sector
 0).
@@ -105,7 +105,7 @@ display the data bytes read from the blocks of the first sector (sector
 Where it shows "13 73 73 31", it will display the UID of your RFID tag.
 
 == Full Code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

@@ -1,11 +1,11 @@
 
 
 = Blinking an LED with ESP RTOS (Embassy) on ESP32 in Rust
-<blinking-an-led-with-esp-rtos-embassy-on-esp32-in-rust>
+
 Let's re-setup the blinky project but with embassy support.
 
 === Setup project
-<setup-project>
+
 To start the project, use the `esp-generate` command. Run the following:
 
 ```sh
@@ -18,7 +18,7 @@ features" and then proceed to select Embassy support. Finally, we'll
 press 's' to save the generated project with Embassy support.
 
 == Key points
-<key-points>
+
 If you notice, the main function is now marked as async, along with a
 few other changes in the code. However, the core logic for blinking the
 LED remains the same.
@@ -36,7 +36,7 @@ one of its timers to esp\_rtos::start to let Embassy use it for
 time-based operations.
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -81,7 +81,7 @@ async fn main(_spawner: Spawner) -> ! {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `async-projects/blinky-embassy` folder.
 

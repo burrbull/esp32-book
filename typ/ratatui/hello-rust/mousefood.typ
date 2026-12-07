@@ -1,12 +1,12 @@
 
 
 = Hello, Rat
-<hello-rat>
+
 In this chapter, we'll write a simple program to get started with
 Ratatui. We will only show the basics here to see how it works.
 
 == Prerequisites
-<prerequisites>
+
 - You'll need a TFT Display for this chapter. If you haven't completed
   the #link("../../tft-display/index.md")[TFT Display chapter], I
   recommend finishing that first and then coming back here. Since the
@@ -21,7 +21,7 @@ Ratatui. We will only show the basics here to see how it works.
   and build better UIs.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -44,7 +44,7 @@ Optionally, you can enable the logging feature also
 Just save it by pressing "s" in the keyboard.
 
 == Dependencies
-<dependencies>
+
 First, let's update the Cargo.toml file with the dependencies we need to
 control the TFT display. We've already gone over these earlier in the
 TFT display section.
@@ -76,7 +76,7 @@ For no\_std support, you'll need the latest mousefood code from GitHub
 and a compatible ratatui alpha version for now.
 
 == Imports
-<imports>
+
 Let's bring in all the necessary crates and modules for setting up and
 controlling our TFT display. We'll import everything for graphics
 rendering with `embedded-graphics`, SPI communication through `esp-hal`,
@@ -109,7 +109,7 @@ use ratatui::{style::*, Frame, Terminal};
 ```
 
 == Initialize TFT Display Driver
-<initialize-tft-display-driver>
+
 Let's initialize the TFT display by first setting up the SPI interface,
 then creating and configuring the display instance.
 
@@ -145,7 +145,7 @@ then creating and configuring the display instance.
 ```
 
 == Backends in Ratatui
-<backends-in-ratatui>
+
 Ratatui doesn't directly communicate with your screen. Instead, it uses
 an intermediary called a "backend" to handle all the low-level terminal
 operations. Think of the backend as a translator between Ratatui's
@@ -180,7 +180,7 @@ let mut terminal = Terminal::new(backend).unwrap();
 ```
 
 == Draw Function
-<draw-function>
+
 We will define the draw function which sets up the layout and visual
 elements of our UI frame. We begin by creating an outer green-bordered
 block titled "ESP32 Dashboard" that surrounds the entire interface.
@@ -222,7 +222,7 @@ fn draw(frame: &mut Frame) {
 ```
 
 == Rendering
-<rendering>
+
 We finally call Ratatui's draw method, passing our draw function to
 render the UI to the display.
 
@@ -233,7 +233,7 @@ loop {
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -355,7 +355,7 @@ fn draw(frame: &mut Frame) {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `hello-rat` folder.
 
@@ -365,7 +365,7 @@ cd esp32-projects/hello-rat/
 ```
 
 == Flash the program
-<flash-the-program>
+
 Run the following command from your project folder to build and flash
 the program to your ESP32:
 

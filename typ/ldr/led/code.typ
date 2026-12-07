@@ -1,9 +1,9 @@
 
 
 = Turn on an LED in the Dark with a Photoresistor and ESP32 Using Rust
-<turn-on-an-led-in-the-dark-with-a-photoresistor-and-esp32-using-rust>
+
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -27,7 +27,7 @@ order to do that, we will enable the logging feature.
 Then save it by pressing "s" in the keyboard.
 
 == Update cargo.toml
-<update-cargo.toml>
+
 The nb crate simplifies non-blocking I/O (e.g., reading sensors, UART
 data) by returning nb::Result with a WouldBlock error when an operation
 isn't ready, allowing you to retry later without blocking.
@@ -42,7 +42,7 @@ nb = "1.1.0"
 ```
 
 === Setup the LED
-<setup-the-led>
+
 We have done this before; just set GPIO 33, which is connected to the
 LED, as an output pin and initialize it to a Low state.
 
@@ -51,7 +51,7 @@ let mut led = Output::new(peripherals.GPIO33, Level::Low, OutputConfig::default(
 ```
 
 === Configure ADC
-<configure-adc>
+
 We will configure GPIO 4 as an ADC input pin, which is one of the ADC2
 channels. We will apply an attenuation level of 11dB, allowing the ADC
 to measure input voltages ranging from 150 mV to \~2450 mV.
@@ -64,7 +64,7 @@ let mut adc2 = Adc::new(peripherals.ADC2, adc2_config);
 ```
 
 === Oneshot read
-<oneshot-read>
+
 The `read_oneshot` function starts a single ADC conversion on the
 specified pin. It is non-blocking and returns a 16-bit value wrapped in
 a Result. However, we will use `nb::block` to block until the conversion
@@ -75,7 +75,7 @@ let pin_value: u16 = nb::block!(adc2.read_oneshot(&mut pin)).unwrap();
 ```
 
 === Toggling LED
-<toggling-led>
+
 Once we get the digital value, turning the LED on or off is simple
 logic. We will turn on the LED by setting it to High if the pin value is
 greater than 3500 (you can adjust this threshold as needed). Otherwise,
@@ -97,7 +97,7 @@ voltage, I recommend re-reading the
 with the simulator.
 
 === Final code
-<final-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -156,7 +156,7 @@ fn main() -> ! {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `ldr-dracula` folder.
 

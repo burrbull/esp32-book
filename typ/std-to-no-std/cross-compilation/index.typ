@@ -1,7 +1,7 @@
 
 
 = Cross Compilation
-<cross-compilation>
+
 Rust allows you to build binaries for operating systems other than the
 one you are currently using. This means you can write your code on one
 operating system and build binaries for a completely different one. For
@@ -11,7 +11,7 @@ or STM32. In this section, we will explore how this works, and what it
 means to deal with things like target triples.
 
 #quote(block: true)[
-#strong[TL;DR]
+*TL;DR*
 
 We have to use "xtensa-esp32-none-elf" as the target when building our
 binary for the ESP32.
@@ -23,7 +23,7 @@ don't need to type it every time.
 ]
 
 == Building for Your Host System
-<building-for-your-host-system>
+
 Let's say we are on a Linux machine. When you run the usual build
 command, Rust compiles your code for your current host platform, which
 in this case is Linux:
@@ -47,7 +47,7 @@ This will give an output like the following. This tells you it is a
 ```
 
 == Cross compiling for Windows
-<cross-compiling-for-windows>
+
 Now let's say you want to build a binary for Windows without leaving
 your Linux machine. That's where cross-compilation comes into play.
 
@@ -85,7 +85,7 @@ target/x86_64-pc-windows-gnu/debug/std_to_no_std.exe: PE32+ executable (console)
 ```
 
 == What Is a Target Triple?
-<what-is-a-target-triple>
+
 So what's this `x86_64-pc-windows-gnu` string all about?
 
 That's what we call a target triple, and it tells the compiler exactly
@@ -104,21 +104,21 @@ in the references.
 
 Let's break down what this target triple actually means:
 
-- #strong[Architecture (x86\_64)]: This just means 64-bit x86, which is
+- *Architecture (x86\_64)*: This just means 64-bit x86, which is
   the type of CPU most modern PCs use. It's also called AMD64 or x64.
 
-- #strong[Vendor (pc)]: This is basically a placeholder. It's not very
+- *Vendor (pc)*: This is basically a placeholder. It's not very
   important in most cases. If it is for mac os, the vendor name will be
   "apple".
 
-- #strong[OS (windows)]: This tells Rust that we want to build something
+- *OS (windows)*: This tells Rust that we want to build something
   that runs on Windows.
 
-- #strong[ABI (gnu)]: This part tells Rust to use the GNU toolchain to
+- *ABI (gnu)*: This part tells Rust to use the GNU toolchain to
   build the binary.
 
 == Reference
-<reference>
+
 - #link("https://doc.rust-lang.org/beta/rustc/platform-support.html")[Platform Support]
 - #link("https://rust-lang.github.io/rustup/cross-compilation.html")[Cross-Compilation]
 - #link("https://mcyoung.xyz/2025/04/14/target-triples/")[What the Hell Is a Target Triple?]

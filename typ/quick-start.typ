@@ -1,12 +1,12 @@
 
 = Quick Start - Hello Embedded World !
-<quick-start---hello-embedded-world>
+
 Before diving into the theory and concepts of how everything works,
 let's jump straight into action. Use this simple code to turn on the
 onboard LED of the ESP32 DevKit.
 
 === Setup project
-<setup-project>
+
 To start the project, use the `esp-generate` command. Run the following:
 
 ```sh
@@ -29,7 +29,7 @@ cd esp32-quick
 ```
 
 == The full code
-<the-full-code>
+
 Open the `src/bin/main.rs` file. You will find a simple "Hello, World"
 program inside. We are going to replace it with a different kind of
 "Hello, World" for the embedded world by making an LED on the board
@@ -84,7 +84,7 @@ fn blocking_delay(duration: Duration) {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created, if you encounter any issue.
 
 ```sh
@@ -93,7 +93,7 @@ cd esp32-quick/
 ```
 
 == Flash - `Run Rust Run`
-<flash---run-rust-run>
+
 All that's left is to flash the code onto our device and watch it go!
 The onboard LED should start blinking.
 

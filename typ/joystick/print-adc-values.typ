@@ -1,7 +1,7 @@
 
 
 = Print Joystick Movement ADC Values
-<print-joystick-movement-adc-values>
+
 In this program, we'll observe how joystick movement affects ADC values
 in real time. We will connect the ESP32 with the joystick.
 
@@ -9,10 +9,10 @@ As you move the joystick, the corresponding ADC values will be printed
 in the system console. You can compare these values with the
 #link("./movement-and-12-bit-adc-value.md")[previous Movement and ADC Diagram]\;they
 should approximately match the values shown. Pressing the joystick knob
-will print #strong["Button Pressed"] along with the current coordinates.
+will print *"Button Pressed"* along with the current coordinates.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -28,7 +28,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update cargo.toml
-<update-cargo.toml>
+
 The nb crate simplifies non-blocking I/O (e.g., reading sensors, UART
 data) by returning nb::Result with a WouldBlock error when an operation
 isn't ready, allowing you to retry later without blocking.
@@ -43,7 +43,7 @@ nb = "1.1.0"
 ```
 
 === Configure ADC
-<configure-adc>
+
 Let's set up the ADC and configure GPIO 13 and GPIO 14, which are mapped
 to the VRX and VRY pins of the joystick:
 
@@ -65,7 +65,7 @@ let btn = Input::new(
 ```
 
 === Printing Co-ordinates
-<printing-co-ordinates>
+
 We want to print the coordinates only when the vrx or vry values change
 beyond a certain threshold. This avoids continuously printing
 unnecessary values.
@@ -80,7 +80,7 @@ let mut prev_btn_state = false;
 let mut print_vals = true;
 ```
 
-#strong[Reading ADC Values:]
+*Reading ADC Values*:
 
 First, read the ADC values for vrx and vry. If there's an error during
 the read operation, we ignore it and continue the loop:
@@ -94,7 +94,7 @@ let Ok(vrx): Result<u16, _> = nb::block!(adc2.read_oneshot(&mut vrx_pin)) else {
 };
 ```
 
-#strong[Checking for Threshold Changes:]
+*Checking for Threshold Changes*:
 
 Next, we check if the absolute difference between the current and
 previous values of vrx or vry exceeds a threshold (e.g., 100). If so, we
@@ -115,7 +115,7 @@ if vry.abs_diff(prev_vry) > 100 {
 Using a threshold filters out small ADC fluctuations, avoids unnecessary
 prints, and ensures updates only for significant changes.
 
-#strong[Printing the Coordinates]
+*Printing the Coordinates*
 
 If print\_vals is true, we reset it to false and print the X and Y
 coordinates via the USB serial:
@@ -128,7 +128,7 @@ if print_vals {
 ```
 
 === Button Press Detection with State Transition
-<button-press-detection-with-state-transition>
+
 The button is normally in a high state. When you press the knob button,
 it switches from high to low. However, since the program runs in a loop,
 simply checking if the button is low could lead to multiple detections
@@ -153,7 +153,7 @@ prev_btn_state = btn_state;
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `joystick-movement` folder.
 
@@ -163,7 +163,7 @@ cd esp32-projects/joystick-movement/
 ```
 
 === The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

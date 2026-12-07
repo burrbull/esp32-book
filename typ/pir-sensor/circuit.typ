@@ -1,7 +1,7 @@
 
 
 = HC-SR501 Pinout
-<hc-sr501-pinout>
+
 The output pin is easy to spot since it's right in the middle.
 
 If you're unsure which pin is Ground and which is VCC, you can remove
@@ -9,7 +9,7 @@ the white dome to check. You can also identify it by looking for the pin
 next to the protection diode-that's the VCC pin.
 
 == Connecting PIR Sensor with ESP32
-<connecting-pir-sensor-with-esp32>
+
 The sensor operates at 5V, but the ESP32 GPIO pins are 3.3V tolerant.
 The PIR sensor module outputs 3.3V when motion is detected, so it can be
 directly connected to the GPIO without any issues. Otherwise, you will

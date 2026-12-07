@@ -1,13 +1,13 @@
 
 
 = Web Module - Serve Webpage
-<web-module---serve-webpage>
+
 We have completed the boilerplate for the Wi-Fi connection. Next, we
 will use the picoserve crate to set up a route for the root URL ("/")
 that will serve our HTML page.
 
 == `impl_trait_in_assoc_type` feature
-<impl_trait_in_assoc_type-feature>
+
 The picoserve crate requires the use of the `impl_trait_in_assoc_type`
 feature, which is currently an unstable feature in Rust. To enable this
 feature, you need to add the following line to the top of your lib.rs
@@ -18,7 +18,7 @@ file(which we did already):
 ```
 
 == Application and Routing
-<application-and-routing>
+
 The picoserve crate provides various traits to configure routing and
 other features needed for a web application. The `AppBuilder` trait is
 used to create a static router without state, while the
@@ -54,7 +54,7 @@ at compile time using the include\_str!("index.html") macro. Place the
 "index.html" file in the "src/" folder.
 
 == Pool size
-<pool-size>
+
 We need to start multiple tasks to handle incoming requests. Soon, we'll
 create a web\_task function(an Embassy task) with a pool size set by a
 constant value we define now. Then, we'll launch tasks in a loop based
@@ -70,7 +70,7 @@ you'll also need to adjust resources like sockets and memory arena
 accordingly.
 
 == Web Application
-<web-application>
+
 We will define a WebApp struct that contains an instance of the
 picoserve router and the configuration.
 
@@ -109,7 +109,7 @@ impl Default for WebApp {
 ```
 
 == Web Task function
-<web-task-function>
+
 We have created an Embassy task and specified the pool size in the
 attribute. The web server will listen on port 80. For each task, we
 define the TCP read and write buffers, along with the HTTP buffer.
@@ -137,7 +137,7 @@ pub async fn web_task(
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `webserver-html` folder.
 
@@ -147,7 +147,7 @@ cd esp32-projects/webserver-html
 ```
 
 === How to run?
-<how-to-run>
+
 For this example also, we need to pass the environment variables for the
 Wi-Fi connection. You can either create a \.env file or pass them
 directly, as I am doing here.

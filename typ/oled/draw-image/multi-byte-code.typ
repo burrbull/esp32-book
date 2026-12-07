@@ -1,12 +1,12 @@
 
 
 = Code
-<code>
+
 The main changes in the code are the image data and width. This will
 display the resistor symbol in the IEC-60617 style.
 
 == Project base
-<project-base>
+
 We will copy the old-image project and work on top of that.
 
 ```sh
@@ -15,7 +15,7 @@ cp -r esp32-projects/old-image ~/YOUR_PROJECT_FOLDER/oled-rawimg
 ```
 
 == Image Data
-<image-data>
+
 This time, we will use this to draw the resistor symbol on the OLED.
 
 ```rust
@@ -52,7 +52,7 @@ let image = Image::new(&raw_image, Point::new(35, 35));
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `oled-rawimg` folder.
 
@@ -62,7 +62,7 @@ cd esp32-projects/oled-rawimg
 ```
 
 == The full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

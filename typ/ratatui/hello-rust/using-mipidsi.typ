@@ -1,7 +1,7 @@
 
 
 = Using `mipidsi` crate
-<using-mipidsi-crate>
+
 This tutorial shows how to use the newer `mipidsi` crate with the TFT
 and ESP32.
 
@@ -9,12 +9,12 @@ The `mipidsi` crate is a unified crate for multiple displays and also
 supports `ili9341`.
 
 == Setup
-<setup>
+
 The setup is same as the previous program except for a few changes to
 the `Cargo.toml`.
 
 === `Cargo.toml` dependencies
-<cargo.toml-dependencies>
+
 ```toml
 embedded-hal-bus = "0.3.0"
 embedded-graphics = "0.8.1"
@@ -30,7 +30,7 @@ program duration but cannot be initialized until runtime when the
 peripherals are set up.
 
 ==== `mousefood` and `ratatui`
-<mousefood-and-ratatui>
+
 Add the following `mousefood` and `ratatui` versions to `Cargo.toml`
 
 ```toml
@@ -41,7 +41,7 @@ ratatui = { version = "0.30.0-alpha.5", default-features = false }
 ```
 
 == Imports
-<imports>
+
 ```rust
 use static_cell::StaticCell;
 use embedded_hal_bus::spi::ExclusiveDevice;
@@ -87,7 +87,7 @@ static SPI_BUFFER: StaticCell<[u8; 512]> = StaticCell::new();
 ```
 
 == Initialize the TFT Display driver
-<initialize-the-tft-display-driver>
+
 ```rust
 let spi = Spi::new(
   peripherals.SPI2,
@@ -132,7 +132,7 @@ due to compatibility issues. In case of display issues you can switch
 ]
 
 == Creating the Backend
-<creating-the-backend>
+
 To create the backend you use the `mousefood` embedded backend
 
 ```rust
@@ -146,7 +146,7 @@ let mut terminal = Terminal::new(backend).unwrap();
 ```
 
 == Draw Function
-<draw-function>
+
 This function draws the visual elements of the TUI.
 
 ```rust
@@ -180,7 +180,7 @@ fn draw(frame: &mut Frame) {
 ```
 
 == Rendering
-<rendering>
+
 In the main function, after defining the `terminal`
 
 ```rust
@@ -190,7 +190,7 @@ loop {
 ```
 
 == The Full Code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -327,7 +327,7 @@ fn draw(frame: &mut Frame) {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `hello-rat-2` folder.
 
@@ -337,7 +337,7 @@ cd esp32-projects/hello-rat-2/
 ```
 
 == Flash the program
-<flash-the-program>
+
 Run the following command from your project folder (Containing the
 `Cargo.toml`) to flash the program to the ESP32
 

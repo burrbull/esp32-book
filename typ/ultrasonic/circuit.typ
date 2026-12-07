@@ -1,9 +1,9 @@
 
 
 = Connecting HC-SR04 ultrasonic sensor with ESP32
-<connecting-hc-sr04-ultrasonic-sensor-with-esp32>
+
 == Why We Need a Voltage Divider?
-<why-we-need-a-voltage-divider>
+
 You can skip this, if you have HC-SR04+ which accepts 3.3V power supply
 also.
 
@@ -29,7 +29,7 @@ combination will output. This way, you can create the voltage divider
 with the resistors you have on hand.
 
 == Circuit for HC-SR04
-<circuit-for-hc-sr04>
+
 ESP32 Pin
 Wire
 HC-SR04 Pin
@@ -74,19 +74,19 @@ Vin (5V)
 </tr>
 ```
 
-- #strong[VCC]: Connect the VCC pin on the HC-SR04 to the Vin pin on the
+- *VCC*: Connect the VCC pin on the HC-SR04 to the Vin pin on the
   ESP32. If you are using HC-SR04+, use 3.3V pin on the ESP32.
-- #strong[Trig]: Connect to GPIO 5 on the ESP32.
-- #strong[Echo]: Connect the Echo pin on the HC-SR04 to GPIO 18 through
+- *Trig*: Connect to GPIO 5 on the ESP32.
+- *Echo*: Connect the Echo pin on the HC-SR04 to GPIO 18 through
   a voltage divider (1kΩ resistor between Echo and GPIO 18, and 2kΩ
   resistor between GPIO 18 and GND; means the GPIO 18 basically goes in
   the middle). I believe this will be easier to understand with the
   circuit diagram.
-- #strong[GND]: Connect the GND pin on the HC-SR04 to the GND pin on the
+- *GND*: Connect the GND pin on the HC-SR04 to the GND pin on the
   ESP32.
 
 == Circuit for LED
-<circuit-for-led>
+
 You have to connect the anode (long leg) of the LED to GPIO 33, as in
 the #link("../led/external-led.md")[External LED setup]\; through the
 resistor (eg: 330 Ohm resistor) to avoid damaging the LED. And the
@@ -127,16 +127,16 @@ GPIO 33
 ```
 
 == Circuit Diagram
-<circuit-diagram>
+
 I have provided circuit diagrams both with and without a breadboard. To
 be honest, the breadboard version was a bit confusing when I drew it. If
 you still find it unclear, please create an issue in the GitHub
 repository and describe the confusing parts. I'll do my best to improve
 it.
 
-#strong[Diagram without breadboard]:
+*Diagram without breadboard*:
 
-#strong[Diagram with breadboard]:
+*Diagram with breadboard*:
 
 ]
 ]

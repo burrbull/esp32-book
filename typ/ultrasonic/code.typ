@@ -1,12 +1,12 @@
 
 
 = Writing Rust Code Use HC-SR04 Ultrasonic Sensor with ESP32
-<writing-rust-code-use-hc-sr04-ultrasonic-sensor-with-esp32>
+
 We'll start by generating the project using the template, then modify
 the code to fit the current project's requirements.
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 You have done this step already in the quick start section.
 
 To create the project, use the `esp-generate` command. Run the
@@ -24,7 +24,7 @@ esp-hal, ledc requires us to explicitly enable the unstable features.
 Then save it by pressing "s" in the keyboard.
 
 == Setup the LED Pin and configure PWM
-<setup-the-led-pin-and-configure-pwm>
+
 You should understand this code by now. If not, please complete the
 Fading #link("../led/index.md")[LED section] first.
 
@@ -59,7 +59,7 @@ channel0
 ```
 
 == Setup the Trigger Pin
-<setup-the-trigger-pin>
+
 We will configure GPIO 5 as an output pin with its initial state set to
 LOW. If you're wondering why it's an output, it's because we are sending
 a signal from the ESP32 to the ultrasonic module. This pin is connected
@@ -70,7 +70,7 @@ let mut trig = Output::new(peripherals.GPIO5, Level::Low, OutputConfig::default(
 ```
 
 == Setup the Echo Pin
-<setup-the-echo-pin>
+
 We will configure GPIO 18 as an input pin since the ultrasonic module
 sends the signal back to the ESP32. The initial state of this pin will
 be set to Pull Down to ensure it starts in the low state.
@@ -83,9 +83,9 @@ let echo = Input::new(
 ```
 
 == 🦇 Light it Up
-<light-it-up>
+
 === Step 1: Send the Trigger Pulse
-<step-1-send-the-trigger-pulse>
+
 We will set the trig pin to LOW so that we start fresh. We will set the
 trig pin to HIGH for 10 microseconds, then turn it back to LOW. This
 will trigger the module to send ultrasonic waves.
@@ -102,7 +102,7 @@ trig.set_low();
 ```
 
 === Step 2: Measure the pulse width
-<step-2-measure-the-pulse-width>
+
 Next, we will use two loops. The first loop will run as long as the echo
 pin state is LOW. Once it goes HIGH, we will record the current time in
 a variable. Then, we start the second loop, which will continue as long
@@ -120,7 +120,7 @@ let pulse_width = time2 - time1;
 ```
 
 === Step 3: Calculate the Distance
-<step-3-calculate-the-distance>
+
 To calculate the distance, we need to use the pulse width. The pulse
 width tells us how long it took for the ultrasonic waves to travel to an
 obstacle and return. Since the pulse represents the round-trip time, we
@@ -135,7 +135,7 @@ let distance = (pulse_width * 0.0343) / 2.0;
 ```
 
 === Step 4: PWM Duty cycle for LED
-<step-4-pwm-duty-cycle-for-led>
+
 Finally, we adjust the LED brightness based on the measured distance.
 
 The duty cycle percentage is calculated using our own logic, you can
@@ -160,7 +160,7 @@ if let Err(e) = channel0.set_duty(duty_pct) {
 ```
 
 === Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -284,7 +284,7 @@ fn main() -> ! {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `ultrasonic` folder.
 

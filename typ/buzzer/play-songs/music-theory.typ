@@ -1,12 +1,12 @@
 
 
 = Introduction to Music Notes and Sheet Music
-<introduction-to-music-notes-and-sheet-music>
+
 This is a brief guide to music notes and sheet music. While it may not
 cover everything, it provides a quick reference for key concepts.
 
 === Music Sheet
-<music-sheet>
+
 The notes for the music are based on the following sheet. You can refer
 to this
 #link("https://musescore.com/benedictsong/the-pink-panther")[Musescore]
@@ -23,7 +23,7 @@ define how long each note is played:
   1/16th of the duration of a whole note.
 
 === Dotted Notes
-<dotted-notes>
+
 A dotted note is a note that has a dot next to it. The dot increases the
 note's duration by half of its original value. For example:
 - *Dotted half note*: A half note with a dot lasts for 3 beats (2 + 1).
@@ -31,7 +31,7 @@ note's duration by half of its original value. For example:
   beats (1 + 0.5).
 
 === Tempo and BPM (Beats Per Minute)
-<tempo-and-bpm-beats-per-minute>
+
 Tempo refers to the speed at which a piece of music is played. It is
 usually measured in *beats per minute* (BPM), indicating how many
 beats occur in one minute.

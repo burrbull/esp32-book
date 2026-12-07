@@ -1,7 +1,7 @@
 
 
 = LCD Custom Character Generator (5x8 Grid)
-<lcd-custom-character-generator-5x8-grid>
+
 Select the grids to create a symbol or character. As you select the
 grid, the corresponding bits in the byte array will be updated.
 

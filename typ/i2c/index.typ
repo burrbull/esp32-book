@@ -1,12 +1,12 @@
 
 
 = Inter-Integrated Circuit (I2C)
-<inter-integrated-circuit-i2c>
+
 In this section, we will learn what I2C is and how to use the I2C
 communication buses of the ESP32.
 
 == What Is I2C?
-<what-is-i2c>
+
 I2C stands for Inter-Integrated Circuit, also written as I²C. It is one
 of the popular communication method used by microcontrollers to talk to
 sensors, displays(e.g: OLED), and other chips. It is a serial,
@@ -27,7 +27,7 @@ means.
   a clock signal, ensuring timing stays in sync.
 
 == Controller and Target
-<controller-and-target>
+
 I2C uses a controller-target model. The controller (formerly known as
 master) is the device that initiates communication and provides the
 clock signal. The target (formerly known as slave) responds to the
@@ -44,7 +44,7 @@ common setup. I2C also supports multiple controllers on the same bus, so
 more than one controller can talk to one or more targets.
 
 == I2C Bus
-<i2c-bus>
+
 The I2C bus uses just two lines, which are shared by all connected
 devices:
 
@@ -60,7 +60,7 @@ which target to communicate with by sending that device's unique
 address.
 
 == I2C Addresses
-<i2c-addresses>
+
 Each I2C target device has a 7-bit or 10-bit address. The most common is
 7-bit, which allows for up to 128 possible addresses.
 
@@ -76,7 +76,7 @@ The matching device responds with an ACK (acknowledge) signal, and
 communication continues.
 
 == Speed Modes
-<speed-modes>
+
 I2C supports different speed modes depending on how fast data needs to
 be transferred. Standard mode goes up to 100 kbps, fast mode reaches 400
 kbps, and Fast Mode Plus allows up to 1 Mbps. For even faster
@@ -86,7 +86,7 @@ modes are supported by both the microcontroller's I2C interface and the
 connected target devices.
 
 == Why I2C?
-<why-i2c>
+
 I2C is ideal when you want to connect several devices using just two
 wires. It is well-suited for applications where speed is not critical
 but wiring simplicity is important.
@@ -97,7 +97,7 @@ and the HAL for your chip takes care of the low-level details. In the
 next section, we will see more on it.
 
 == Resources
-<resources>
+
 - #link("https://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/")[Basics of the I2C Communication Protocol]:
   Refer this if you want in-depth understanding how the controller
   communincates with target.

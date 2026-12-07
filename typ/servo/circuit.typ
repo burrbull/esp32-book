@@ -1,15 +1,15 @@
 
 
 = Connection Overview
-<connection-overview>
-+ #strong[Ground (GND)]: Connect the servo's GND pin (typically the
-  #strong[brown] wire, though it may vary) to any ground pin on the
+
++ *Ground (GND)*: Connect the servo's GND pin (typically the
+  *brown* wire, though it may vary) to any ground pin on the
   ESP32.
-+ #strong[Power (VCC)]: Connect the servo's VCC pin (usually the
-  #strong[red] wire) to the ESP32's 5V (Vin) power pin.
-+ #strong[Signal (PWM)]: Connect the servo's control (signal) pin to
-  #strong[GPIO 33] on the ESP32, configured for PWM. This is commonly
-  the #strong[orange] wire (may vary).
++ *Power (VCC)*: Connect the servo's VCC pin (usually the
+  *red* wire) to the ESP32's 5V (Vin) power pin.
++ *Signal (PWM)*: Connect the servo's control (signal) pin to
+  *GPIO 33* on the ESP32, configured for PWM. This is commonly
+  the *orange* wire (may vary).
 
 ESP32 Pin
 Wire

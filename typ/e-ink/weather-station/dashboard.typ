@@ -1,7 +1,7 @@
 
 
 = Dashboard
-<dashboard>
+
 In this chapter, we'll build the main logic. The idea is to update the
 dashboard every so often;say, every 10 minutes. To do that, we'll fetch
 the latest weather data by calling the access\_website function from the
@@ -9,7 +9,7 @@ weather module, and then update each part of the dashboard with the new
 info.
 
 == Type aliases
-<type-aliases>
+
 We'll create type aliases for the SPI device and the e-paper display to
 make the code easier to read and work with.
 
@@ -19,7 +19,7 @@ type EPD = Epd1in54<SpiDevice, Input<'static>, Output<'static>, Output<'static>,
 ```
 
 == Dashboard struct
-<dashboard-struct>
+
 We'll define a Dashboard struct that takes the Wi-Fi stack, e-paper
 driver, and SPI device as inputs. The new function will initialize the
 struct and set up a default e-paper display.
@@ -48,7 +48,7 @@ Note: The following functions which take self as the first parameter
 should also be included inside the impl block.
 
 == Dashboard Startup
-<dashboard-startup>
+
 This will be the starting function, which we'll call next in the main.rs
 file. We will also instantiate the WeatherApi.
 
@@ -73,7 +73,7 @@ pub async fn start(&mut self, tls_seed: u64) {
 ```
 
 == Refreshing the Display with Latest Weather Data
-<refreshing-the-display-with-latest-weather-data>
+
 First, we get the latest weather data by calling the `access_website`
 function from `WeatherApi`. Then, we wake up the e-paper display, since
 we will be putting it to sleep at the end. After that, we clear the
@@ -122,7 +122,7 @@ pub async fn refresh(&mut self, api: &WeatherApi) {
 ```
 
 == Get Icon helper function
-<get-icon-helper-function>
+
 This simple helper function takes the icon's name and the position where
 it should be drawn. It maps the icon name to the corresponding image
 bytes, then uses tinybmp and embedded\_graphics to convert the bytes
@@ -146,7 +146,7 @@ pub fn get_icon(&self, icon_name: &'static str) -> Option<&'static [u8]> {
 ```
 
 == Display Temperature
-<display-temperature>
+
 We will display the temperature on the screen, format it with a "°C"
 suffix, and draw a horizontal line below it.
 
@@ -170,7 +170,7 @@ fn draw_temperature(&mut self, temperature: f64, pos: Point) {
 ```
 
 == Display Humidity
-<display-humidity>
+
 We will show the humidity icon on the screen, then display the humidity
 value next to it, followed by a vertical line for separation.
 
@@ -195,7 +195,7 @@ fn draw_humidity(&mut self, humidity: i32) {
 ```
 
 == Draw Wind
-<draw-wind>
+
 We will display the wind speed on the screen by first drawing the wind
 icon. Then, we will show the wind speed value followed by the unit "m/s"
 on the display.
@@ -225,7 +225,7 @@ fn draw_wind(&mut self, wind_speed: f64) {
 ```
 
 == Display Date
-<display-date>
+
 We will display the current date on the screen by formatting it with the
 day, month, and year. Then, we will render the text at the specified
 position and draw a horizontal line below it for separation.
@@ -256,7 +256,7 @@ fn draw_date(&mut self, dt: DateTime<Utc>) {
 ```
 
 == Display Signature
-<display-signature>
+
 This isn't related to the weather; we're just displaying "implRust" for
 fun. We calculate the center position, draw a black rectangle in the
 center, and place the text right in the middle.
@@ -304,7 +304,7 @@ fn draw_signature(&mut self) {
 ```
 
 == Month Name Helper Function
-<month-name-helper-function>
+
 We have created a helper function that returns the abbreviated month
 name based on the month number.
 

@@ -1,7 +1,7 @@
 
 
 = Motor Control Pulse Width Modulator (MCPWM)
-<motor-control-pulse-width-modulator-mcpwm>
+
 The ESP32 has two PWM peripherals:
 #link("./led-pwm-controller.md")[LED Controller] and MCPWM. In this
 chapter, we will introduce the MCPWM.
@@ -14,7 +14,7 @@ Each MCPWM has prescaler(clock divider), three timers, three operators,
 fault handler and a capture module.
 
 == Prescaler
-<prescaler>
+
 The prescaler is used to reduce the base clock frequency before it's
 applied to the PWM signal. The MCPWM is driven by a clock with a
 frequency of 160 MHz, meaning it ticks 160 million times per second.
@@ -36,7 +36,7 @@ resulting PWM period is calculated using the following formula:
 
 \\\[ = 6.25 \( + 1) \\\]
 
-#strong[Example:]
+*Example*:
 
 Let's say you set the prescaler value to 159.
 
@@ -55,7 +55,7 @@ can achieve the PWM frequency of:
 \\\[ = = = 625 \\\]
 
 === In esp-hal
-<in-esp-hal>
+
 The `PeripheralClockConfig` struct in esp-hal is responsible for the
 clock configuration of the MCPWM. It offers two functions to initialize
 with a prescaler or a frequency.
@@ -66,7 +66,7 @@ let clock_cfg = PeripheralClockConfig::with_frequency(1.MHz()).unwrap();
 ```
 
 == Timer
-<timer>
+
 The timer is responsible for counting up to a specified value (referred
 to as the "period"), at which point it resets and starts counting again.
 This helps control the timing or frequency of the output signal. Each
@@ -74,23 +74,23 @@ timer has an 8-bit clock prescaler.
 
 It has 16-bit counter that can operate in three modes: In esp-hal, this
 is represented as enum PwmWorkingMode. -
-#strong[PwmWorkingMode::Increase] : couting up, where the timer starts
+*PwmWorkingMode::Increase* : couting up, where the timer starts
 at zero and counts upwards to the period value before resetting. -
-#strong[PwmWorkingMode::Decrease] : counting down, where the timer
+*PwmWorkingMode::Decrease* : counting down, where the timer
 starts at the period value and counts down to zero before resetting -
-#strong[PwmWorkingMode::UpDown] : counting up-down, where the timer
+*PwmWorkingMode::UpDown* : counting up-down, where the timer
 alternates between counting up and counting down, creating a symmetrical
 cycle.
 
 === In esp-hal
-<in-esp-hal-1>
+
 The esp-hal has a `TimerClockConfig` struct which you can initialize via
 the clock config instance. You need to call the
 `timer_clock_with_frequency` function (or the
 timer\_clock\_with\_prescaler) with arguments: 1. The number of ticks in
 the period 2. The pwm working mode 3. The target frequency
 
-#strong[Example:]
+*Example*:
 
 To achieve a 50 Hz frequency (20 ms or 0.02 s) with a base clock
 frequency of 1 MHz (assuming we initialized clock\_cfg with 1 MHz), we
@@ -111,7 +111,7 @@ We are passing 19,999 instead of 20,000 because the function internally
 increments it by 1, resulting in 20,000.
 
 == Operator
-<operator>
+
 The PWM operator generates the desired output waveform using the timing
 references from the PWM timer. Each PWM operator features two outputs:
 PWMxA and PWMxB, with configurable dead-time for both rising and falling
@@ -134,7 +134,7 @@ timestamp value. Then, the new timestamp will be applied when the timer
 reaches zero.
 
 === set\_timestamp function in esp-hal
-<set_timestamp-function-in-esp-hal>
+
 The set\_timestamp function sets the time at which the PWM signal should
 change. When the timer reaches the value passed to this function, it
 updates the PWM signal according to the configured PwmUpdateMethod. In
@@ -152,7 +152,7 @@ pwm_pin.set_timestamp(500);
 ```
 
 == LEDC vs MCPWM
-<ledc-vs-mcpwm>
+
 LEDC (LED Controller) is designed for controlling LEDs but can also be
 used for doing general PWM tasks, making it ideal for basic applications
 like LED dimming or simple motor control.
@@ -173,7 +173,7 @@ For controlling a hobby servo motor like the SG90, LEDC is simple and
 sufficient, but MCPWM can also be used.
 
 == Reference
-<reference>
+
 - #link("https://docs.espressif.com/projects/esp-idf/en/v4.4/esp32/api-reference/peripherals/mcpwm.html")[MCPWM API Reference],
   latest
   #link("https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/mcpwm.html")[API Reference]

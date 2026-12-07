@@ -1,25 +1,25 @@
 
 
 = Building a Simple Burglar Alarm with ESP32, PIR Sensor, and Rust
-<building-a-simple-burglar-alarm-with-esp32-pir-sensor-and-rust>
+
 Let's make a simple burglar alarm that activates the buzzer for a short
 time before turning it off. We also turn on the on-board LED, which is
 connected to GPIO2. Feel free to adjust it to suit your needs!
 
 == Hardware requirements
-<hardware-requirements>
+
 - Active Buzzer
 - PIR Sensor
 - Jumper wires
 
 == Circuit
-<circuit>
+
 The PIR sensor connection is the same as before (see
 #link("./circuit.md")[circuit]). We connect the middle output pin of the
 sensor to GPIO 33.
 
 === Buzzer Pin Connection:
-<buzzer-pin-connection>
+
 ESP32 Pin
 Wire
 Buzzer Pin
@@ -45,7 +45,7 @@ GPIO 18
 ```
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -54,7 +54,7 @@ esp-generate --chip esp32 burglar-alarm
 ```
 
 == Buzzer and LED Pins
-<buzzer-and-led-pins>
+
 We'll set up GPIO 18 as an Output pin with an initial Low state for the
 active buzzer. The onboard LED, connected to GPIO 2, will also be
 configured as an Output pin with an initial Low state.
@@ -65,7 +65,7 @@ let mut led = Output::new(peripherals.GPIO2, Level::Low, OutputConfig::default()
 ```
 
 == The Logic
-<the-logic>
+
 The logic is similar to the previous code. However, this time, instead
 of just printing a message when motion is detected (i.e., when the
 sensor pin is High), we'll turn the buzzer and LED on for a brief moment
@@ -85,7 +85,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `burglar-alarm` folder.
 
@@ -95,7 +95,7 @@ cd esp32-projects/burglar-alarm
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

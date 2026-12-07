@@ -1,7 +1,7 @@
 
 
 = How OLED module works?
-<how-oled-module-works>
+
 We won't dive into the details of how OLED technology works; instead,
 we'll focus on what's relevant for our exercises. The module has a
 resolution of 128x64, giving it a total of 128 × 64 = 8192 pixels. Each
@@ -12,7 +12,7 @@ In the datasheet, the 128 columns are referred to as segments, while the
 "columns" due to their similar spelling).
 
 == Memory
-<memory>
+
 The OLED display's pixels are arranged in a page structure within GDDRAM
 (Graphics Display DRAM). GDDRAM is divided into 8 pages (From Page 0 to
 Page 7), each consisting of 128 columns (segments) and 8 rows(commons).
@@ -30,7 +30,7 @@ flexibility. You can find more details on page 25 of the ssd1306
 datasheet.
 
 == Pages and Segments
-<pages-and-segments>
+
 I created an image to show how 128x64 pixels are divided into 8 pages. I
 then focused on a single page, which contains 128 segments (columns) and
 8 rows. Finally, I zoomed in on a single segment to demonstrate how it
@@ -38,7 +38,7 @@ represents 8 vertically stacked pixels, with each pixel corresponding to
 one bit.
 
 == Library
-<library>
+
 Don't worry if these concepts are unclear for now - you can always
 research them later. These details are more relevant if you plan to
 write your own driver for the SSD1306 or work on more advanced tasks.

@@ -1,14 +1,14 @@
 
 
 = How to Connect ESP32 to Wi-Fi and Access Websites
-<how-to-connect-esp32-to-wi-fi-and-access-websites>
+
 In this exercise, we will configure the ESP32 in STA mode to connect to
 your Wi-Fi. Then, we will make a request to a web server from the ESP32
 and print the response in the system console. This code is based on the
 esp-hal examples.
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -34,7 +34,7 @@ Enable the logging feature also
 Just save it by pressing "s" in the keyboard.
 
 === Update dependencies
-<update-dependencies>
+
 Add the following crate to the Cargo.toml file
 
 ```toml
@@ -57,13 +57,13 @@ embedded-io = { version = "0.6.1" }
 ```
 
 === esp-alloc crate
-<esp-alloc-crate>
+
 "A simple no\_std heap allocator for RISC-V and Xtensa processors from
 Espressif. Supports all currently available ESP32 devices." The
 esp-alloc crate provides the global allocator for ESP SoCs.
 
 == Initialize Peripherals
-<initialize-peripherals>
+
 We will create a helper function that initializes the ESP HAL and
 returns the peripherals instance. We will also set up a 72 KiB heap
 using the esp\_alloc::heap\_allocator! macro.
@@ -78,7 +78,7 @@ fn init_hardware() -> Peripherals {
 ```
 
 == Initializing the Wi-Fi Controller
-<initializing-the-wi-fi-controller>
+
 We need to provide the Wi-Fi name and password to our program. Instead
 of hardcoding these credentials in the code, we'll load them from
 environment variables. When running the program, we will pass the
@@ -117,7 +117,7 @@ let mut device = interfaces.sta;
 ```
 
 === SocketSet Initialization
-<socketset-initialization>
+
 We will create a SocketSet with storage for up to 3 sockets to manage
 multiple sockets, such as DHCP and TCP, within the stack.
 
@@ -127,7 +127,7 @@ let mut socket_set = SocketSet::new(&mut socket_set_entries[..]);
 ```
 
 === DHCP Socket
-<dhcp-socket>
+
 We will create a DHCP socket to request an IP address from a DHCP
 server. We can set the outgoing options, including the hostname using
 DHCP Client Option 12 (you can read more about DHCP options
@@ -146,7 +146,7 @@ socket_set.add(dhcp_socket);
 ```
 
 === Initializing the Network Stack
-<initializing-the-network-stack>
+
 Let's initialize the Stack from the smoltcp crate using the network
 interface and device (which we obtained from the Wi-Fi network interface
 we created earlier), the sockets, a closure to get time, and a random
@@ -190,7 +190,7 @@ fn timestamp() -> smoltcp::time::Instant {
 }
 ```
 
-#strong[Wi-Fi Operation Mode]:
+*Wi-Fi Operation Mode*:
 
 Next, we configure the Wi-Fi operation mode using the ModeConfig enum.
 Since we want the ESP32 to act as a Wi-Fi client, we use the Client
@@ -217,7 +217,7 @@ fn configure_wifi(controller: &mut WifiController<'_>) {
 ```
 
 == Wi-Fi Scanning and Connecting to the Access Point
-<wi-fi-scanning-and-connecting-to-the-access-point>
+
 Next, we perform a blocking Wi-Fi network scan with the default options.
 This means the program will pause and wait until the scan is complete.
 Once the scan is finished, it will return a list of available Wi-Fi
@@ -236,7 +236,7 @@ fn scan_wifi(controller: &mut WifiController<'_>) {
 ```
 
 == Connect Wi-Fi
-<connect-wi-fi>
+
 Then, we print the supported capabilities of the controller, which will
 show only "Client" since that's what we configured.
 
@@ -264,7 +264,7 @@ fn connect_wifi(controller: &mut WifiController<'_>) {
 ```
 
 === Obtain IP address
-<obtain-ip-address>
+
 We need to obtain an IP address, so we first wait for the DHCP process
 to complete. We will continuously loop until the interface is up and we
 have successfully obtained an IP address.
@@ -289,7 +289,7 @@ response from the website, and we will print the HTML content to the
 console.
 
 == HTTP Client
-<http-client>
+
 To send a web request to a website, we need an HTTP client. For this, we
 will use the #link("https://crates.io/crates/smoltcp")[smoltcp crate],
 to send a raw HTTP request over a TCP socket.
@@ -300,7 +300,7 @@ all, is extensively documented, and compiles on stable Rust 1.80 and
 later."
 
 === TCP Socket
-<tcp-socket>
+
 We will initialize the TCP socket with read and write buffers to handle
 incoming and outgoing data for the socket.
 
@@ -313,7 +313,7 @@ http_loop(socket)
 ```
 
 == HTTP Loop - Send Get Request
-<http-loop---send-get-request>
+
 Let's send an HTTP request with GET method to the website
 "www.mobile-j.de". This website is used in the esp-hal examples, which
 returns "Hello fellow Rustaceans!" with ferris ascii art. We'll use the
@@ -333,7 +333,7 @@ socket.flush().unwrap();
 ```
 
 === Read the response
-<read-the-response>
+
 Next, we read the response from the server with a 20-second timeout.
 
 ```rust
@@ -355,7 +355,7 @@ while let Ok(len) = socket.read(&mut buffer) {
 ```
 
 === Close the socket
-<close-the-socket>
+
 After the HTTP request is complete, we close the socket and wait for 5
 seconds.
 
@@ -368,7 +368,7 @@ while Instant::now() < deadline {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `wifi-webfetch` folder.
 
@@ -378,7 +378,7 @@ cd esp32-projects/wifi-webfetch
 ```
 
 === How to run?
-<how-to-run>
+
 Normally, we would simply run `cargo run --release`, but this time we
 also need to pass the environment variables for the Wi-Fi connection.
 
@@ -387,7 +387,7 @@ SSID=YOUR_WIFI_NAME PASSWORD=YOUR_WIFI_PASSWORD  cargo run --release
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

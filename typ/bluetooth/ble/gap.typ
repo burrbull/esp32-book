@@ -1,13 +1,13 @@
 
 
 = Generic Access Profile (GAP)
-<generic-access-profile-gap>
+
 GAP (Generic Access Profile) is a set of rules that control how
 Bluetooth Low Energy (BLE) devices discover, connect, and communicate
 with each other.
 
 == BLE Communication Types
-<ble-communication-types>
+
 BLE supports two main ways to communicate: *connected
 communication* and *broadcast communication*.
 
@@ -22,7 +22,7 @@ beacon in a store broadcasts promotional messages to all phones in
 range.
 
 == Device Roles
-<device-roles>
+
 Imagine these roles like in real-world human communication. Just as
 people interact in different ways depending on their roles in a
 conversation, Bluetooth Low Energy (BLE) devices have specific roles.
@@ -52,13 +52,13 @@ example, a fitness tracker advertises itself so a smartphone can find
 and connect to it for syncing health data.
 
 == BLE Peripheral Discovery Modes & Advertisement Flags
-<ble-peripheral-discovery-modes-advertisement-flags>
+
 A BLE peripheral can be in different discovery modes, affecting how it
 is detected by central devices. These modes are set using advertisement
 flags in the advertising packet.
 
 === Discovery Modes
-<discovery-modes>
+
 + *Non-Discoverable*
   - Default mode when no advertising is active or when a connection is
     established. \
@@ -70,7 +70,7 @@ flags in the advertising packet.
   - Advertises *indefinitely* until a connection is established.
 
 === Advertisement Flags
-<advertisement-flags>
+
 These flags indicate the discovery mode and BLE support level. They are
 combined using bitwise OR (`|`):
 

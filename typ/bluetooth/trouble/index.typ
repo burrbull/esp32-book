@@ -1,7 +1,7 @@
 
 
 = How to Write Rust Code for Using Bluetooth Low Energy (BLE) on ESP32
-<how-to-write-rust-code-for-using-bluetooth-low-energy-ble-on-esp32>
+
 Let's create a simple program to demonstrate Bluetooth Low Energy (BLE).
 In this exercise, we will be using the `Trouble` crate with Embassy.
 We'll define a GATT service with two characteristics:
@@ -18,7 +18,7 @@ Refer to the Trouble repository for more examples:
 ]
 
 == Connecting to ESP32 Bluetooth
-<connecting-to-esp32-bluetooth>
+
 To interact with the ESP32's Bluetooth, we'll use the nRF Connect for
 Mobile app:
 
@@ -28,7 +28,7 @@ Mobile app:
 This app lets us read and write data provided by the ESP32.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -47,7 +47,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update the Dependency
-<update-the-dependency>
+
 ```toml
 embassy-futures = "0.1.1"
 
@@ -56,7 +56,7 @@ embassy-sync = { version = "0.7" }
 ```
 
 == Initialize Wi-Fi controller
-<initialize-wi-fi-controller>
+
 The ESP32 shares a single radio for both Wi-Fi and Bluetooth. In order
 to initialize Bluetooth, We will use the same Wi-Fi controller that we
 used for Wi-Fi.
@@ -89,7 +89,7 @@ loop {
 ```
 
 == Full Code of main.rs
-<full-code-of-main.rs>
+
 This is the complete code for the `main.rs` file. Next, we will create a
 module called `ble` a , where we will implement the run function along
 with helper functions for advertising and handling events.

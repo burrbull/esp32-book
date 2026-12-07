@@ -1,7 +1,7 @@
 
 
 = Connecting LCD Display (LCD1602) to the ESP32
-<connecting-lcd-display-lcd1602-to-the-esp32>
+
 We are going to connect an LCD1602 character display fitted with an I2C
 adapter to the ESP32. From a wiring point of view, the setup looks
 simple because only four connections are required: power, ground, SDA,
@@ -10,7 +10,7 @@ important voltage detail that we must handle correctly before making any
 connections.
 
 == Voltage compatibility problem
-<voltage-compatibility-problem>
+
 The voltage tolerance of ESP32 GPIO pins is 3.6 V. If the voltage on a
 GPIO pin exceeds 3.6 V, it is outside the safe operating range and may
 cause damage to the chip.
@@ -24,7 +24,7 @@ the ESP32 GPIO pins will be exposed to 5 V. This is the core problem we
 must address.
 
 == A commonly suggested shortcut you will see online
-<a-commonly-suggested-shortcut-you-will-see-online>
+
 Many online tutorials suggest powering the LCD1602 and its I2C backpack
 from 5 V and connecting SDA and SCL directly to the ESP32. I have tested
 this setup myself, and it does work. However, it is electrically unsafe,
@@ -43,7 +43,7 @@ designs. One of the related discussions can be found here:
 ]
 
 == The lazy but reasonably safe approach: power everything at 3.3 V
-<the-lazy-but-reasonably-safe-approach-power-everything-at-3.3-v>
+
 For demos, experiments, and learning projects, the simplest and safest
 approach is to power the LCD1602 I2C module from the ESP32 3.3 V supply
 instead of 5 V.
@@ -111,7 +111,7 @@ GND
 ```
 
 == Best approach: Using a level shifter
-<best-approach-using-a-level-shifter>
+
 If you need full backlight brightness, or if your LCD module does not
 work reliably at 3.3 V, then you must power it at 5 V. But this means
 you need to protect the ESP32 from the 5 V signals.
@@ -282,7 +282,7 @@ GPIO 23 (SDA)
 ```
 
 === How it works
-<how-it-works>
+
 In simple terms, when the ESP32 communicates over an I2C line, the LVx
 side operates at 3.3 V, and the level shifter presents a 5 V signal on
 the matching HVx side for the LCD. When the LCD communicates at 5 V, the

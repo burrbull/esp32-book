@@ -1,7 +1,7 @@
 
 
 = Weather API
-<weather-api>
+
 In this chapter, we'll learn how to send a request to the API and
 deserialize the JSON response into a struct.
 
@@ -13,7 +13,7 @@ const API_KEY: &str = env!("API_KEY");
 ```
 
 == JSON to Struct
-<json-to-struct>
+
 I want you to go through the API documentation at
 "https:/\/openweathermap.org/current" and familiarize yourself with the
 JSON response structure. At the top level, I defined a WeatherData
@@ -37,7 +37,7 @@ Here, I'm only deserializing the fields we need and ignoring the rest of
 the JSON data.
 
 == Weather API
-<weather-api-1>
+
 Let's create a wrapper struct to handle API requests. While a simple
 function could work, it would require passing the URL and Wi-Fi stack
 every time. By using a struct, we can instantiate it once and call the
@@ -75,7 +75,7 @@ pub fn new(wifi: Stack<'static>, tls_seed: u64) -> Self {
 ```
 
 == Sending API Request
-<sending-api-request>
+
 Next, we'll instantiate the DNS socket and TCP client. With the basic
 setup in place, we'll pass the TCP client, DNS socket, and TLS
 configuration to the HttpClient, and use it to send a request to the API
@@ -115,7 +115,7 @@ pub async fn access_website(&self) -> WeatherData {
 ```
 
 == The rest of the struct
-<the-rest-of-the-struct>
+
 One thing to note here: the API gives the weather condition as a number
 (it also provides it as a string, but the number is easier to work
 with). We'll map those numbers to our ConditionCode enum. We've also

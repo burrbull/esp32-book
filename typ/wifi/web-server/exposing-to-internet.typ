@@ -1,7 +1,7 @@
 
 
 = Exposing the ESP32 web server to internet
-<exposing-the-esp32-web-server-to-internet>
+
 It is generally not recommended to access IoT web servers, like those
 hosted on ESP32, from the internet without proper security measures.
 These devices can be vulnerable to attacks such as unauthorized access,
@@ -13,7 +13,7 @@ it can be a great learning experience if you want to try it out or
 showcase it to your friends.
 
 == Portforwarding in Router
-<portforwarding-in-router>
+
 One option is to set up port forwarding on your router, mapping an
 external IP and port (e.g., public IP 202.xx.xx.10) to the ESP32's
 private IP and port (e.g., 192.168.56.101). However, most home networks
@@ -32,7 +32,7 @@ mind that this approach might not work with some ISPs that block open
 ports on dynamic IP addresses.
 
 == Tunneling
-<tunneling>
+
 In the Tunneling option, you don't need a static IP address, but you
 will need to use an external service that provides tunneling. To make
 this work, you must install a client on your PC or Raspberry Pi (not the
@@ -47,7 +47,7 @@ Cloudflare Tunnel, the official guide is available
 #link("https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/")[here].
 
 === ngrok example
-<ngrok-example>
+
 For example, when using ngrok, I first signed up on their portal and
 obtained an authentication token. After that, I ran the client on my
 computer and added the token using the command

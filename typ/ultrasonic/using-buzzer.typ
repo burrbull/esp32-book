@@ -1,7 +1,7 @@
 
 
 = Buzzer Alert for Object Detection with ESP32 and Ultrasonic Sensor
-<buzzer-alert-for-object-detection-with-esp32-and-ultrasonic-sensor>
+
 In our previous exercise, we used an LED that got brighter as the object
 got closer to the ultrasonic sensor module. Now, instead of the LED,
 we'll use an active buzzer. The buzzer will make a sound as the object
@@ -10,7 +10,7 @@ tones, we'll keep things simple for this project. As the object gets
 closer to the sensor, the buzzer will produce a beep sound.
 
 == Circuit
-<circuit>
+
 The circuit is almost the same as before. The only difference is that
 you need to remove the LED and its associated resistor. Instead, connect
 the buzzer to GPIO 33. We will connect the positive pin(usually marked
@@ -18,7 +18,7 @@ with plus sign) of the Buzzer to the GPIO 33 and other pin to the
 ground.
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 You have done this step already in the quick start section.
 
 To create the project, use the `esp-generate` command. Run the
@@ -33,7 +33,7 @@ unstable or any other features. So just save it by pressing "s" in the
 keyboard.
 
 == Code
-<code>
+
 We will set GPIO 33 as our output pin with an initial Low state. This is
 the same as the LED code; the only change is the variable name.
 
@@ -54,7 +54,7 @@ if distance < 30.0 {
 ```
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -132,7 +132,7 @@ fn blocking_delay(duration: Duration) {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `ultrasonic-alert` folder.
 

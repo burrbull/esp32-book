@@ -1,14 +1,14 @@
 
 
 = Access Point - Create Wi-Fi network on ESP32
-<access-point---create-wi-fi-network-on-esp32>
+
 So far, we have been using an existing Wi-Fi network. However, you can
 create your own Wi-Fi network with the ESP32 (just don't expect it to
 provide internet). In this exercise, we will configure the ESP32 as an
 access point and run the web server.
 
 == Project base
-<project-base>
+
 We will once again copy the webserver-base project and work on top of
 that.
 
@@ -22,7 +22,7 @@ cp -r esp32-projects/webserver-base ~/YOUR_PROJECT_FOLDER/wifi-led
 ```
 
 == Setup ESP32 Wi-Fi (in wifi.rs file)
-<setup-esp32-wi-fi-in-wifi.rs-file>
+
 To create our own Wi-Fi network with ESP32, we need to set a static IP
 address using CIDR notation(eg: 192.168.2.1/24) and specify the gateway
 IP(e.g: 192.168.2.1). We also need to give a Wi-Fi name (SSID), which
@@ -43,7 +43,7 @@ const SSID: &str = env!("SSID");
 ```
 
 == Update the connection task
-<update-the-connection-task>
+
 The main goal of this function is to ensure the Wi-Fi network is
 running. If it is not running, it will be restarted. The function checks
 the Wi-Fi state in a loop. If the state is `WifiApState::Started`, it
@@ -54,7 +54,7 @@ If the Wi-Fi is not started, we will configure the Wi-Fi with the SSID,
 an optional password, and WPA2 Personal authentication mode. Then, we
 will start the Wi-Fi network.
 
-#strong[Note:]
+*Note*:
 
 If you want to run the Wi-Fi without a password, you can comment out the
 `password` and `auth_method` builder in the `AccessPointConfig`. This
@@ -93,7 +93,7 @@ async fn connection(mut controller: WifiController<'static>) {
 ```
 
 == Update the start\_wifi Function
-<update-the-start_wifi-function>
+
 We need to change the interface to use Access Point mode instead of
 Station mode.
 

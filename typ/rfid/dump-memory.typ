@@ -1,7 +1,7 @@
 
 
 = Dump Entire Memory
-<dump-entire-memory>
+
 You've learned how to read the data from each block of the first
 sector(sector 0) by authenticating into it. Now, we will loop through
 each sector. Re-Authentication is required every time we move to a new
@@ -20,7 +20,7 @@ with these instructions.
 ]
 
 === Loop through the sector
-<loop-through-the-sector>
+
 We will create a separate function to loop through all 16 sectors
 (sectors 0 to 15), read all the blocks within each sector, and print
 their data.
@@ -39,7 +39,7 @@ fn dump_memory<E, COMM: mfrc522::comm::Interface<Error = E>>(
 ```
 
 === Labels
-<labels>
+
 The `read_sector` function follows the same logic as before, but with
 added formatting and labels. It now prints the absolute block number,
 the block number relative to the sector, and labels for the manufacturer
@@ -87,7 +87,7 @@ const fn get_block_type(sector: u8, rel_block: u8) -> &'static str {
 ```
 
 === The main loop
-<the-main-loop>
+
 There isn't much change in the main loop. We just call the `dump_memory`
 function instead of `read_sector`.
 
@@ -106,7 +106,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `rfid-dump` folder.
 
@@ -116,7 +116,7 @@ cd esp32-projects/rfid-dump
 ```
 
 == Dump
-<dump>
+
 When you run the program and bring your tag or key fob close, you should
 see output like this. If you notice the 0x40.\.0x43 bytes in the block
 18 (the block 2 of the sector 4) and wonder why it's there; good catch!
@@ -126,7 +126,7 @@ The image shows only the first 5 sectors. When you run the program, you
 should see data from all 16 sectors.
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

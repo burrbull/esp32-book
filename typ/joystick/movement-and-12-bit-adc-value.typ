@@ -1,7 +1,7 @@
 
 
 = Joystick Movement and Corresponding ADC Values
-<joystick-movement-and-corresponding-adc-values>
+
 When you move the joystick along the X or Y axis, it produces an analog
 signal with a voltage that varies between 0 and 3.3V(or 5V if we connect
 it to 5V supply). When the joystick is in its center (rest) position,
@@ -26,7 +26,7 @@ analog signals (voltage differences) into digital values. Since it is a
 ranging from 0 to 4095. If you're not familiar with ADC, refer to the
 #link("../core-concepts/adc.md")[ADC section] that we covered earlier.
 
-#strong[Note:]
+*Note*:
 
 The ADC values in the image are just approximations to give you an idea
 and won't be exact. For example, I got around 1850 for X and Y at the

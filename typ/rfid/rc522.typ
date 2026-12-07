@@ -1,7 +1,7 @@
 
 
 = Meet the module
-<meet-the-module>
+
 We will be using the RC522 RFID Card Reader Module, which is built on
 the MFRC522 IC (designed by NXP), operates at 13.56 MHz . This module is
 widely available online at an affordable price and typically comes with
@@ -18,10 +18,10 @@ this feature yet, so we won't be using it for now. We'll update this
 section once support is added. So, are we there yet?
 
 === Additional Information about the Module:
-<additional-information-about-the-module>
-- #strong[Supported Standards]: ISO/IEC 14443 A / MIFARE
-- #strong[Card Reading Distance]: 0\~50 mm
-- #strong[Idle Current]: 10--13 mA \
-- #strong[Operating Current]: 13--26 mA \
-- #strong[Operating Voltage]: DC 3.3V (⚠️ Do not use 5V or higher, it
+
+- *Supported Standards*: ISO/IEC 14443 A / MIFARE
+- *Card Reading Distance*: 0\~50 mm
+- *Idle Current*: 10--13 mA \
+- *Operating Current*: 13--26 mA \
+- *Operating Voltage*: DC 3.3V (⚠️ Do not use 5V or higher, it
   will cause damage).

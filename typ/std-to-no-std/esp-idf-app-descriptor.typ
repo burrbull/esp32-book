@@ -1,7 +1,7 @@
 
 
 = Application Startup Flow
-<application-startup-flow>
+
 Before we get into the flashing part, there's one more line we need to
 add to our code. To understand why, let's look at what happens when our
 microcontroller powers up. On Espressif chips, our program isn't the
@@ -18,7 +18,7 @@ automatically includes a pre-compiled ESP-IDF bootloader built with
 default settings, so you don't need to build or configure it yourself.
 
 == Application Descriptor
-<application-descriptor>
+
 The ESP-IDF bootloader reads a section called the "Application
 Descriptor" during the boot process to validate your firmware. This
 Application Descriptor contains metadata about your application: version

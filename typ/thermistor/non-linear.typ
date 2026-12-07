@@ -1,7 +1,7 @@
 
 
 = Thermistor Non-Linearity
-<thermistor-non-linearity>
+
 Thermistors have a non-linear relationship between resistance and
 temperature, meaning that as the temperature changes, the resistance
 doesn't change in a straight-line pattern. The behavior of thermistors
@@ -19,6 +19,6 @@ In the next chapters, we will see in detail how to use B equation and
 Steinhart-Hart equation to determine the temperature.
 
 === Referemce
-<referemce>
+
 - #link("https://blog.meteodrenthe.nl/2022/09/07/the-b-parameter-vs-steinhart-hart-equation/")[The B parameter vs.~Steinhart-Hart equation]
 - #link("https://community.element14.com/challenges-projects/design-challenges/experimenting-with-thermistors/b/challenge-blog/posts/blog-3-characterising-thermistors-a-quick-primer-beta-value-steinhart-hart-coefficients")[Characterising Thermistors -- A Quick Primer, Beta Value & Steinhart-Hart Coefficients]

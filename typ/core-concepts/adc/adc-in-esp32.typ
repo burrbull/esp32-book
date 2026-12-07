@@ -1,7 +1,7 @@
 
 
 = Analog to Digital Converter (ADC) in ESP32
-<analog-to-digital-converter-adc-in-esp32>
+
 Now that we understand how an ADC works, let's look at the ADC in the
 original ESP32 and see how to use it with Rust.
 
@@ -10,14 +10,14 @@ channels. The ESP32 DevKit V1 board we are using exposes 15 of these ADC
 pins.
 
 == ADC Pins in ESP32 DevKit V1
-<adc-pins-in-esp32-devkit-v1>
+
 The first ADC, called *ADC1*, provides 8 channels mapped to
 GPIO32 through GPIO39. The second ADC, called *ADC2*, provides 10
 channels mapped to GPIO0, GPIO2, GPIO4, GPIO12 through GPIO15, and
 GPIO25 through GPIO27.
 
 #quote(block: true)[
-\[!NOTE\] #strong[ADC2 and Wi-Fi]
+[!NOTE] *ADC2 and Wi-Fi*
 
 There is an important limitation when using ADC2. The Wi-Fi hardware
 uses ADC2, so ADC2 cannot be used while Wi-Fi is active. If your project
@@ -30,14 +30,14 @@ V1:
 #link("../images/ESP32-DevKit-V1-Pinout-Diagram-adc-pins.png")[#box(image("../images/ESP32-DevKit-V1-Pinout-Diagram-adc-pins.png", alt: "ADC ESP32 DevKit V1 pinout diagram"))]
 
 == Vref and Attenuation
-<vref-and-attenuation>
+
 The original ESP32 has an ADC reference voltage of approximately
 `1.1 V`, not `3.3 V` or the supply voltage. As we saw earlier, the ADC
 uses the reference voltage to determine the digital value. But what if
 we want to measure a voltage higher than this?
 
 The ESP32 can reduce the input voltage before it reaches the ADC. This
-reduction is called #strong[attenuation]. It allows the ADC to measure a
+reduction is called *attenuation*. It allows the ADC to measure a
 higher input voltage range.
 
 The original ESP32 provides four attenuation settings:
@@ -59,7 +59,7 @@ details, see the
 #link("https://docs.espressif.com/projects/esp-idf/en/v4.4/esp32/api-reference/peripherals/adc.html")[ESP-IDF ADC documentation].
 
 == Configuring the ADC in Rust
-<configuring-the-adc-in-rust>
+
 In `esp-hal`, we configure the ADC using `AdcConfig`. We also select the
 attenuation for the ADC pin when enabling it.
 
@@ -77,7 +77,7 @@ let mut adc2 = Adc::new(peripherals.ADC2, adc2_config);
 Here, we configure GPIO4 as an ADC2 input and select 11 dB attenuation.
 
 == Reading an ADC Value
-<reading-an-adc-value>
+
 Once the ADC is configured, we can read the value from the pin:
 
 ```rust

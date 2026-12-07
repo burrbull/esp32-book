@@ -1,7 +1,7 @@
 
 
 = Steinhart Hart equation
-<steinhart-hart-equation>
+
 #quote(block: true)[
 \[!TIP\]
 
@@ -15,16 +15,16 @@ The Steinhart-Hart equation provides a more accurate
 temperature-resistance relationship over a wide temperature range. \\\[
 \= A + B R + C (R)^3 \\\]
 
-Where: - T is the temperature in #strong[Kelvins]. (Formula to calculate
+Where: - T is the temperature in *Kelvins*. (Formula to calculate
 kelvin from degree Celsius, K = °C + 273.15) - R is the resistance at
-temperature T in #strong[Ohms]. - A, B, and C are constants specific to
+temperature T in *Ohms*. - A, B, and C are constants specific to
 the thermistor's material, often provided by the manufacturer. For
 better accuracy, you may need to calibrate and determine these values
 yourself. Some datasheets provide resistance values at various
 temperatures, which can also be used to calculate this.
 
 === Calibration
-<calibration>
+
 To determine the accurate values for A, B, and C, place the thermistor
 in three temperature conditions: room temperature, ice water, and hot
 water. For each condition, measure the thermistor's resistance using the
@@ -34,7 +34,7 @@ calculate the coefficients: - Assign A to the ice water temperature, - B
 to the room temperature, and - C to the hot water temperature.
 
 === Calculating Steinhart-Hart Coefficients
-<calculating-steinhart-hart-coefficients>
+
 With three resistance and temperature data points, we can find the A, B
 and C.
 
@@ -43,7 +43,7 @@ $ mat(delim: "[", 1, ln R_1, ln^3 R_1; #none; 1, ln R_2, ln^3 R_2; #none; 1, ln 
 Where: - \\( R\_1, R\_2, R\_3 \\) are the resistance values at
 temperatures \\( T\_1, T\_2, T\_3 \\).
 
-#strong[Let's calculate the coefficients]
+*Let's calculate the coefficients*
 
 Compute the natural logarithms of resistances:
 $ L_1 = ln R_1\,quad L_2 = ln R_2\,quad L_3 = ln R_3 $
@@ -65,7 +65,7 @@ room, and hot environments, and use the form below to determine A, B and
 C
 
 === ADC value and Resistance Calculation
-<adc-value-and-resistance-calculation>
+
 Note: if you already have the temperature and corresponding resistance,
 you can directly use the second table to input those values.
 
@@ -90,7 +90,7 @@ Cold Water
 Room Temperature
 Hot Water
 === Coefficients Finder
-<coefficients-finder>
+
 Adjust the temperature by entering a value in either Fahrenheit or
 Celsius; the form will automatically convert it to the other format.
 Provide the resistance corresponding to each temperature, and then click
@@ -120,7 +120,7 @@ Result (°F):
 
 Error: Please calculate the coefficients (A, B, C) first.
 === Rust function
-<rust-function>
+
 ```rust
 fn steinhart_temp_calc(
     resistance: f64, // Resistance in Ohms
@@ -168,7 +168,7 @@ fn main() {
 ```
 
 === Referemce
-<referemce>
+
 - #link("https://www.thinksrs.com/downloads/programs/therm%20calc/ntccalibrator/ntccalculator.html")[Thermistor Calculator]
 - #link("https://www.servo.jp/member/admin/document_upload/AN144-Thermistor-Steinhart-Hart-Coefficients.pdf")[Thermistor Steinhart-Hart Coefficients for Calculating Motor Temperature]
 - #link("https://www.thinksrs.com/downloads/PDFs/ApplicationNotes/LDC%20Note%204%20NTC%20Calculatorold.pdf")[Calibrate Steinhart-Hart Coefficients for Thermistors]

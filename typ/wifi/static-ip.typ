@@ -1,7 +1,7 @@
 
 
 = Static IP Address
-<static-ip-address>
+
 In previous exercises, we have been relying on the DHCP server to assign
 an IP address to the ESP32. However, this can be unreliable as the IP
 address may change over time. In many cases, we want to assign a static
@@ -28,7 +28,7 @@ is 192.168.0.103, you can assign an IP address starting from 192.168.0.2
 ]
 
 == Project base
-<project-base>
+
 You copy the same project that we created in the previous chapter.
 
 ```sh
@@ -83,7 +83,7 @@ let net_config = embassy_net::Config::ipv4_static(StaticConfigV4 {
 ```
 
 == The updated start\_wifi function
-<the-updated-start_wifi-function>
+
 ```rust
 pub async fn start_wifi(
     radio_init: &'static esp_radio::Controller<'static>,
@@ -130,7 +130,7 @@ pub async fn start_wifi(
 ```
 
 == Project Base
-<project-base-1>
+
 I have reorganized the project by splitting it into modules like wifi
 and web to keep the main file clean. We will use this project as the
 base for the upcoming exercise, so I recommend taking a look at how it
@@ -141,7 +141,7 @@ git clone https://github.com/ImplFerris/esp32-projects
 cd esp32-projects/webserver-base
 ```
 
-#strong[Project Structure]:
+*Project Structure*:
 
 ```
 ├── build.rs
@@ -157,7 +157,7 @@ cd esp32-projects/webserver-base
 ```
 
 === How to run?
-<how-to-run>
+
 Normally, we would simply run `cargo run --release`, but this time we
 also need to pass the environment variables for the Wi-Fi connection.
 

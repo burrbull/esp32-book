@@ -1,7 +1,7 @@
 
 
 = From std to no\_std
-<from-std-to-no_std>
+
 We have successfully flashed and run our first program, which creates a
 blinking effect. However, we have not yet explored the code or the
 project structure in detail. In this section, we will recreate the same
@@ -10,7 +10,7 @@ part of the code and configuration along the way. Are you ready for the
 challenge?
 
 == Create a Fresh Project
-<create-a-fresh-project>
+
 We will start by creating a standard Rust binary project. Use the
 following command:
 

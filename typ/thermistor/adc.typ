@@ -1,7 +1,7 @@
 
 
 = ADC to Resistance
-<adc-to-resistance>
+
 When setting up the thermistor with the ESP32, we don't get the
 thermistor's resistance directly. Instead, we receive an ADC value
 (refer to the #link("../core-concepts/adc/index.md")[ADC] chapter). We
@@ -13,14 +13,14 @@ reading.
 
 \\\[ R\_2 = R\_1 \( ) \\\]
 
-Where: - #strong[R2]: The resistance value of the thermistor that we
-need to calculate - #strong[R1]: The value of the resistor connected in
-series with the thermistor (typically 10kΩ) - #strong[ADC\_MAX]: The
+Where: - *R2*: The resistance value of the thermistor that we
+need to calculate - *R1*: The value of the resistor connected in
+series with the thermistor (typically 10kΩ) - *ADC\_MAX*: The
 maximum ADC value, 4095 (\\( 2^{12} - 1 \\)) for a 12-bit ADC -
-#strong[adc\_value]: The value read from the ADC
+*adc\_value*: The value read from the ADC
 
 === Rust Function
-<rust-function>
+
 ```rust
 
 const ADC_MAX: f64 = 4095.0;
@@ -39,7 +39,7 @@ fn main() {
 }
 ```
 
-#strong[Note:]
+*Note*:
 
 If you connected the thermistor to power supply instead of GND. You will
 need opposite. since thermistor becomes R1.

@@ -1,12 +1,12 @@
 
 
 = "Hello, Rust!" in LCD Display
-<hello-rust-in-lcd-display>
+
 In this program, we will just print "Hello, Rust!" text in the LCD
 display.
 
 == HD44780 Drivers
-<hd44780-drivers>
+
 During my research, I came across many Rust crates for controll the LCD
 Display, but these two stood out as working well. In this program, we
 will start by using the `hd44780-driver` crate. -
@@ -14,7 +14,7 @@ will start by using the `hd44780-driver` crate. -
 #link("https://crates.io/crates/liquid_crystal")[liquid\_crystal]
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -31,7 +31,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update Cargo.toml
-<update-cargo.toml>
+
 We will use the hd44780-driver crate; and use the latest version
 directly from the GitHub repository, and specify which Git commit using
 the rev attribute. To enable async support, we can specify the
@@ -45,7 +45,7 @@ hd44780-driver = { git = "https://github.com/JohnDoneth/hd44780-driver", rev = "
 ```
 
 == Imports
-<imports>
+
 First add the necessary imports:
 
 ```rust
@@ -61,7 +61,7 @@ use hd44780_driver::setup::DisplayOptionsI2C;
 ```
 
 === Initialize I2C
-<initialize-i2c>
+
 We have configured the I2C interface to connect the ESP32 with the LCD
 module. We have set the I2C bus to run at 400 kHz. We have assigned
 GPIO18 to SCL (Serial Clock Line) and GPIO23 to SDA (Serial Data Line).
@@ -80,7 +80,7 @@ let i2c_bus = I2c::new(
 ```
 
 === Initialize Display
-<initialize-display>
+
 We need to specify the I2C address of the LCD module. The address is
 usually provided in the module's specifications. The most common one is
 0x27. It's best to confirm it using the datasheet or by scanning for I2C
@@ -98,7 +98,7 @@ let Ok(mut lcd) = HD44780::new(
 ```
 
 === Prepare the display
-<prepare-the-display>
+
 Let's reset the display to its default state, move the cursor to the
 start, and clear any existing characters on the display.
 
@@ -111,7 +111,7 @@ lcd.clear(&mut embassy_time::Delay).unwrap();
 ```
 
 === Write Text to the LCD
-<write-text-to-the-lcd>
+
 Let's write two texts on both lines of the LCD module.
 
 ```rust
@@ -129,7 +129,7 @@ lcd.write_str("Hello, Ferris!", &mut embassy_time::Delay)
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `lcd-hello` folder.
 
@@ -139,7 +139,7 @@ cd esp32-projects/lcd-hello/
 ```
 
 == The Full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

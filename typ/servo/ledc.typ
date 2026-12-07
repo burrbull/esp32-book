@@ -1,7 +1,7 @@
 
 
 = ESP32's LEDC peripheral to control servo motor
-<esp32s-ledc-peripheral-to-control-servo-motor>
+
 The ESP32 has LEDC and Motor Control Pulse Width Modulator (MCPWM)
 peripherals for PWM control. First, we will use the LEDC to generate the
 PWM, which we've already used in LED, buzzer, and other exercises.
@@ -12,7 +12,7 @@ need fractional percentages (like 2.5%, 7.5%, 12.5%), which can't be
 represented with a u8.
 
 === SetDutyCycle Trait
-<setdutycycle-trait>
+
 So, what do we do? Thankfully, the LEDC channels in esp-hal implement
 the embedded-hal trait SetDutyCycle, giving us more control over the
 PWM.
@@ -20,7 +20,7 @@ PWM.
 We will be using two functions in the SetDutyCycle trait:
 max\_duty\_cycle and set\_duty\_cycle. \
 
-#strong[`max_duty_cycle`]:
+*`max_duty_cycle`*:
 
 This function will return the maximum duty cycle based on the duty
 resolution bits we configure in the timer. For example, if we set the
@@ -34,7 +34,7 @@ We will be using a 12-bit resolution, so the maximum duty cycle will be
 let max_duty_cycle = channel0.max_duty_cycle() as u32;
 ```
 
-#strong[`set_duty_cycle`]:
+*`set_duty_cycle`*:
 
 This function is to set the duty cycle with in the range of 0 to 4096
 for 12-bit resolution.
@@ -45,7 +45,7 @@ channel0.set_duty_cycle(duty).unwrap();
 ```
 
 === But, How?
-<but-how>
+
 These functions take in or return u16 values. But how do we use
 percentage, which are in fractions? Instead of using the percentage
 directly, we calculate the corresponding value. For example, 2.5% of
@@ -75,7 +75,7 @@ let max_duty = (125 * max_duty_cycle) / 1000;
 ```
 
 === Calculating Duty cycle from angle
-<calculating-duty-cycle-from-angle>
+
 We have a simple helper function that converts the angle to a duty cycle
 value. We have to pass the degree, min\_duty, and the difference between
 the min\_duty and max\_duty of the servo position range. Then we cast
@@ -104,7 +104,7 @@ duty = 102 + ((90 \* 410) / 180) = 307
 degree position.
 
 === Rotation
-<rotation>
+
 Let's rotate the servo's horn from 0 degrees to 180, then back to 0
 degrees in a loop. We first calculate the duty from the angle and set
 the duty cycle. We wait for 1500 milliseconds to allow the servo motor

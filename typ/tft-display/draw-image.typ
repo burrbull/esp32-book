@@ -1,7 +1,7 @@
 
 
 = Draw image on TFT Display using ESP32 and Rust
-<draw-image-on-tft-display-using-esp32-and-rust>
+
 Let's draw an image on the TFT Display. We can achieve this using the
 embedded-graphics crate, and optionally, the tinybmp crate.
 
@@ -19,7 +19,7 @@ from #link("./images/embedded-rust.bmp")[here]. Feel free to use a
 different image, but make sure to convert it to BMP format.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -34,7 +34,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update cargo.toml
-<update-cargo.toml>
+
 ```toml
 embedded-hal-bus = { version = "0.3" }
 display-interface-spi = "0.5"
@@ -50,7 +50,7 @@ those details again. Instead, let's jump straight into displaying an
 image after clearing the screen.
 
 == Black background
-<black-background>
+
 Instead of using a white background, we'll fill the background with
 black for this project.
 
@@ -59,7 +59,7 @@ display.clear(Rgb565::BLACK).unwrap();
 ```
 
 == Display the image
-<display-the-image>
+
 Place the embedded-rust.bmp file inside the project root folder. The
 code is pretty straightforward: load the image as bytes and pass it to
 the from\_slice function of the Bmp. Then, you can use it with the
@@ -74,7 +74,7 @@ image.draw(&mut display).unwrap();
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `tft-display-image` folder.
 
@@ -84,7 +84,7 @@ cd esp32-projects/tft-display-image/
 ```
 
 == The full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

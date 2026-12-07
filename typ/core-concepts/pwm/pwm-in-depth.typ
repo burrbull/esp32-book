@@ -1,23 +1,23 @@
 
 
 = PWM in Depth
-<pwm-in-depth>
+
 == Timer Operation
-<timer-operation>
+
 The timer plays a key role in the PWM generator. It counts from zero to
 a specified maximum value (stored in a register), then resets and starts
 the cycle over. This counting process determines the duration of one
 complete cycle, called the period.
 
 == Compare Value
-<compare-value>
+
 The timer's hardware compares its current count with a compare value
 (stored in a register). When the count is less than the compare value,
 the signal stays high; when the count exceeds the compare value, the
 signal goes low.
 
 == PWM Resolution
-<pwm-resolution>
+
 In PWM (Pulse Width Modulation), resolution refers to how precisely the
 duty cycle can be controlled. This is determined by the number of bits
 used in the PWM's compare register.
@@ -25,7 +25,7 @@ used in the PWM's compare register.
 The timer counts from 0 to a maximum value based on the resolution. The
 higher the resolution, the more finely the duty cycle can be adjusted.
 
-For a system with #strong[n] bits of resolution, the timer can count
+For a system with *n* bits of resolution, the timer can count
 from 0 to \\(2^n - 1\\), which gives \\(2^n\\) possible levels for the
 duty cycle.
 
@@ -41,7 +41,7 @@ Essentially, the resolution defines how many distinct duty cycle values
 can be set, with more bits offering finer adjustments.
 
 == Simulation
-<simulation>
+
 You can modify the PWM resolution bits and duty cycle in this
 simulation. Adjusting the PWM resolution bits increases the maximum
 count but remains within the time period (it does not affect the duty
@@ -71,7 +71,7 @@ accordingly, but it also stays within the period.
 
 ] <simulation-div>
 == Relationship Between Duty Cycle, Frequency, and Resolution
-<relationship-between-duty-cycle-frequency-and-resolution>
+
 This diagram illustrates the relationship between duty cycle, frequency,
 period, pulse width, and resolution. While it may seem a bit complex at
 first glance, breaking it down helps to clarify these concepts.

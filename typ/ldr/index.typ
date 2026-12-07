@@ -1,7 +1,7 @@
 
 
 = LDR (Light Dependent Resistor)
-<ldr-light-dependent-resistor>
+
 In this section, we will use an LDR (Light Dependent Resistor, also
 referred as photocell or photoresistor) with the ESP32. An LDR changes
 its resistance based on the amount of light falling on it. The brighter
@@ -10,13 +10,13 @@ higher the resistance. This makes it ideal for applications like light
 sensing, automatic lighting, or monitoring ambient light levels.
 
 == Components Needed:
-<components-needed>
+
 - LDR (Light Dependent Resistor)
 - Resistor (typically 10kΩ); needed to create voltage divider
 - Jumper wires (as usual)
 
 == Prerequisite
-<prerequisite>
+
 To work with this, you should get familiar with what a voltage divider
 is and how it works. You also need to understand what ADC is and how it
 functions. -

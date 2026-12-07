@@ -1,7 +1,7 @@
 
 
 = Writing Rust Code to Run a Website on ESP32
-<writing-rust-code-to-run-a-website-on-esp32>
+
 In earlier exercises, we accessed websites and printed the response in
 the console. In this exercise, we'll do the reverse: We will run a web
 server on the ESP32. This server will be accessible on the local Wi-Fi
@@ -11,7 +11,7 @@ Wi-Fi network. We will still be working in STA mode only (i.e connecting
 to existing Wi-Fi).
 
 == What We will Be Doing
-<what-we-will-be-doing>
+
 We'll set up a simple web server to serve a single index.html page. For
 this example, let's assume the ESP32 has been assigned the IP address
 "192.168.0.101" (it gets displayed it in the console, when we are
@@ -31,7 +31,7 @@ We'll show you how to set up a static IP in a later exercise.
 No more waiting, let's start right away.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -58,9 +58,9 @@ Enable the logging feature also
 Just save it by pressing "s" in the keyboard.
 
 == Update dependencies
-<update-dependencies>
+
 === picoserve crate
-<picoserve-crate>
+
 #link("https://docs.rs/picoserve/latest/picoserve/")[picoserve] is a
 crate that provides an asynchronous HTTP server designed for bare-metal
 environments, heavily inspired by Axum. As you might have guessed from
@@ -75,7 +75,7 @@ picoserve = { version = "0.17.1", features = ["embassy"] }
 ```
 
 == Project Structure
-<project-structure>
+
 We will organize the logic by splitting it into modules. Under the lib,
 we will create two submodules: web.rs and wifi.rs.
 
@@ -93,7 +93,7 @@ we will create two submodules: web.rs and wifi.rs.
 ```
 
 == Lib Module
-<lib-module>
+
 We'll relocate the mk\_static macro, which allows creating static
 variables initialized at runtime, into the lib module. Additionally,
 we'll enable the impl\_trait\_in\_assoc\_type feature, as it is required
@@ -118,7 +118,7 @@ macro_rules! mk_static {
 ```
 
 == The main function (main.rs file)
-<the-main-function-main.rs-file>
+
 To use the lib module, we would normally have to reference it using the
 full project name (e.g., webserver::web). However, to keep the
 references consistent across different exercises, we will alias the

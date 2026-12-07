@@ -1,7 +1,7 @@
 
 
 = Let the fun begin
-<let-the-fun-begin>
+
 In the `main` function, we will perform the usual setup steps like
 initializing the Wi-Fi stack, SPI device, and creating an instance of
 the `Dashboard` we defined earlier.
@@ -65,7 +65,7 @@ async fn main(spawner: Spawner) -> ! {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `wifi-webfetch` folder.
 
@@ -75,7 +75,7 @@ cd esp32-epaper-weather
 ```
 
 === How to run?
-<how-to-run>
+
 We will need to pass the Wi-Fi name (SSID), Wi-Fi password, and Open
 Weather API key as environment variables when flashing the program onto
 the ESP32.

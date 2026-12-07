@@ -1,7 +1,7 @@
 
 
 = Connecting the Joystick to the ESP32
-<connecting-the-joystick-to-the-esp32>
+
 Let's connect the joystick to the ESP32. We need to connect the VRX and
 VRY pins to the ADC pins of the ESP32. The joystick will be powered with
 3.3V instead of 5V because the ESP32's GPIO pins are only 3.3V tolerant.

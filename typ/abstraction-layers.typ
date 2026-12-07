@@ -1,6 +1,6 @@
 
 = Abstraction Layers
-<abstraction-layers>
+
 When working with embedded Rust, you will often come across terms like
 PAC, HAL, and BSP. These are the different layers that help you interact
 with the hardware. Each layer offers a different balance between
@@ -9,7 +9,7 @@ flexibility and ease of use.
 Let's start from the highest level of abstraction down to the lowest.
 
 == Board Support Package (BSP)
-<board-support-package-bsp>
+
 A BSP, also referred as Board Support Crate in Rust, tailored to
 specific development boards. It combines the HAL with board-specific
 configurations, providing ready to use interfaces for onboard components
@@ -21,7 +21,7 @@ will not be using this approach in this book.
 #divider()
 
 == Hardware Abstraction Layer (HAL)
-<hardware-abstraction-layer-hal>
+
 The HAL sits just below the BSP level. If you work with boards like the
 Raspberry Pi Pico or ESP32 based boards, you'll mostly use the HAL
 level.
@@ -53,7 +53,7 @@ book, we will focus on the HAL layer.
 ]
 
 == Peripheral Access Crate (PAC)
-<peripheral-access-crate-pac>
+
 PACs are the lowest level of abstraction. They are auto-generated crates
 that provide type-safe access to a microcontroller's peripherals. These
 crates are typically generated from the manufacturer's SVD (System View
@@ -61,7 +61,7 @@ Description) file using tools like `svd2rust`. PACs give you a
 structured and safe way to interact directly with hardware registers.
 
 == Micro architecture crate
-<micro-architecture-crate>
+
 This sits alongside the PAC in the abstraction hierarchy. These crates
 are specific to the processor core architecture (e.g., ARM Cortex or
 Xtensa) used in your microcontroller. They provide low-level access to
@@ -76,7 +76,7 @@ higher-level HALs and BSPs build upon, ensuring compatibility and reuse
 across chips that share the same core.
 
 == Raw MMIO
-<raw-mmio>
+
 Raw MMIO (memory-mapped IO) means directly working with hardware
 registers by reading and writing to specific memory addresses. This
 approach mirrors traditional C-style register manipulation and requires

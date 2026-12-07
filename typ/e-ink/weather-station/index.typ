@@ -1,7 +1,7 @@
 
 
 = Write Rust code to build a Weather Dashboard using E-Paper and ESP32
-<write-rust-code-to-build-a-weather-dashboard-using-e-paper-and-esp32>
+
 Let's do something more fun with the e-ink display than just showing
 static text or images. We'll build a simple weather station that fetches
 real-time weather data from the internet using an HTTP API and updates
@@ -9,14 +9,14 @@ the display with the latest info. This is like a "Hello, World" program
 for the e-paper.
 
 == Prerequisite
-<prerequisite>
+
 We'll be using the API from "openweathermap.org" to fetch the weather
 data. The website gives you a free API key with a limit of 1000 requests
 per day, which should be enough. Go to their website, sign up for a free
 account, and you'll get your own API key.
 
 === Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -34,7 +34,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Dependencies
-<dependencies>
+
 Update the embassy-net and add "dns" feature
 
 ```toml
@@ -48,7 +48,7 @@ embassy-net = { version = "0.7.1", features = [
 ] }
 ```
 
-#strong[Additional dependencies:]
+*Additional dependencies*:
 
 Let me give you a quick overview of the new dependencies. We've used
 `embedded-graphics` and `tinybmp` plenty of times already, including in
@@ -107,7 +107,7 @@ reqwless = { version = "0.13.0", default-features = false, features = [
   forked version.
 
 == Project structure
-<project-structure>
+
 This is the overall project structure, and we'll walk through it step by
 step.
 
@@ -135,7 +135,7 @@ reference. You might need to check it for imports I won't cover them in
 the tutorial and other non-important details.
 
 == The lib module
-<the-lib-module>
+
 In `lib.rs`, we define the submodules along with the helper macro we've
 been using in the Wi-Fi section. This macro reserves memory at compile
 time for a `static` value, but allows it to be initialized at runtime.

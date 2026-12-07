@@ -1,22 +1,22 @@
 
 
 = Servo Motor
-<servo-motor>
+
 In this section, we'll connect an SG90 Micro Servo Motor to the ESP32
 and control its rotation using PWM. Before moving forward, make sure
 you've read the #link("../core-concepts/pwm/index.md")[PWM introduction]
 section.
 
 == Hardware Requirements
-<hardware-requirements>
-- #strong[SG90 Micro Servo Motor]: It's an affordable servo motor
+
+- *SG90 Micro Servo Motor*: It's an affordable servo motor
   designed for hobbyists.
-- #strong[Jumper Wires]: Male-to-Male(or Female to Male depending on how
+- *Jumper Wires*: Male-to-Male(or Female to Male depending on how
   you are connecting) jumper wires for connecting the ESP32 to the servo
   motor pins (Ground, Power, and Signal).
 
 == Introduction to Servo Motors
-<introduction-to-servo-motors>
+
 Servo motors are widely used in robotics(example: arms of robots), RC
 vehicles, pan-tilt camera mounts, and other embedded systems. Among the
 most popular servo motors is the SG90, a small and lightweight servo
@@ -24,7 +24,7 @@ commonly used in DIY and hobbyist projects. The SG90 offers up to 180°
 of rotation.
 
 == How does servo motors (SG90) work?
-<how-does-servo-motors-sg90-work>
+
 A servo motor usually has a DC motor, a control circuit, a gearbox, and
 a potentiometer. The DC motor is linked to the output shaft through the
 gearbox, which moves the servo's horn. We won't go into how the motor
@@ -44,7 +44,7 @@ For most servos (as per datasheets provided in various sources):
 - 2ms pulse moves it to 180 degrees.
 
 === Fine-Tuning Your Servo
-<fine-tuning-your-servo>
+
 After banging my head for several days, I realized that not all servos
 follow the same pulse width patterns. Through my experiments, I found
 that my servo needed:
@@ -54,7 +54,7 @@ that my servo needed:
 - approximately 2.5ms pulse for 180 degrees.
 
 #quote(block: true)[
-\[!Note\] #strong[Pulse width and Servo's horn Position]
+\[!Note\] *Pulse width and Servo's horn Position*
 
 The servo motor holds its position until we change the pulse width. For
 example, if we keep sending a 1.5 ms pulse width, it will stay in the

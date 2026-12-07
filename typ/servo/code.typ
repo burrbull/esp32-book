@@ -1,9 +1,9 @@
 
 
 = Writing Rust code to smoothly rotate Servo motor with ESP32
-<writing-rust-code-to-smoothly-rotate-servo-motor-with-esp32>
+
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -19,7 +19,7 @@ esp-hal, ledc requires us to explicitly enable the unstable features.
 Then save it by pressing "s" in the keyboard.
 
 == Update dependencies
-<update-dependencies>
+
 Add the following crate to the Cargo.toml file
 
 ```toml
@@ -34,7 +34,7 @@ use embedded_hal::pwm::SetDutyCycle;
 ```
 
 == Timer and PWM Channel
-<timer-and-pwm-channel>
+
 Let's initialize the timer with frequency of 50Hz and 12 bit resolution
 and configure the channel.
 
@@ -62,7 +62,7 @@ channel0
 ```
 
 == Helper function
-<helper-function>
+
 We have already explained the code in the last chapter.
 
 ```rust
@@ -84,7 +84,7 @@ We have already explained the code in the last chapter.
 ```
 
 == Rotation
-<rotation>
+
 In the main loop, we first rotate from 0 degrees to 180 degrees. We add
 a 10ms gap to reach its position, which is enough since we are moving in
 smaller steps. Then, we use the rev() function to reverse the range, so
@@ -109,7 +109,7 @@ loop {
 ```
 
 == The full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]
@@ -206,7 +206,7 @@ fn duty_from_angle(deg: u32, min_duty: u32, duty_gap: u32) -> u16 {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `servo-motor` folder.
 

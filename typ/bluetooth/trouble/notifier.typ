@@ -1,7 +1,7 @@
 
 
 = Notifier
-<notifier>
+
 This task demonstrates how to push data to a connected central device.
 Imagine it as sensor data that you periodically gather and send to a
 mobile device or some other device. In this example, we're simulating
@@ -40,7 +40,7 @@ async fn custom_task<C: Controller, P: PacketPool>(
 ```
 
 == Sending Notifications
-<sending-notifications>
+
 ```rust
 let mut tick: u8 = 0;
 let sensor_data = server.sensor_service.sensor_data;
@@ -62,7 +62,7 @@ central device. If the notification fails (usually because the
 connection dropped), we exit the loop.
 
 == Reading Signal Strength
-<reading-signal-strength>
+
 ```rust
 if let Ok(rssi) = conn.raw().rssi(stack).await {
     info!("[custom_task] RSSI: {:?}", rssi);

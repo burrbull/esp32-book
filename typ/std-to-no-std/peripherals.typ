@@ -1,7 +1,7 @@
 
 
 = Peripherals
-<peripherals>
+
 Before we move on to the next part, let's quickly look at what
 peripherals are.
 
@@ -17,7 +17,7 @@ peripherals handle specialized functions independently or with minimal
 supervision.
 
 == Offloading
-<offloading>
+
 Offloading refers to the practice of delegating certain tasks to
 hardware peripherals instead of doing them directly in software via the
 CPU. This improves performance, reduces power consumption, and enables
@@ -35,7 +35,7 @@ Offloading is a key design strategy in embedded systems to make
 efficient use of limited processing power.
 
 == Common Types of Peripherals
-<common-types-of-peripherals>
+
 Here are some of the most common types of peripherals found in embedded
 systems:
 
@@ -43,36 +43,36 @@ systems:
   columns: (43.48%, 56.52%),
   align: (auto,auto,),
   table.header([Peripheral], [Description],),
-  [#strong[GPIO] (General Purpose Input/Output)], [Digital pins that
+  [*GPIO* (General Purpose Input/Output)], [Digital pins that
   can be configured as inputs or outputs to interact with external
   hardware like buttons, LEDs, and sensors.],
-  [#strong[UART] (Universal Asynchronous
+  [*UART* (Universal Asynchronous
   Receiver/Transmitter)], [Serial communication interface used for
   sending and receiving data between devices, often used for debugging
   and connecting modules like Bluetooth.],
-  [#strong[SPI] (Serial Peripheral Interface)], [High-speed
+  [*SPI* (Serial Peripheral Interface)], [High-speed
   synchronous communication protocol used to connect microcontrollers
   to peripherals like SD cards, displays, and sensors using a
   master-slave architecture.],
-  [#strong[I2C] (Inter-Integrated Circuit)], [Two-wire serial
+  [*I2C* (Inter-Integrated Circuit)], [Two-wire serial
   communication protocol used for connecting low-speed peripherals
   such as sensors and memory chips to a microcontroller.],
-  [#strong[ADC] (Analog-to-Digital Converter)], [Converts analog
+  [*ADC* (Analog-to-Digital Converter)], [Converts analog
   signals from sensors or other sources into digital values that the
   microcontroller can process.],
-  [#strong[PWM] (Pulse Width Modulation)], [Generates signals that can
+  [*PWM* (Pulse Width Modulation)], [Generates signals that can
   control power delivery, used commonly for LED dimming, motor speed
   control, and servo actuation.],
-  [#strong[Timer]], [Used for generating delays, measuring time
+  [*Timer*], [Used for generating delays, measuring time
   intervals, counting events, or triggering actions at specific
   times.],
-  [#strong[RTC] (Real-Time Clock)], [Keeps track of current time and
+  [*RTC* (Real-Time Clock)], [Keeps track of current time and
   date even when the system is powered off, typically backed by a
   battery.],
 )
 
 == Peripherals in Rust
-<peripherals-in-rust>
+
 In embedded Rust, peripherals are accessed using a singleton model. One
 of Rust's core goals is safety, and that extends to how it manages
 hardware access. To ensure that no two parts of a program can
@@ -80,7 +80,7 @@ accidentally control the same peripheral at the same time, Rust enforces
 exclusive ownership through this singleton approach.
 
 === The Singleton Pattern
-<the-singleton-pattern>
+
 The singleton pattern ensures that only one instance of each peripheral
 exists in the entire program. This avoids common bugs caused by multiple
 pieces of code trying to modify the same hardware resource

@@ -1,7 +1,7 @@
 
 
 = ESP32 I2C Bus Interfaces
-<esp32-i2c-bus-interfaces>
+
 The ESP32 includes two I2C bus interfaces, each of which can be
 configured as either a controller or a target. According to the ESP32
 datasheet, one interface is part of the main system, while the other
@@ -17,7 +17,7 @@ Thanks to the flexible GPIO matrix, the SDA and SCL signals can be
 assigned to almost any GPIO pins.
 
 == Using I2C in esp-hal
-<using-i2c-in-esp-hal>
+
 To use I2C with the esp-hal crate, we configure the interface and assign
 the pins manually. Here's an example of setting up I2C with GPIO18 as
 SCL and GPIO23 as SDA:

@@ -1,7 +1,7 @@
 
 
 = Flash
-<flash>
+
 Nope, we are not talking about the fastest man alive. We are talking
 about writing our binary into the microcontroller and running it.
 
@@ -15,7 +15,7 @@ espflash flash  --monitor --chip esp32 ./target/xtensa-esp32-none-elf/debug/std_
 ```
 
 == Cargo run
-<cargo-run>
+
 Typing this long command every time can get annoying. So let's make it
 easier by updating the "\.cargo/config.toml" file. We can tell Cargo to
 use espflash automatically when we run cargo run.

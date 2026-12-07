@@ -1,7 +1,7 @@
 
 
 = Using SPI with Embedded Rust Ecosystem
-<using-spi-with-embedded-rust-ecosystem>
+
 In the previous section, we learned what SPI is and how the
 controller-peripheral model works. Now, let's see how these concepts
 apply within the Embedded Rust ecosystem.
@@ -12,7 +12,7 @@ with minimal changes. One key to this flexibility is the use of traits
 defined by the embedded-hal crate.
 
 == SPI in embedded-hal
-<spi-in-embedded-hal>
+
 The embedded-hal crate defines standard traits for working with SPI, so
 that drivers and libraries can be written generically. Two important
 traits for SPI are:
@@ -29,7 +29,7 @@ traits for SPI are:
   released afterward.
 
 == Platform-Independent Drivers
-<platform-independent-drivers>
+
 Imagine you are writing a driver for a sensor or a display that
 communicates over SPI. You don't want to tie your code to a specific
 microcontroller like the Raspberry Pi Pico or ESP32. Instead, you can
@@ -40,7 +40,7 @@ it can run on any platform that provides an implementation of these
 traits-such as STM32, nRF, or ESP32.
 
 == Sharing the SPI Bus
-<sharing-the-spi-bus>
+
 In many projects, multiple SPI devices share the same SPI bus. For
 example, you might have a display, an SD card, and a temperature sensor
 all connected to the same MOSI, MISO, and SCK lines. The only thing that
@@ -58,7 +58,7 @@ In practice, this means we need to pass a struct that implements
 SpiDevice to each driver, rather than giving them the full bus.
 
 == How do we get a SpiDevice?
-<how-do-we-get-a-spidevice>
+
 We said that each driver should be given a SpiDevice implementation
 instead of the full SpiBus. But are we supposed to write this SpiDevice
 struct ourselves?
@@ -86,7 +86,7 @@ These structs allow you to focus on using or building drivers without
 worrying about low-level coordination or writing boilerplate code.
 
 == Resources
-<resources>
+
 - #link("https://docs.rs/embedded-hal/latest/embedded_hal/spi/index.html")[embedded-hal docs on SPI]:
   This documentation provides in-depth details on how SPI traits are
   structured and how they are intended to be used across different

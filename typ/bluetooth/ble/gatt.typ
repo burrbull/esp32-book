@@ -1,5 +1,5 @@
 = Attribute Protocol (ATT) and Generic Attribute Profile (GATT)
-<attribute-protocol-att-and-generic-attribute-profile-gatt>
+
 In the previous chapter, we learned that the GAP layer helps Bluetooth
 LE devices find each other through advertising. After they connect, they
 need a way to send and receive data. This is where the ATT and GATT
@@ -7,7 +7,7 @@ layers come in; they define how data is structured and transmitted
 between devices.
 
 == Client-Server Model
-<client-server-model>
+
 There are two roles in GATT: Server and Client. The server holds data as
 attributes, and the client accesses this data. Typically, a peripheral
 device (like a sensor) acts as the server, and a central device (such as
@@ -31,7 +31,7 @@ becomes the server, and the fitness tracker acts as the client to
 receive these settings.
 
 == Attribute Protocol (ATT) - The Foundation
-<attribute-protocol-att---the-foundation>
+
 ATT defines how data is stored as attributes; attributes are the base
 foundation and building blocks. Each attribute has a unique handle,
 type(a 16-bit identifier or 128-bit UUID), permissions (e.g., readable,
@@ -39,7 +39,7 @@ writable), and data(the actual value). The client can read, write, or
 subscribe to data.
 
 == Generic Attribute Profile (GATT) - Organizing the Data
-<generic-attribute-profile-gatt---organizing-the-data>
+
 GATT builds on ATT by adding structure and meaning to the data. It
 defines how data is grouped and accessed.
 
@@ -61,7 +61,7 @@ The following picture illustrates the profile, services and
 characteristics for the Heart Rate Sensor
 
 === UUID
-<uuid>
+
 Let's revisit the UUID part in the attribute. Each service and
 characteristic should have a unique ID value. The UUID could be either a
 standard Bluetooth-SIG defined UUID (16-bit) or a custom UUID (128-bit).

@@ -1,18 +1,18 @@
 
 
 = B Equation
-<b-equation>
+
 The B equation is simpler but less precise. \\\[ = + \( ) \\\]
 
 Where:
 
-- T is the temperature in #strong[Kelvin].
+- T is the temperature in *Kelvin*.
 - \\( T\_0 \\) is the reference temperature (usually 298.15K or 25°C),
   where the thermistor's resistance is known (typically 10kΩ).
-- R is the #strong[resistance] at temperature T.
-- \\( R\_0 \\) is the #strong[resistance] at the reference temperature
+- R is the *resistance* at temperature T.
+- \\( R\_0 \\) is the *resistance* at the reference temperature
   \\( T\_0 \\) (often 10kΩ).
-- B is the #strong[B-value] of the thermistor.
+- B is the *B-value* of the thermistor.
 
 The B value is a constant usually provided by the manufacturer. It
 depends on the material and construction of the thermistor and describes
@@ -20,7 +20,7 @@ how its resistance changes with temperature over a specified temperature
 range. You can also calculate the B value yourself by measuring the
 thermistor's resistance at two known temperatures.
 
-#strong[Example Calculation:]
+*Example Calculation*:
 
 Given: - Reference temperature \\( T\_0 = 298.15K \\) (i.e., 25°C +
 273.15 to convert to Kelvin) - Reference resistance \\( R\_0 = 10k\\) -
@@ -28,7 +28,7 @@ B-value B = 3950 (typical for many thermistors) - Measured resistance at
 temperature T: 10475Ω
 
 === Step 1: Apply the B-parameter equation
-<step-1-apply-the-b-parameter-equation>
+
 Substitute the given values:
 
 \\\[ = + \( ) \\\]
@@ -40,7 +40,7 @@ Substitute the given values:
 \\\[ = 0.003365764 \\\]
 
 === Step 2: Calculate the temperature (T)
-<step-2-calculate-the-temperature-t>
+
 \\\[ T = = 297.10936358 (Kelvin) \\\]
 
 Convert to Celsius:
@@ -48,12 +48,12 @@ Convert to Celsius:
 \\\[ T\_{Celsius} = 297.10936358 - 273.15 °C \\\]
 
 === Result:
-<result>
+
 The temperature corresponding to a resistance of 10475Ω is approximately
-#strong[23.96°C].
+*23.96°C*.
 
 === Rust function
-<rust-function>
+
 ```rust
 const fn kelvin_to_celsius(kelvin: f64) -> f64 {
     kelvin - 273.15

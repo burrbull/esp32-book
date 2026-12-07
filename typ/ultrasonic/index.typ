@@ -1,7 +1,7 @@
 
 
 = HC-SR04 Ultrasonic Sensor
-<hc-sr04-ultrasonic-sensor>
+
 In this guide, we'll learn how to use the HC-SR04 ultrasonic sensor with
 the ESP32. Ultrasonic sensors measure distances by emitting ultrasonic
 sound waves and calculating the time taken for them to return after
@@ -17,13 +17,13 @@ distance of less than 30 cm - You can adjust this value as per your
 needs.
 
 == Prerequisites
-<prerequisites>
+
 Before starting, get familiar with yourself on these topics
 
 - #link("../core-concepts/pwm/index.md")[PWM]
 
 == 🛠 Hardware Requirements
-<hardware-requirements>
+
 To complete this project, you will need:
 
 - HC-SR04 Ultrasonic Sensor (or HC-SR04+)
@@ -33,14 +33,14 @@ To complete this project, you will need:
   instead)
 
 == HC-SR04 Specs.
-<hc-sr04-specs.>
+
 The HC-SR04 ultrasonic sensor can measure distances from 2 cm to 400 cm,
 with an accuracy of up to 3 mm. It needs a 5V power supply to operate.
 
 - #link("https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf")[Datasheet]
 
 == ESP32 Tolerance
-<esp32-tolerance>
+
 In the next chapter, we'll dive into the details of how the sensor
 works, but the basic idea is pretty simple: it sends out a signal and
 waits to receive it back. When powered with 5V, the sensor's Echo pin
@@ -48,7 +48,7 @@ outputs a 5V signal back to the connected device. But there is a
 problem, ESP32 GPIOs can only handle up to 3.6V. Anything higher risks
 damaging the microcontroller.
 
-#strong[How do we solve it?] Here are a few options: - The simplest
+*How do we solve it?* Here are a few options: - The simplest
 option is to get the HC-SR04+, an upgraded version that works with both
 3.3V and 5V. Then use 3.3V to power up the module. - Another option is
 to use a voltage divider (just a couple of resistors) between the Echo

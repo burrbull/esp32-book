@@ -1,14 +1,14 @@
 
 
 = Using I2C with the Embedded Rust Ecosystem
-<using-i2c-with-the-embedded-rust-ecosystem>
+
 In the previous section, we learned the basics of I2C communication and
 how the controller-target (master-slave) model works. Now, let's see how
 these concepts apply in the Embedded Rust ecosystem, where modular and
 reusable design is a key principle.
 
 == The Role of embedded-hal
-<the-role-of-embedded-hal>
+
 The embedded-hal crate defines a standard set of traits for embedded
 hardware abstraction, including I2C. These traits allow driver code
 (like for displays or sensors) to be written generically so that it can
@@ -51,7 +51,7 @@ non-blocking drivers or tasks in embedded systems.
 ]
 
 == Platform-Independent Drivers
-<platform-independent-drivers>
+
 Imagine you are writing a driver for a sensor or a display that
 communicates over I2C. You don't want to tie your code to a specific
 microcontroller like the Raspberry Pi Pico or ESP32. Instead, you can
@@ -62,7 +62,7 @@ platform that provides an implementation of this trait-such as STM32,
 nRF, or ESP32.
 
 == Sharing the I2C Bus
-<sharing-the-i2c-bus>
+
 Many embedded projects connect multiple I2C devices (like an OLED
 display, an LCD, and various sensors) to the same SDA and SCL lines.
 However, only one device can control the bus at a time.
@@ -89,7 +89,7 @@ You can use I2C in two ways:
   This allows safe, coordinated access across multiple drivers.
 
 == Resources
-<resources>
+
 - #link("https://docs.rs/embedded-hal/latest/embedded_hal/i2c/index.html")[embedded-hal docs on I2C]:
   This documentation provides in-depth details on how I2C traits are
   structured and how they are intended to be used across different

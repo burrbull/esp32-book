@@ -1,7 +1,7 @@
 
 
 = Linker Script
-<linker-script>
+
 Did you try to build the project again? Yup, it no longer compiles. So,
 what happened?
 
@@ -25,7 +25,7 @@ provided by the
 It contains memory layout settings suitable for ESP32.
 
 == Cargo config
-<cargo-config>
+
 We can update the "\.cargo/config.toml" file with the following lines to
 fix the issue. However, we will not use this approach. Instead, we will
 use the build.rs file.
@@ -42,7 +42,7 @@ only one method.
 ]
 
 == Build.rs file
-<build.rs-file>
+
 The esp-generate tool adds this line to the build.rs file. It also does
 a few more things along with it, which we are not covering here. To
 match that structure, we will also add the linker argument using a

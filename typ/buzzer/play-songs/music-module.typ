@@ -1,7 +1,7 @@
 
 
 = Music module (music.rs)
-<music-module-music.rs>
+
 In the music module, we define constants for common notes and their
 corresponding frequency values.
 
@@ -129,7 +129,7 @@ impl Song {
 ```
 
 === `calc_note_duration`
-<calc_note_duration>
+
 The `calc_note_duration` function calculates the duration of a musical
 note based on its division relative to a whole note. It takes in a
 `divider` parameter, which can be positive or negative, and returns the
@@ -148,7 +148,7 @@ duration of the note in milliseconds.
 ```
 
 ==== Logic:
-<logic>
+
 + *When `divider > 0`*:
   - If the `divider` is positive, the function calculates the note's
     duration by dividing the duration of a whole note by the `divider`.

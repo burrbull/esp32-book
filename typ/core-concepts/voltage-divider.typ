@@ -1,7 +1,7 @@
 
 
 = Voltage Divider
-<voltage-divider>
+
 A *voltage divider* is a simple circuit that reduces an input
 voltage \\( V\_{in} \\) to a lower output voltage \\( V\_{out} \\) using
 two series resistors. The resistor connected to the input voltage \\(
@@ -11,14 +11,14 @@ junction between \\( R\_{1} \\) and \\( R\_{2} \\), producing a fraction
 of \\( V\_{in} \\).
 
 == Circuit
-<circuit>
+
 
 The output voltage (Vout) is calculated using this formula:
 
 \\\[ V\_{out} = V\_{in} \\\]
 
 === Example Calculation for \\( V\_{out} \\)
-<example-calculation-for-v_out>
+
 Given: - \\( V\_{in} = 3.3V \\) - \\( R\_1 = 10 k\\) - \\( R\_2 = 10
 k\\)
 
@@ -43,7 +43,7 @@ fn main() {
 ```
 
 == Use cases
-<use-cases>
+
 Voltage dividers are used in applications like potentiometers, where the
 resistance changes as the knob is rotated, adjusting the output voltage.
 They are also used to measure resistive sensors such as light sensors
@@ -52,7 +52,7 @@ microcontroller reads the voltage at the center node to determine sensor
 values like temperature.
 
 == Voltage Divider Simulation
-<voltage-divider-simulation>
+
 Input Voltage (Vin):
 
 Resistor R1 (Ω):
@@ -63,7 +63,7 @@ Formula: Vout = Vin × (R2 / (R1 + R2))
 Filled Formula: Vout = 3.3 × (10000 / (10000 + 10000))
 Output Voltage (Vout): 1.65 V
 == Simulator in Falstad website
-<simulator-in-falstad-website>
+
 I used the website #link("https://www.falstad.com/circuit/") to create
 the diagram. It's a great tool for drawing circuits. You can download
 the file I created,

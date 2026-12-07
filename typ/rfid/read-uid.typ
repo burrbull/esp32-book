@@ -1,12 +1,12 @@
 
 
 = Read UID
-<read-uid>
+
 Alright, let's get to the fun part and dive into some action! We'll
 start by writing a simple program to read the UID of the RFID tag.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -22,7 +22,7 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Additional Crates required
-<additional-crates-required>
+
 Update your Cargo.toml to add these additional crate along with the
 existing dependencies.
 
@@ -32,13 +32,13 @@ embedded-hal-bus = "0.2.0"
 ```
 
 === mfrc522 Driver
-<mfrc522-driver>
+
 We will be using the awesome crate
 "#link("https://crates.io/crates/mfrc522")[mfrc522]". It is still under
 development. However, it has everything what we need for purposes.
 
 === embedded-hal-bus
-<embedded-hal-bus>
+
 To understand why we need the "embedded-hal-bus" crate, we first need to
 understand the Embedded HAL (Hardware Abstraction Layer). Embedded HAL
 provides several traits that offer a standard way to control common
@@ -61,7 +61,7 @@ simplest way to get an SpiDevice from an SpiBus, and it's suitable when
 no other devices are sharing the SPI bus.
 
 === Setting Up the SPI for the RFID Reader
-<setting-up-the-spi-for-the-rfid-reader>
+
 To communicate with the RFID module, we will initialize the SPI instance
 using the SPI2 peripheral. In this setup, we will configure the SPI
 clock to 5MHz and map the necessary pins to GPIOs for proper
@@ -84,7 +84,7 @@ let sd_cs = Output::new(peripherals.GPIO5, Level::High, OutputConfig::default())
 ```
 
 === Getting the `SpiDevice` from SPI Bus
-<getting-the-spidevice-from-spi-bus>
+
 To work with the mfrc522 crate, we need an `SpiDevice`. Since we only
 have the SPI bus from ESP-HAL, we'll use the embedded\_hal\_bus crate to
 get the `SpiDevice` from the SPI bus.
@@ -95,7 +95,7 @@ let spi_dev = ExclusiveDevice::new(spi_bus, sd_cs, delay).unwrap();
 ```
 
 === Initialize the mfrc522
-<initialize-the-mfrc522>
+
 Next, we initialize the MFRC522 driver. To do this, we wrap the
 SpiDevice instance with the SpiInterface wrapper provided by the mfrc522
 crate and pass it to the Mfrc522 initialization:
@@ -106,7 +106,7 @@ let mut rfid = Mfrc522::new(spi_interface).init().unwrap();
 ```
 
 === Helper Function to Print Byte Array as Hex String
-<helper-function-to-print-byte-array-as-hex-string>
+
 We'll use this helper function to convert a u8 byte array (like a UID)
 into a printable hex string. This function will be used throughout the
 RFID exercises to display data. We might tweak it slightly depending on
@@ -122,7 +122,7 @@ fn print_hex_bytes(data: &[u8]) {
 ```
 
 === Read the UID and Print
-<read-the-uid-and-print>
+
 The main logic for reading the UID is simple. We continuously send the
 REQA (Request A) command to check if a card or tag is nearby. If a card
 is present, it responds with the ATQA (Answer To reQuest code A).
@@ -145,7 +145,7 @@ loop {
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `rfid-uid` folder.
 
@@ -155,14 +155,14 @@ cd esp32-projects/rfid-uid
 ```
 
 == Print the UID
-<print-the-uid>
+
 After flashing the code onto the ESP32, bring the RFID tag close to the
 reader. The UID bytes will be displayed in the system console in hex
 format. Next, try the same with the key fob;it should display a
 different UID.
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

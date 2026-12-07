@@ -1,13 +1,13 @@
 
 
 = Display "Hello, Rust!" on OLED with ESP32
-<display-hello-rust-on-oled-with-esp32>
+
 This exercise serves as a simple introduction to the OLED display, so
 we'll keep it straightforward by displaying "Hello, Rust!" on the OLED
 screen.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -25,14 +25,14 @@ Just save it by pressing "s" in the keyboard.
 Just save it by pressing "s" in the keyboard.
 
 == Update Cargo.toml
-<update-cargo.toml>
+
 ```toml
 ssd1306 = { version = "0.10.0", features = ["async"] }
 embedded-graphics = "0.8.1"
 ```
 
 == Imports
-<imports>
+
 First add the necessary imports:
 
 ```rust
@@ -55,7 +55,7 @@ use embedded_graphics::{
 ```
 
 == Initialize I2C
-<initialize-i2c>
+
 We initialize the I2C interface for communication between the ESP32 and
 the OLED display. The I2C bus is configured with a frequency of 400 kHz
 and a timeout of 100 bus clock cycles. We assign GPIO18 to the SCL
@@ -75,7 +75,7 @@ let i2c_bus = I2c::new(
 ```
 
 == Initialize ssd1306 driver
-<initialize-ssd1306-driver>
+
 Then, we will use the helper struct "I2CDisplayInterface" to create a
 preconfigured I2C interface for the display. Next, we will use the
 "Ssd1306Async" struct (for non-async, use "Ssd1306") and pass the
@@ -103,7 +103,7 @@ display.init().await.unwrap();
 ```
 
 === Text Style and Position
-<text-style-and-position>
+
 We will use monospaced fonts to display text. The MonoTextStyleBuilder
 will help us create the text style, and we will use a 6x10 pixel font
 size. You can find other monospaced fonts
@@ -143,7 +143,7 @@ trait. The ssd1306 BufferedGraphicsMode implements this trait, so we can
 pass the display as a mutable reference to the draw function.
 
 == Flush
-<flush>
+
 Finally, we call the `flush` function, which writes the data to the
 display. Only after this will the updated content appear on the OLED
 screen.
@@ -153,7 +153,7 @@ display.flush().await.unwrap();
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `hello-oled` folder.
 
@@ -163,7 +163,7 @@ cd esp32-projects/hello-oled
 ```
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

@@ -1,7 +1,7 @@
 
 
 = Symbols Index
-<symbols-index>
+
 Here is a list of custom symbols with their corresponding byte arrays.
 If you've designed an interesting symbol and want to add to this list,
 feel free to submit a pull request. Please use the

@@ -1,7 +1,7 @@
 
 
 = Draw image or shape on e-Paper (e-ink) Display using ESP32
-<draw-image-or-shape-on-e-paper-e-ink-display-using-esp32>
+
 Let's level up the game even further by drawing an image and a shape on
 the e-Paper display. We can achieve this using the embedded-graphics
 crate, and optionally, the tinybmp crate.
@@ -24,7 +24,7 @@ I have created the Ferris BMP file, which you can use for this exercise.
 Download it from #link("./images/ferris.bmp")[here].
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 To create the project, use the `esp-generate` command. Run the
 following:
 
@@ -72,7 +72,7 @@ Timer::after(Duration::from_secs(5)).await;
 ```
 
 == Display the image
-<display-the-image>
+
 Place the ferris.bmp file inside the src folder. The code is pretty
 straightforward: load the image as bytes and pass it to the from\_slice
 function of the Bmp. Then, you can use it with the Image.
@@ -89,7 +89,7 @@ Timer::after(Duration::from_secs(5)).await;
 ```
 
 == Draw a shape
-<draw-a-shape>
+
 Let's draw a circle on the display.
 
 ```rust
@@ -105,7 +105,7 @@ Timer::after(Duration::from_secs(5)).await;
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can clone (or refer) project I created and navigate to the
 `e-ink-image` folder.
 
@@ -115,7 +115,7 @@ cd esp32-projects/e-ink-image/
 ```
 
 == The full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

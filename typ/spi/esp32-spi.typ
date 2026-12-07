@@ -1,7 +1,7 @@
 
 
 = ESP32 SPI Peripherals
-<esp32-spi-peripherals>
+
 The ESP32 includes four SPI controllers, but only two of them: SPI2 and
 SPI3 are available for general use. These are commonly known as HSPI and
 VSPI. The other two SPI controllers, SPI0 and SPI1, are reserved for
@@ -37,7 +37,7 @@ Here are the default SPI pin assignments for the ESP32 Devkit:
 )
 
 == Using SPI in esp-hal
-<using-spi-in-esp-hal>
+
 To use SPI in the esp-hal crate, we create and configure the SPI
 interface with the pins we want. Here is an example that uses the SPI2
 bus.
@@ -63,7 +63,7 @@ let cs = Output::new(peripherals.GPIO15, Level::Low, OutputConfig::default());
 ```
 
 == Example Driver Usage
-<example-driver-usage>
+
 Now that we have the SPI interface set up, let's use it to talk to an SD
 card using the embedded\_sdmmc crate. We will use ExclusiveDevice from
 the embedded-hal-bus crate.

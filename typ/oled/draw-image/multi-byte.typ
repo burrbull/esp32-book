@@ -1,7 +1,7 @@
 
 
 = Using Multiple Bytes to Represent Wider Pixel Widths
-<using-multiple-bytes-to-represent-wider-pixel-widths>
+
 In the previous example, we kept it simple by using an 8-pixel wide
 image, allowing each row to be represented by a single byte. However, in
 real scenarios, we might need more pixels. So, how do we represent them?

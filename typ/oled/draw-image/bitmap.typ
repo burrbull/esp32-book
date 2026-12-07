@@ -1,7 +1,7 @@
 
 
 = Using Bitmap Image file
-<using-bitmap-image-file>
+
 You can use BMP (.bmp) files directly instead of raw image data by
 utilizing the #link("https://docs.rs/tinybmp/latest/tinybmp/")[tinybmp]
 crate. tinybmp is a lightweight BMP parser designed for embedded
@@ -10,7 +10,7 @@ embedded\_graphics DrawTargets, it can also be used to parse BMP files
 for other applications. This is perfect for our purpose.
 
 == BMP file
-<bmp-file>
+
 The crate requires the image to be in BMP format. If your image is in
 another format, you will need to convert it to BMP. For example, you can
 use the following command on Linux to convert a PNG image to a
@@ -24,7 +24,7 @@ I have created the Ferris BMP file, which you can use for this exercise.
 Download it from #link("../images/ferris.bmp")[here].
 
 == Project base
-<project-base>
+
 We will copy the old-image project and work on top of that.
 
 ```sh
@@ -33,7 +33,7 @@ cp -r esp32-projects/old-image ~/YOUR_PROJECT_FOLDER/oled-bmp
 ```
 
 == Update Cargo.toml
-<update-cargo.toml>
+
 We need one more crate called "tinybmp" to load the bmp image.
 
 ```toml
@@ -41,7 +41,7 @@ tinybmp = "0.6.0"
 ```
 
 == Using the BMP File
-<using-the-bmp-file>
+
 Place the "ferris.bmp" file inside the src folder. The code is pretty
 straightforward: load the image as bytes and pass it to the from\_slice
 function of the Bmp. Then, you can use it with the Image.
@@ -62,7 +62,7 @@ display.flush().await.unwrap();
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `oled-bmp` folder.
 
@@ -72,7 +72,7 @@ cd esp32-projects/oled-bmp
 ```
 
 == Full code
-<full-code>
+
 ```rust
 #![no_std]
 #![no_main]

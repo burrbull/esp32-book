@@ -1,12 +1,12 @@
 
 
 = Code
-<code>
+
 By now, i hope you understand how the image is represented in the byte
 array. Now, let's move on to the coding part.
 
 == Generate project using esp-generate
-<generate-project-using-esp-generate>
+
 We will enable async (Embassy) support for this project. To create the
 project, use the `esp-generate` command. Run the following:
 
@@ -22,14 +22,14 @@ This will open a screen asking you to select options.
 Just save it by pressing "s" in the keyboard.
 
 == Update Cargo.toml
-<update-cargo.toml>
+
 ```toml
 ssd1306 = { version = "0.10.0", features = ["async"] }
 embedded-graphics = "0.8.1"
 ```
 
 == Imports
-<imports>
+
 Add the following required imports:
 
 ```rust
@@ -52,7 +52,7 @@ use embedded_graphics::{
 ```
 
 == Boilerplate: Initialize I2C and Display instance
-<boilerplate-initialize-i2c-and-display-instance>
+
 We have already explained this part in the previous
 #link("../hello-rust/index.md")[chapter].
 
@@ -75,7 +75,7 @@ display.init().await.unwrap();
 ```
 
 == Draw Image
-<draw-image>
+
 We have created a byte array constant to represent the Ohm symbol.
 
 ```rust
@@ -110,7 +110,7 @@ display.flush().await.unwrap();
 ```
 
 == Clone the existing project
-<clone-the-existing-project>
+
 You can also clone (or refer) project I created and navigate to the
 `oled-image` folder.
 
@@ -120,7 +120,7 @@ cd esp32-projects/oled-image
 ```
 
 == The full code
-<the-full-code>
+
 ```rust
 #![no_std]
 #![no_main]

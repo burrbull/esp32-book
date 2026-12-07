@@ -1,7 +1,7 @@
 
 
 = Toolchain
-<toolchain>
+
 Once you add the target in the config.toml file and try to build the
 project using cargo build, it will no longer compile. At this point,
 you'll see an error like this:
@@ -41,7 +41,7 @@ make sure your toolchain is properly installed and that you use the
 exact name; otherwise, you'll see an error saying it's not installed.
 
 == Build-std
-<build-std>
+
 Try to build again. It still won't compile, but this time the error
 looks a little different. Now it just says it can't find the crate for
 std.

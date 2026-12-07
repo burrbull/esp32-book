@@ -1,7 +1,7 @@
 
 
 = GATT Events
-<gatt-events>
+
 The GATT events task handles incoming requests from the connected
 central device. It processes read and write operations on
 characteristics and responds appropriately until the connection closes.
@@ -60,7 +60,7 @@ async fn gatt_events_task<P: PacketPool>(
 Let's break down this function and understand each step.
 
 == Event Loop
-<event-loop>
+
 ```rust
 let sensor_data = server.sensor_service.sensor_data;
 
@@ -82,7 +82,7 @@ disconnection event occurs, at which point it breaks and logs the
 disconnection reason.
 
 == Handling Read Events
-<handling-read-events>
+
 ```rust
 GattEvent::Read(event) => {
     if event.handle() == sensor_data.handle {
@@ -101,7 +101,7 @@ current value from the server and log it. The library automatically
 handles sending the value when accept and send are called.\.
 
 == Handling Write Events
-<handling-write-events>
+
 ```rust
 GattEvent::Write(event) => {
     if event.handle() == sensor_data.handle {
@@ -119,7 +119,7 @@ written. The actual write will be processed when we call `accept()` on
 the event.
 
 == Sending Responses
-<sending-responses>
+
 ```rust
 match event.accept() {
     Ok(reply) => reply.send().await,
