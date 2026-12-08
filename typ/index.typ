@@ -12,7 +12,7 @@ motor, and more.
 
 We'll use Rust's `no_std` environment. While it's possible to program
 the ESP32 in a std environment, I feel it's better to start with
-no\_std, as it enables you to apply the same logic when working with
+no_std, as it enables you to apply the same logic when working with
 other microcontrollers.
 
 == Prerequisites

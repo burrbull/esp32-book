@@ -102,7 +102,7 @@ pub const REST: f64 = 0.0; // No sound, for pauses
 Next, we create small helper `struct` to to represent a musical Song and
 provide some functions to calculate note durations based on tempo.
 
-This struct has a single field whole\_note, which will store the
+This struct has a single field whole_note, which will store the
 duration of a whole note in milliseconds. The reason we store the
 duration in milliseconds is that musical timing is often based on tempo
 (beats per minute, BPM), and we need to calculate how long each note
@@ -115,8 +115,8 @@ pub struct Song {
 }
 ```
 
-The formula (60\_000 \* 4) / tempo as u32 calculates the duration of a
-whole note in milliseconds. We use 60\_000 because there are 60,000
+The formula (60_000 \* 4) / tempo as u32 calculates the duration of a
+whole note in milliseconds. We use 60_000 because there are 60,000
 milliseconds in a minute, and we multiply by 4 because a whole note is
 typically equivalent to four beats.
 

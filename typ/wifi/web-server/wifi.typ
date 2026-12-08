@@ -18,26 +18,20 @@ const PASSWORD: &str = env!("PASSWORD");
 
 The `start_wifi` function is responsible for setting up and starting the
 Wi-Fi connection for the ESP32. Here's a step-by-step explanation:
-
 + We will create the Wi-Fi interface and controller in STA (Station)
   mode so the ESP32 can connect to an existing Wi-Fi network.
-
 + Normally, when a device connects to a Wi-Fi network, the router
   assigns it an IP address automatically using DHCP Server. In this
   exercise, we will configure the ESP32 to request DHCP for IP. \ To
   achieve this, we will create a `net_config` instance configured for
   DHCP. Then, we will use this configuration along with the Wi-Fi
   interface to initialize the network stack and runner instances.
-
 + We will spawn two tasks:
-
   - The *connection task* to monitor the Wi-Fi connection and
     reconnect, if it is disconnected.
   - The *network task* to manage all network communications.
-
 + We will wait until the Wi-Fi link is up. Once the connection is ready,
   we will print the IP address assigned to our ESP32.
-
 + Finally, we will return the network stack instance. This will be used
   later by the web task to handle web server operations.
 

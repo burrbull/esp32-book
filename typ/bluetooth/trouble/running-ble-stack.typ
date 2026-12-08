@@ -117,7 +117,7 @@ let Host {
 === Initialize GATT Server
 
 The `gatt_server` macro initializes various components for the `Server`
-struct, including support for the builder method new\_with\_config.
+struct, including support for the builder method new_with_config.
 
 In this example, we configure the device to operate as a
 #link("../ble/gap.html#device-roles")[Peripheral] and assign it the name

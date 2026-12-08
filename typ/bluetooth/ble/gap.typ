@@ -122,5 +122,5 @@ Example Using Trouble crate:
 ```
 
 This configures the peripheral to advertise indefinitely
-(LE\_GENERAL\_DISCOVERABLE) while indicating that it does not support
-Bluetooth Classic (BR\_EDR\_NOT\_SUPPORTED).
+(LE_GENERAL_DISCOVERABLE) while indicating that it does not support
+Bluetooth Classic (BR_EDR_NOT_SUPPORTED).
